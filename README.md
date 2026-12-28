@@ -1,6 +1,6 @@
 # Improved seed use by poor and female farmers in six sub-Saharan African countries: code and result tables
 
-Code and result tables for the paper "DNA fingerprinting suggests poor and female farmers plant less improved seed in sub-Saharan Africa" by Benjamin Narh-Madey, Pearl Abu, Alice Tatiere Dery, Charles Nelimor, Grace C. Vanderpuije, Ethelyn Forchibe, Theresah Ankamah-Yeboah, Obaiya Grace Utoblo, Comfort Frimpomaa Kwakye, Akua Adu-Gyamfi and Benjamin Aboagye Danso.
+Code and result tables for the paper "DNA fingerprinting shows poor farmers plant less improved seed in sub-Saharan Africa" by Benjamin Narh-Madey, Pearl Abu, Alice Tatiere Dery, Charles Nelimor, Grace C. Vanderpuije, Ethelyn Forchibe, Theresah Ankamah-Yeboah, Obaiya Grace Utoblo, Comfort Frimpomaa Kwakye, Akua Adu-Gyamfi and Benjamin Aboagye Danso.
 
 The scripts rebuild every table and figure in the paper and its supplement from the survey data. The survey microdata are not included, since their terms of use do not allow redistribution.
 
@@ -15,6 +15,7 @@ Download each source and save it under `data/raw/` as listed.
 | Nigeria General Household Survey Panel, Wave 2 (2012/13) | `data/raw/nigeria/ghsp_w2/` | World Bank Microdata Library |
 | Nigeria General Household Survey Panel, Wave 4 (2018/19), plot roster and household roster | `data/raw/nigeria/ghsp_w4/` | World Bank Microdata Library |
 | Ethiopia Socioeconomic Survey 2018/19, community and household modules | `data/raw/ethiopia/ess4_2018/` | World Bank Microdata Library |
+| Ethiopian barley, maize and sorghum DNA data (Kosmowski et al. 2021), file `ess4_dna_new.dta` in the replication files | `data/raw/ethiopia/dna_ess4_kosmowski/` | https://doi.org/10.3886/E124681V9 |
 | Ethiopian maize DNA replication data (Jovanovic and Ricker-Gilbert 2025) | `data/raw/ethiopia/ifpri_replication/` | https://doi.org/10.7910/DVN/CNLIJO |
 | Nigerian cassava DNA fingerprinting survey, 2015 (Wossen et al. 2019) | `data/raw/nigeria/iita_cassava_dna/` | International Institute of Tropical Agriculture |
 | Ghana Socioeconomic Panel Survey, Waves 1 and 3 | `data/raw/ghana/gsps/` | https://doi.org/10.7910/DVN/E5QP0F |
@@ -38,20 +39,17 @@ Software: R 4.5.3 and Python 3. Package versions are in `code/package_versions.c
 
 ## Outputs
 
-`output/tables/` holds every result table as CSV. `submission/supplementary_tables/` holds Supplementary Tables S1–S41 as CSV, built from `output/tables/` by `29_supp_tables.R`. `output/figures/` is filled by the figure scripts.
+`output/tables/` holds every result table as CSV. `submission/supplementary_tables/` holds Supplementary Tables S1–S46 as CSV, built from `output/tables/` by `29_supp_tables.R` (S1–S41) and `39_supp_tables_fp.R` (S42–S46). `output/figures/` is filled by the figure scripts.
 
 | Paper item | Script |
 |---|---|
-| Fig. 1 | `fig1_village_map.R` |
-| Fig. 2 | `fig2_village_gaps.R` |
-| Fig. 3 | `fig3_where_who.R` |
-| Fig. 4 | `fig3_dna.R` |
-| Fig. 5 | `fig5_yields.R` |
-| Fig. 6 | `fig6_food.R` |
-| Table 1 | `11_fairlie.R` |
-| Table 2 | `14_natural_units.R` |
+| Fig. 1 | `fig3_dna_pooled.R` |
+| Fig. 2 | `fig1_village_map.R` |
+| Fig. 3 | `fig2_village_gaps.R` |
+| Fig. 4 | `fig4_yield_panel.R` |
 | Figs. S1–S10 | `fig1_map.R`, `figS2` to `figS9`, `fig2_gaps.R`, `fig4_yields.R`, `fig7_subsidy.R` |
-| Tables S1–S41 | `29_supp_tables.R`, from the tables written by the analysis scripts |
+| Figs. S11–S14 | `fig3_where_who.R`, `fig5_yields.R`, `fig6_food.R`, `fig3_dna.R` |
+| Tables S1–S46 | `29_supp_tables.R` and `39_supp_tables_fp.R`, from the tables written by the analysis scripts |
 
 The analysis scripts and the results they produce:
 
@@ -60,7 +58,8 @@ The analysis scripts and the results they produce:
 | `01_build_plots.R` | Plot file, wealth groups, moved households |
 | `02_access_gaps.R`, `02b_group_tests.R`, `09_robustness.R` | Country and pooled gaps and their checks |
 | `03_maihda.R` | Intersectional multilevel model |
-| `04_dna.R`, `31_dna_purity.R` | DNA against farmer report, Ethiopian purity |
+| `04_dna.R`, `31_dna_purity.R`, `04c_dna_three_crops.R`, `37_dna_pooled.R` | DNA against farmer report, Ethiopian purity, Ethiopian barley and sorghum, pooled DNA gaps |
+| `36_yield_panel.R`, `38_yield_panel_checks.R` | Yield gains within household-crop units across waves, and their checks |
 | `07_yield_gains.R`, `23_yield_aipw.R`, `14_natural_units.R` | Yield gains and their expression in kg/ha |
 | `10_food_security.R`, `10b_food_checks.R`, `22_event_study.R`, `22b_event_study_share50.R`, `32_diet_revision.R` | Diet score and consumption models |
 | `11_fairlie.R`, `27_socioeconomic.R` | Decompositions |

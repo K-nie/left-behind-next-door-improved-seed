@@ -14,7 +14,9 @@ scripts <- c(
   "fig6_food.R", "fig7_subsidy.R",
   "fig1_map.R", "figS2_map_bivariate.R", "figS3_region_clusters.R", "figS4_gaps_heatmap.R",
   "figS5_fairlie.R", "figS6_maihda.R", "figS7_crops.R", "figS8_alluvial.R", "figS9_event_study.R",
-  "fig2_gaps.R", "fig4_yields.R", "33_round3_checks.R", "29_supp_tables.R")
+  "fig2_gaps.R", "fig4_yields.R", "33_round3_checks.R", "29_supp_tables.R",
+  "04c_dna_three_crops.R", "36_yield_panel.R", "37_dna_pooled.R", "38_yield_panel_checks.R", "39_supp_tables_fp.R",
+  "fig3_dna_pooled.R", "fig4_yield_panel.R")
 dir.create("data/processed", showWarnings = FALSE)
 dir.create("output/tables", showWarnings = FALSE, recursive = TRUE)
 dir.create("output/figures", showWarnings = FALSE, recursive = TRUE)

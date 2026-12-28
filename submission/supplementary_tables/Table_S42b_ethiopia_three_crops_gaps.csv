@@ -1,0 +1,37 @@
+"Sample","Specification","Group","Measure","Gap (pp)","95% lower","95% upper","SE","p","Minimum detectable difference (pp)","Plots","EAs"
+"Ethiopia barley","Main","Female manager","DNA",-2.697,-18.81,11.78,7.806,0.7297,21.86,250,71
+"Ethiopia barley","Main","Female manager","Farmer report",-6.654,-14.03,2.965,4.726,0.1592,13.23,250,71
+"Ethiopia barley","Main","Female manager","Farmer report minus DNA",-3.957,-17.44,14.77,8.246,0.6313,23.09,250,71
+"Ethiopia barley","Main","Poorest 40%","DNA",-0.2735,-14.72,18.11,8.123,0.9731,22.75,250,71
+"Ethiopia barley","Main","Poorest 40%","Farmer report",6.035,-4.033,13.57,5.033,0.2305,14.09,250,71
+"Ethiopia barley","Main","Poorest 40%","Farmer report minus DNA",6.308,-17.64,22.63,10.32,0.5409,28.89,250,71
+"Ethiopia barley","Unnamed improved references counted","Female manager","DNA",-9.004,-28.76,7.496,9.035,0.319,25.3,250,71
+"Ethiopia barley","Unnamed improved references counted","Female manager","Farmer report",-6.654,-13.86,2.26,4.674,0.1546,13.09,250,71
+"Ethiopia barley","Unnamed improved references counted","Female manager","Farmer report minus DNA",2.35,-15.56,26.5,10.59,0.8245,29.66,250,71
+"Ethiopia barley","Unnamed improved references counted","Poorest 40%","DNA",10.49,-4.392,25.06,7.492,0.1613,20.98,250,71
+"Ethiopia barley","Unnamed improved references counted","Poorest 40%","Farmer report",6.035,-4.558,13.24,4.814,0.21,13.48,250,71
+"Ethiopia barley","Unnamed improved references counted","Poorest 40%","Farmer report minus DNA",-4.459,-22.75,9.681,8.446,0.5976,23.65,250,71
+"Ethiopia sorghum","Main","Female manager","DNA",-2.468,-6.679,-0.06621,1.817,0.1744,5.088,364,96
+"Ethiopia sorghum","Main","Female manager","Farmer report",-0.9343,-2.375,-0.1052,0.5817,0.1082,1.629,364,96
+"Ethiopia sorghum","Main","Female manager","Farmer report minus DNA",1.534,-1.645,5.969,1.952,0.432,5.465,364,96
+"Ethiopia sorghum","Main","Poorest 40%","DNA",-3.563,-10.19,0.3267,2.768,0.1981,7.75,364,96
+"Ethiopia sorghum","Main","Poorest 40%","Farmer report",0.6313,-0.815,2.264,0.7854,0.4215,2.199,364,96
+"Ethiopia sorghum","Main","Poorest 40%","Farmer report minus DNA",4.194,-0.1736,10.6,2.837,0.1394,7.944,364,96
+"Ethiopia maize","National poverty rule","Female manager","DNA",-1.645,-16.62,12.86,7.567,0.8279,21.19,491,120
+"Ethiopia maize","National poverty rule","Female manager","Farmer report",10.45,-9.214,26.94,9.086,0.2498,25.44,491,120
+"Ethiopia maize","National poverty rule","Female manager","Farmer report minus DNA",12.1,-5.89,29.22,8.722,0.1654,24.42,491,120
+"Ethiopia maize","National poverty rule","Poorest 40%","DNA",-14.14,-29.11,1.133,7.641,0.06431,21.4,491,120
+"Ethiopia maize","National poverty rule","Poorest 40%","Farmer report",-17.94,-31.35,-3.774,7.146,0.01204,20.01,491,120
+"Ethiopia maize","National poverty rule","Poorest 40%","Farmer report minus DNA",-3.807,-14.43,7.261,5.582,0.4952,15.63,491,120
+"Ethiopia three crops","Main","Female manager","DNA",-1.443,-9.592,6.72,4.122,0.7264,11.54,1105,163
+"Ethiopia three crops","Main","Female manager","Farmer report",2.634,-5.949,11.56,4.292,0.5393,12.02,1105,163
+"Ethiopia three crops","Main","Female manager","Farmer report minus DNA",4.077,-4.41,13.58,4.647,0.3803,13.01,1105,163
+"Ethiopia three crops","Main","Poorest 40%","DNA",-7.014,-14.63,1.427,4.265,0.1001,11.94,1105,163
+"Ethiopia three crops","Main","Poorest 40%","Farmer report",-6.296,-13.86,1.528,3.871,0.1039,10.84,1105,163
+"Ethiopia three crops","Main","Poorest 40%","Farmer report minus DNA",0.7176,-6.195,7.153,3.45,0.8352,9.66,1105,163
+"Ethiopia three crops","Female household head","Female household head","DNA",1.062,-6.541,9.94,4.272,0.8037,11.96,1105,163
+"Ethiopia three crops","Female household head","Female household head","Farmer report",3.303,-5.722,11.87,4.429,0.4559,12.4,1105,163
+"Ethiopia three crops","Female household head","Female household head","Farmer report minus DNA",2.241,-7.625,11.4,4.937,0.6498,13.82,1105,163
+"Ethiopia three crops","Poorest 40% by asset index","Poorest 40%","DNA",-3.656,-10.92,3.41,3.617,0.3121,10.13,1105,163
+"Ethiopia three crops","Poorest 40% by asset index","Poorest 40%","Farmer report",-1.926,-9.903,6.318,4.301,0.6543,12.04,1105,163
+"Ethiopia three crops","Poorest 40% by asset index","Poorest 40%","Farmer report minus DNA",1.73,-6.107,9.991,4.193,0.68,11.74,1105,163

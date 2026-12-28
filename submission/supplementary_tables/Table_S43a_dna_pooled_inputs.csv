@@ -1,0 +1,13 @@
+"Sample","Group","Measure","Gap (pp)","SE","Equivalence p (5 pp)","Plots or households","EAs"
+"Ethiopia three crops","Women","DNA",-1.443,4.122,0.1941,1105,163
+"Ethiopia three crops","Women","Farmer report",2.634,4.292,0.2908,1105,163
+"Ethiopia three crops","Women","Farmer report minus DNA",4.077,4.647,0.4213,1105,163
+"Ethiopia three crops","Poorest 40%","DNA",-7.014,4.265,0.6816,1105,163
+"Ethiopia three crops","Poorest 40%","Farmer report",-6.296,3.871,0.6311,1105,163
+"Ethiopia three crops","Poorest 40%","Farmer report minus DNA",0.7176,3.45,0.1073,1105,163
+"Nigeria cassava","Poorest 40%","DNA",-4.704,1.959,0.44,1851,473
+"Nigeria cassava","Poorest 40%","Farmer report",-3.297,2.235,0.2231,1851,473
+"Nigeria cassava","Poorest 40%","Farmer report minus DNA",1.407,2.746,0.0954,1851,473
+"Nigeria cassava","Women","DNA",1.642,2.782,0.1137,1851,473
+"Nigeria cassava","Women","Farmer report",-0.6469,3.146,0.08321,1851,473
+"Nigeria cassava","Women","Farmer report minus DNA",-2.289,3.965,0.247,1851,473

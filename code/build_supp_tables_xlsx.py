@@ -12,7 +12,7 @@ from openpyxl.styles import Alignment, Font, PatternFill
 
 SRC = sys.argv[1] if len(sys.argv) > 1 else "submission/supplementary_tables"
 OUT = sys.argv[2] if len(sys.argv) > 2 else "submission/supplementary/Supplementary_Tables.xlsx"
-TITLE = "Supplementary tables. Poverty, gender and improved seed use in six African countries"
+TITLE = "Supplementary tables. DNA fingerprinting shows poor farmers plant less improved seed in sub-Saharan Africa"
 
 SHEETS = [
     ("S1 Data sources", "Table_S1_data_sources.csv", "Table S1 Data sources and definitions of improved seed"),
@@ -86,6 +86,15 @@ SHEETS = [
     ("S40 Head residence", "Table_S40_head_residence.csv", "Table S40 Male-headed households in Malawi 2019 and Nigeria 2018/19 by plot management, with the months the head was away"),
     ("S41a Joint management", "Table_S41a_joint_management_counts.csv", "Table S41a Plots by management type from the source files, Malawi 2019 and Nigeria 2018/19"),
     ("S41b Joint management gaps", "Table_S41b_joint_management_gaps.csv", "Table S41b Gaps in improved seed use by management type against plots managed by one man"),
+    ("S42a Eth three crops cover", "Table_S42a_ethiopia_three_crops_coverage.csv", "Table S42a Ethiopian DNA samples of barley, maize and sorghum: coverage and shares"),
+    ("S42b Eth three crops gaps", "Table_S42b_ethiopia_three_crops_gaps.csv", "Table S42b Ethiopian DNA and farmer-report gaps by crop and for the three crops together"),
+    ("S43a DNA pooled inputs", "Table_S43a_dna_pooled_inputs.csv", "Table S43a Ethiopian three-crop and Nigerian estimates pooled in Table S43b"),
+    ("S43b DNA pooled", "Table_S43b_dna_pooled.csv", "Table S43b Pooled DNA and farmer-report gaps, with equivalence tests and checks"),
+    ("S44 Yield within household", "Table_S44_yield_within_household.csv", "Table S44 Yield gain from improved seed with household-by-crop and region-by-wave fixed effects"),
+    ("S45 Yield switchers", "Table_S45_yield_switchers_and_crosssection.csv", "Table S45 Yield gain from switchers only and across households"),
+    ("S46a Yield equivalence", "Table_S46a_yield_equivalence.csv", "Table S46a Equivalence tests of group differences in the yield gain"),
+    ("S46b TWFE weights", "Table_S46b_yield_twfe_weights.csv", "Table S46b Negative weights in the two-way fixed-effects yield estimate"),
+    ("S46c Report against DNA", "Table_S46c_yield_report_against_dna.csv", "Table S46c Ethiopian maize yield gain within villages by DNA and by farmer report"),
 ]
 NOTES = [
     "Gaps and estimates are differences in the probability of using improved seed, as proportions (-0.05 = 5 percentage points lower), unless the column gives another unit.",

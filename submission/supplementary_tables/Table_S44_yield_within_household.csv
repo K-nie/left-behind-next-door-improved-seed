@@ -1,0 +1,73 @@
+"Model","Country","Term","Estimate (log points)","SE","p","Units","Switching units","Observations","EAs"
+"Improved seed and log area","Pooled","Improved seed",0.1357,0.03558,0.0001415,15925,2316,32268,1749
+"Improved seed and log area","Pooled","Log area",-0.5395,0.01242,3.241e-280,15925,2316,32268,1749
+"Improved seed and log area","Ethiopia","Improved seed",0.13,0.05799,0.02545,8920,723,17840,437
+"Improved seed and log area","Ethiopia","Log area",-0.4605,0.01737,5.789e-93,8920,723,17840,437
+"Improved seed and log area","Malawi","Improved seed",0.3531,0.08212,4.04e-05,718,361,1436,99
+"Improved seed and log area","Malawi","Log area",-0.3663,0.04463,9.107e-13,718,361,1436,99
+"Improved seed and log area","Mali","Improved seed",0.1458,0.08393,0.08271,3051,589,6102,678
+"Improved seed and log area","Mali","Log area",-0.6338,0.02384,3.458e-107,3051,589,6102,678
+"Improved seed and log area","Nigeria","Improved seed",-0.0416,0.06488,0.5218,2961,516,6340,409
+"Improved seed and log area","Nigeria","Log area",-0.7078,0.02171,1.106e-115,2961,516,6340,409
+"Improved seed and log area","Tanzania","Improved seed",0.3294,0.1074,0.00266,275,127,550,126
+"Improved seed and log area","Tanzania","Log area",-0.491,0.04826,4.408e-18,275,127,550,126
+"With group interactions","Pooled","Improved seed",0.1917,0.05727,0.0008319,15925,2316,32268,1749
+"With group interactions","Pooled","Improved seed x women's unit",-0.2323,0.07798,0.002933,15925,2316,32268,1749
+"With group interactions","Pooled","Improved seed x poorest 40%",-0.0265,0.06748,0.6946,15925,2316,32268,1749
+"With group interactions","Pooled","Log area",-0.54,0.01242,2.024e-280,15925,2316,32268,1749
+"With group interactions","Ethiopia","Improved seed",0.06339,0.09529,0.5062,8920,723,17840,437
+"With group interactions","Ethiopia","Improved seed x women's unit",0.0428,0.1534,0.7804,8920,723,17840,437
+"With group interactions","Ethiopia","Improved seed x poorest 40%",0.1104,0.1157,0.3405,8920,723,17840,437
+"With group interactions","Ethiopia","Log area",-0.4606,0.01736,4.769e-93,8920,723,17840,437
+"With group interactions","Malawi","Improved seed",0.5311,0.1259,5.458e-05,718,361,1436,99
+"With group interactions","Malawi","Improved seed x women's unit",-0.3998,0.1405,0.005411,718,361,1436,99
+"With group interactions","Malawi","Improved seed x poorest 40%",-0.1058,0.1589,0.5069,718,361,1436,99
+"With group interactions","Malawi","Log area",-0.3786,0.04309,5.198e-14,718,361,1436,99
+"With group interactions","Mali","Improved seed",0.1431,0.1513,0.3447,3051,589,6102,678
+"With group interactions","Mali","Improved seed x women's unit",-0.3683,0.2159,0.08843,3051,589,6102,678
+"With group interactions","Mali","Improved seed x poorest 40%",0.04725,0.1682,0.7788,3051,589,6102,678
+"With group interactions","Mali","Log area",-0.635,0.02377,6.021e-108,3051,589,6102,678
+"With group interactions","Nigeria","Improved seed",0.04603,0.0987,0.6412,2961,516,6340,409
+"With group interactions","Nigeria","Improved seed x women's unit",-0.1836,0.1284,0.1535,2961,516,6340,409
+"With group interactions","Nigeria","Improved seed x poorest 40%",-0.09766,0.119,0.4125,2961,516,6340,409
+"With group interactions","Nigeria","Log area",-0.708,0.02168,6.591e-116,2961,516,6340,409
+"With group interactions","Tanzania","Improved seed",0.6652,0.1534,2.956e-05,275,127,550,126
+"With group interactions","Tanzania","Improved seed x women's unit",-0.5119,0.2389,0.03409,275,127,550,126
+"With group interactions","Tanzania","Improved seed x poorest 40%",-0.3865,0.2091,0.06692,275,127,550,126
+"With group interactions","Tanzania","Log area",-0.4968,0.04759,9.865e-19,275,127,550,126
+"With interactions, fertiliser and irrigation","Pooled","Improved seed",0.1728,0.05689,0.002414,15925,2316,32268,1749
+"With interactions, fertiliser and irrigation","Pooled","Improved seed x women's unit",-0.2252,0.07703,0.003508,15925,2316,32268,1749
+"With interactions, fertiliser and irrigation","Pooled","Improved seed x poorest 40%",-0.03418,0.06685,0.6092,15925,2316,32268,1749
+"With interactions, fertiliser and irrigation","Pooled","Log area",-0.5495,0.01219,6.687e-295,15925,2316,32268,1749
+"With interactions, fertiliser and irrigation","Pooled","Inorganic fertiliser",0.2706,0.0277,5.633e-22,15925,2316,32268,1749
+"With interactions, fertiliser and irrigation","Pooled","Irrigation",0.1446,0.08191,0.07759,15925,2316,32268,1749
+"With interactions, fertiliser and irrigation","Ethiopia","Improved seed",0.03891,0.09476,0.6816,8920,723,17840,437
+"With interactions, fertiliser and irrigation","Ethiopia","Improved seed x women's unit",0.05339,0.1525,0.7265,8920,723,17840,437
+"With interactions, fertiliser and irrigation","Ethiopia","Improved seed x poorest 40%",0.1009,0.1152,0.3815,8920,723,17840,437
+"With interactions, fertiliser and irrigation","Ethiopia","Log area",-0.4714,0.01709,1.131e-97,8920,723,17840,437
+"With interactions, fertiliser and irrigation","Ethiopia","Inorganic fertiliser",0.2269,0.04177,9.269e-08,8920,723,17840,437
+"With interactions, fertiliser and irrigation","Ethiopia","Irrigation",0.3633,0.1064,0.0007007,8920,723,17840,437
+"With interactions, fertiliser and irrigation","Malawi","Improved seed",0.4896,0.1221,0.000119,718,361,1436,99
+"With interactions, fertiliser and irrigation","Malawi","Improved seed x women's unit",-0.3969,0.1352,0.004146,718,361,1436,99
+"With interactions, fertiliser and irrigation","Malawi","Improved seed x poorest 40%",-0.1583,0.1479,0.2872,718,361,1436,99
+"With interactions, fertiliser and irrigation","Malawi","Log area",-0.4111,0.04283,9.024e-16,718,361,1436,99
+"With interactions, fertiliser and irrigation","Malawi","Inorganic fertiliser",0.5782,0.09965,8.031e-08,718,361,1436,99
+"With interactions, fertiliser and irrigation","Malawi","Irrigation",-0.8679,0.254,0.0009232,718,361,1436,99
+"With interactions, fertiliser and irrigation","Mali","Improved seed",0.1349,0.1472,0.3597,3051,589,6102,678
+"With interactions, fertiliser and irrigation","Mali","Improved seed x women's unit",-0.3962,0.2113,0.06128,3051,589,6102,678
+"With interactions, fertiliser and irrigation","Mali","Improved seed x poorest 40%",0.05067,0.1643,0.758,3051,589,6102,678
+"With interactions, fertiliser and irrigation","Mali","Log area",-0.6427,0.02346,8.695e-112,3051,589,6102,678
+"With interactions, fertiliser and irrigation","Mali","Inorganic fertiliser",0.3823,0.06703,1.762e-08,3051,589,6102,678
+"With interactions, fertiliser and irrigation","Mali","Irrigation",-0.2151,0.2894,0.4575,3051,589,6102,678
+"With interactions, fertiliser and irrigation","Nigeria","Improved seed",0.04316,0.09973,0.6654,2961,516,6340,409
+"With interactions, fertiliser and irrigation","Nigeria","Improved seed x women's unit",-0.1756,0.1296,0.1762,2961,516,6340,409
+"With interactions, fertiliser and irrigation","Nigeria","Improved seed x poorest 40%",-0.1018,0.1202,0.3977,2961,516,6340,409
+"With interactions, fertiliser and irrigation","Nigeria","Log area",-0.7112,0.0218,9.307e-116,2961,516,6340,409
+"With interactions, fertiliser and irrigation","Nigeria","Inorganic fertiliser",0.1484,0.043,0.0006161,2961,516,6340,409
+"With interactions, fertiliser and irrigation","Nigeria","Irrigation",-0.1665,0.1107,0.1333,2961,516,6340,409
+"With interactions, fertiliser and irrigation","Tanzania","Improved seed",0.5797,0.1483,0.0001506,275,127,550,126
+"With interactions, fertiliser and irrigation","Tanzania","Improved seed x women's unit",-0.4167,0.2348,0.07839,275,127,550,126
+"With interactions, fertiliser and irrigation","Tanzania","Improved seed x poorest 40%",-0.4466,0.2008,0.02791,275,127,550,126
+"With interactions, fertiliser and irrigation","Tanzania","Log area",-0.4997,0.04536,3.849e-20,275,127,550,126
+"With interactions, fertiliser and irrigation","Tanzania","Inorganic fertiliser",0.7793,0.1711,1.226e-05,275,127,550,126
+"With interactions, fertiliser and irrigation","Tanzania","Irrigation",0.5267,0.3896,0.1788,275,127,550,126
