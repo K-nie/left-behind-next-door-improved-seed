@@ -1,0 +1,25 @@
+"Country","Group","Gap (pp)","Mean use","Gap relative to mean use","Adjusted p"
+"Niger","Female manager",-0.5706,0.01511,-0.3777,0.3481
+"Niger","Poorest 40%",-0.1288,0.01511,-0.08523,0.8354
+"Niger","Remote plot",0.339,0.01511,0.2244,0.8354
+"Niger","Manager under 35",-0.3106,0.01511,-0.2056,0.743
+"Mali","Female manager",-6.766,0.1885,-0.3588,0.06265
+"Mali","Poorest 40%",-3.099,0.1885,-0.1644,0.1863
+"Mali","Remote plot",2.277,0.1885,0.1208,0.7866
+"Mali","Manager under 35",-2.862,0.1885,-0.1518,0.2156
+"Tanzania","Female manager",-8.332,0.3246,-0.2567,0.008866
+"Tanzania","Poorest 40%",-5.627,0.3246,-0.1734,0.06684
+"Tanzania","Remote plot",-4.301,0.3246,-0.1325,0.1863
+"Tanzania","Manager under 35",-0.7296,0.3246,-0.02248,0.8354
+"Malawi","Female manager",-11.96,0.4725,-0.253,0.000579
+"Malawi","Poorest 40%",-6.44,0.4725,-0.1363,0.05226
+"Malawi","Remote plot",-2.009,0.4725,-0.04252,0.8354
+"Malawi","Manager under 35",4.389,0.4725,0.09288,0.1863
+"Nigeria","Female manager",-0.3796,0.1056,-0.03596,0.8354
+"Nigeria","Poorest 40%",-1.987,0.1056,-0.1882,0.3466
+"Nigeria","Remote plot",4.77,0.1056,0.4519,0.1198
+"Nigeria","Manager under 35",0.207,0.1056,0.01961,0.9053
+"Ethiopia","Female manager",-3.519,0.1649,-0.2135,0.1385
+"Ethiopia","Poorest 40%",1.905,0.1649,0.1156,0.5897
+"Ethiopia","Remote plot",-8.625,0.1649,-0.5231,0.008866
+"Ethiopia","Manager under 35",0.7861,0.1649,0.04768,0.8354

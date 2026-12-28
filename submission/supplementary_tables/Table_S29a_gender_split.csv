@@ -1,0 +1,25 @@
+"Country","Contrast","Gap","95% lower","95% upper","p","Adjusted p"
+"Ethiopia","female head, married - male manager, male head",-0.02041,-0.1152,0.07441,0.6731,0.7631
+"Ethiopia","female head, not married - male manager, male head",-0.03778,-0.07746,0.001891,0.06196,0.1859
+"Ethiopia","female manager, male head, all plots female-managed - male manager, male head",-0.1522,-0.2008,-0.1036,8.659e-10,2.078e-08
+"Ethiopia","female manager, male head, mixed household - male manager, male head",-0.08589,-0.1908,0.01898,0.1084,0.2169
+"Malawi","female head, married - male manager, male head",-0.1504,-0.2591,-0.04164,0.00672,0.02304
+"Malawi","female head, not married - male manager, male head",-0.1483,-0.2209,-0.07578,6.135e-05,0.0004908
+"Malawi","female manager, male head, all plots female-managed - male manager, male head",-0.1062,-0.1776,-0.03473,0.003582,0.0172
+"Malawi","female manager, male head, mixed household - male manager, male head",-0.0303,-0.1153,0.05472,0.4848,0.6465
+"Mali","female head, married - male manager, male head",0.1329,-0.02807,0.2938,0.1056,0.2169
+"Mali","female head, not married - male manager, male head",-0.04621,-0.1746,0.0822,0.4806,0.6465
+"Mali","female manager, male head, all plots female-managed - male manager, male head",-0.04952,-0.2171,0.1181,0.5624,0.6954
+"Mali","female manager, male head, mixed household - male manager, male head",-0.06263,-0.1364,0.01113,0.09605,0.2169
+"Niger","female head, married - male manager, male head",-0.01603,-0.02478,-0.007277,0.0003305,0.001983
+"Niger","female head, not married - male manager, male head",-0.008068,-0.02028,0.004147,0.1955,0.3351
+"Niger","female manager, male head, all plots female-managed - male manager, male head",-0.007245,-0.02715,0.01267,0.4757,0.6465
+"Niger","female manager, male head, mixed household - male manager, male head",-0.001903,-0.01277,0.00896,0.7313,0.7631
+"Nigeria","female head, married - male manager, male head",0.03627,-0.09201,0.1646,0.5795,0.6954
+"Nigeria","female head, not married - male manager, male head",-0.004238,-0.0387,0.03022,0.8095,0.8095
+"Nigeria","female manager, male head, all plots female-managed - male manager, male head",0.01112,-0.04986,0.07209,0.7208,0.7631
+"Nigeria","female manager, male head, mixed household - male manager, male head",-0.03472,-0.07383,0.004394,0.0819,0.2169
+"Tanzania","female head, married - male manager, male head",-0.08147,-0.1909,0.02795,0.1445,0.2667
+"Tanzania","female head, not married - male manager, male head",-0.07856,-0.1338,-0.02336,0.005278,0.02111
+"Tanzania","female manager, male head, all plots female-managed - male manager, male head",-0.1782,-0.257,-0.09938,9.334e-06,0.000112
+"Tanzania","female manager, male head, mixed household - male manager, male head",0.0776,-0.1335,0.2887,0.4712,0.6465

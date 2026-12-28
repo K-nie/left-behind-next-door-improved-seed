@@ -1,0 +1,9 @@
+"Panel","Model","Term","Estimate","SE","p","Households"
+"Nigeria","previous-wave share added","Previous-wave share",0.1634,0.2721,0.5494,724
+"Nigeria","previous-wave share added","Current share",0.6187,0.2442,0.01264,724
+"Nigeria","next-wave share added","Current share",0.4918,0.2126,0.02252,724
+"Nigeria","next-wave share added","Next-wave share",-0.08975,0.2498,0.7201,724
+"Pooled","previous-wave share added","Previous-wave share",0.1634,0.2721,0.5494,724
+"Pooled","previous-wave share added","Current share",0.6187,0.2442,0.01264,724
+"Pooled","next-wave share added","Current share",0.4918,0.2126,0.02252,724
+"Pooled","next-wave share added","Next-wave share",-0.08975,0.2498,0.7201,724

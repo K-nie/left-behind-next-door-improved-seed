@@ -1,0 +1,15 @@
+"Sample","Group","Gap (pp)","95% lower","95% upper","p","Plots"
+"Pooled","Female manager",-10.25,-14.15,-6.355,2.552e-07,11566
+"Pooled","Poorest 40%",-3.1,-6.837,0.6366,0.1039,11566
+"Pooled without Malawi and Tanzania","Female manager",-4.801,-11.03,1.43,0.131,6520
+"Pooled without Malawi and Tanzania","Poorest 40%",1.839,-2.64,6.317,0.421,6520
+"Ethiopia","Female manager",-10.36,-21.41,0.6893,0.06611,1449
+"Ethiopia","Poorest 40%",6.307,-3.902,16.52,0.226,1449
+"Malawi","Female manager",-13.15,-19.42,-6.873,4.017e-05,3178
+"Malawi","Poorest 40%",-6.888,-13.75,-0.0225,0.04925,3178
+"Mali","Female manager",-3.576,-11.46,4.305,0.3739,3608
+"Mali","Poorest 40%",-3.039,-8.577,2.5,0.2822,3608
+"Nigeria","Female manager",0.9606,-9.074,11,0.8512,1424
+"Nigeria","Poorest 40%",1.704,-4.128,7.536,0.5669,1424
+"Tanzania","Female manager",-9.512,-17.33,-1.697,0.01706,1868
+"Tanzania","Poorest 40%",-3.323,-10.02,3.378,0.3311,1868

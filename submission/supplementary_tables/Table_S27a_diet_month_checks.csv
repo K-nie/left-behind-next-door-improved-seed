@@ -1,0 +1,13 @@
+"Country","Model","Estimate","SE","p","Households","Observations","Clusters"
+"Ethiopia","base, households with a month",-0.04812,0.1813,0.7908,4002,8004,455
+"Ethiopia","interview-month effects",-0.02894,0.1795,0.872,4002,8004,455
+"Malawi","base, households with a month",0.705,0.175,0.0001097,731,1462,100
+"Malawi","interview-month effects",0.7141,0.1809,0.0001474,731,1462,100
+"Malawi","fertiliser share",0.6592,0.1772,0.0003295,731,1462,100
+"Malawi","fertiliser share and month effects",0.6739,0.1831,0.0003788,731,1462,100
+"Nigeria","base, households with a month",0.332,0.1416,0.01946,2997,6718,425
+"Nigeria","interview-month effects",0.327,0.1385,0.01871,2997,6718,425
+"Tanzania","base, households with a month",0.4259,0.1835,0.02089,577,1154,322
+"Tanzania","interview-month effects",0.3838,0.1874,0.04134,577,1154,322
+"Pooled","base, households with a month",0.3871,0.08671,8.735e-06,8307,17338,1302
+"Pooled","interview-month effects",0.3797,0.08659,1.256e-05,8307,17338,1302

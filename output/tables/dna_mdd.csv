@@ -1,0 +1,43 @@
+"sample","check","group","measure","estimate","se","mdd","n"
+"Ethiopia maize","main","poorest40","DNA",-0.138045540667996,0.0779208833285848,0.218178473320037,491
+"Ethiopia maize","main","poorest40","Self-report",-0.171422459928566,0.075271937626693,0.21076142535474,491
+"Ethiopia maize","main","poorest40","Self-report minus DNA",-0.03337691926057,0.0620121604036122,0.173634049130114,491
+"Ethiopia maize","main","female_mgr","DNA",-0.011775294023267,0.0763745424604957,0.213848718889388,491
+"Ethiopia maize","main","female_mgr","Self-report",0.109823759503722,0.0877940515743992,0.245823344408318,491
+"Ethiopia maize","main","female_mgr","Self-report minus DNA",0.121599053526989,0.0850729786825821,0.23820434031123,491
+"Ethiopia maize","main","female_head","DNA",-0.0321313513811123,0.0672620852557193,0.188333838716014,491
+"Ethiopia maize","main","female_head","Self-report",0.0906921577204276,0.0829456568278317,0.232247839117929,491
+"Ethiopia maize","main","female_head","Self-report minus DNA",0.12282350910154,0.085224831057657,0.23862952696144,491
+"Ethiopia maize","asset-index wealth","poorest40","DNA",-0.0394819480685318,0.0710828826874849,0.199032071524958,491
+"Ethiopia maize","asset-index wealth","poorest40","Self-report",0.0148991745633606,0.0829319951226925,0.232209586343539,491
+"Ethiopia maize","asset-index wealth","poorest40","Self-report minus DNA",0.0543811226318924,0.0699732790194827,0.195925181254552,491
+"Nigeria cassava","main","poorest40","DNA",-0.0470440124381908,0.0195905459916143,0.05485352877652,1851
+"Nigeria cassava","main","poorest40","Self-report",-0.0329722431647597,0.0223510304127181,0.0625828851556107,1851
+"Nigeria cassava","main","poorest40","Self-report minus DNA",0.0140717692734311,0.0274629520420276,0.0768962657176773,1851
+"Nigeria cassava","main","female_head","DNA",0.0164175026113789,0.027824076104071,0.0779074130913988,1851
+"Nigeria cassava","main","female_head","Self-report",-0.00646912975258796,0.0314578791489371,0.0880820616170239,1851
+"Nigeria cassava","main","female_head","Self-report minus DNA",-0.0228866323639668,0.0396498228087691,0.111019503864553,1851
+"Nigeria cassava","non-roster coded local","poorest40","DNA",-0.0600207467389999,0.0199227447932114,0.0557836854209919,2438
+"Nigeria cassava","non-roster coded local","poorest40","Self-report",-0.060456669410464,0.021818887852908,0.0610928859881424,2438
+"Nigeria cassava","non-roster coded local","poorest40","Self-report minus DNA",-0.000435922671464091,0.0270799685954383,0.0758239120672272,2438
+"Nigeria cassava","non-roster coded local","female_head","DNA",0.0301628498580947,0.0260530169255494,0.0729484473915383,2438
+"Nigeria cassava","non-roster coded local","female_head","Self-report",-0.0343663553773438,0.0285702677301741,0.0799967496444875,2438
+"Nigeria cassava","non-roster coded local","female_head","Self-report minus DNA",-0.0645292052354385,0.0367261703211392,0.10283327689919,2438
+"Nigeria cassava","non-roster coded improved","poorest40","DNA",-0.0600207467389999,0.0190133509319321,0.0532373826094099,2438
+"Nigeria cassava","non-roster coded improved","poorest40","Self-report",-0.0147229618421726,0.0170500212166724,0.0477400594066827,2438
+"Nigeria cassava","non-roster coded improved","poorest40","Self-report minus DNA",0.0452977848968274,0.025163513836463,0.0704578387420964,2438
+"Nigeria cassava","non-roster coded improved","female_head","DNA",0.0301628498580947,0.0258284553257672,0.0723196749121482,2438
+"Nigeria cassava","non-roster coded improved","female_head","Self-report",0.00219009143826544,0.0235970088127655,0.0660716246757434,2438
+"Nigeria cassava","non-roster coded improved","female_head","Self-report minus DNA",-0.0279727584198293,0.0342111112459042,0.0957911114885318,2438
+"Nigeria cassava","DNA majority of plots","poorest40","DNA",-0.0590119588328636,0.023158940558035,0.064845033562498,1851
+"Nigeria cassava","DNA majority of plots","poorest40","Self-report",-0.0329722431647597,0.0225019938172838,0.0630055826883946,1851
+"Nigeria cassava","DNA majority of plots","poorest40","Self-report minus DNA",0.0260397156681039,0.0307455222414359,0.0860874622760205,1851
+"Nigeria cassava","DNA majority of plots","female_head","DNA",0.0155583865567132,0.0337195550667896,0.0944147541870109,1851
+"Nigeria cassava","DNA majority of plots","female_head","Self-report",-0.00646912975258796,0.0306288903266504,0.0857608929146211,1851
+"Nigeria cassava","DNA majority of plots","female_head","Self-report minus DNA",-0.0220275163093011,0.0415306624283559,0.116285854799397,1851
+"Nigeria cassava","DNA share of plots","poorest40","DNA",-0.0569561698133795,0.0213869520534732,0.059883465749725,1851
+"Nigeria cassava","DNA share of plots","poorest40","Self-report",-0.0329722431647597,0.0219647586155942,0.0615013241236638,1851
+"Nigeria cassava","DNA share of plots","poorest40","Self-report minus DNA",0.0239839266486198,0.0287426334826095,0.0804793737513066,1851
+"Nigeria cassava","DNA share of plots","female_head","DNA",0.0118441669547965,0.0307227735682368,0.086023765991063,1851
+"Nigeria cassava","DNA share of plots","female_head","Self-report",-0.00646912975258796,0.0320756011244149,0.0898116831483617,1851
+"Nigeria cassava","DNA share of plots","female_head","Self-report minus DNA",-0.0183132967073845,0.0385276622830536,0.10787745439255,1851

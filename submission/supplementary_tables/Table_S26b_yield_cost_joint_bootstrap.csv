@@ -1,0 +1,5 @@
+"Group","Gain model","Gap (DNA)","Gain (log yield)","Base yield (kg/ha)","Yield cost per plot (kg/ha)","95% lower","95% upper"
+"Poorest 40%","zone fixed effects",-0.138,0.266,1231,-51.79,-138.8,6.961
+"Poorest 40%","EA fixed effects",-0.138,0.1431,1231,-26.15,-108.4,11.32
+"Female manager","zone fixed effects",-0.01178,0.266,1231,-4.418,-61.89,60.49
+"Female manager","EA fixed effects",-0.01178,0.1431,1231,-2.23,-40.35,41.78

@@ -1,0 +1,42 @@
+cff-version: 1.2.0
+message: "If you use this code, please cite it as below."
+title: "DNA fingerprinting suggests poor and female farmers plant less improved seed in sub-Saharan Africa: code and result tables"
+version: 2.0.0
+license: MIT
+repository-code: "https://github.com/K-nie/left-behind-next-door-improved-seed"
+authors:
+  - family-names: Narh-Madey
+    given-names: Benjamin
+    orcid: "https://orcid.org/0000-0002-6422-2521"
+    affiliation: "University of Ghana; University of Wisconsin–Madison"
+  - family-names: Abu
+    given-names: Pearl
+    affiliation: "University of Ghana"
+  - family-names: Dery
+    given-names: Alice Tatiere
+    affiliation: "University of Cape Coast"
+  - family-names: Nelimor
+    given-names: Charles
+    affiliation: "CSIR–Savanna Agricultural Research Institute"
+  - family-names: Vanderpuije
+    given-names: Grace C.
+    affiliation: "University of Cape Coast"
+  - family-names: Forchibe
+    given-names: Ethelyn
+    affiliation: "University of Bertoua"
+  - family-names: Ankamah-Yeboah
+    given-names: Theresah
+    affiliation: "University of Ghana"
+  - family-names: Utoblo
+    given-names: Obaiya Grace
+    orcid: "https://orcid.org/0000-0001-7261-3488"
+    affiliation: "University of Jos"
+  - family-names: Kwakye
+    given-names: Comfort Frimpomaa
+    affiliation: "University of Ghana"
+  - family-names: Adu-Gyamfi
+    given-names: Akua
+    affiliation: "Tennessee State University"
+  - family-names: Danso
+    given-names: Benjamin Aboagye
+    affiliation: "Akenten Appiah-Menka University of Skills Training and Entrepreneurial Development"

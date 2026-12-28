@@ -1,0 +1,11 @@
+data/raw/*
+!data/raw/variety_registers/
+data/processed/
+*.dta
+*.sav
+*.parquet
+*.rds
+.Rhistory
+.RData
+.DS_Store
+__pycache__/

@@ -1,0 +1,16 @@
+"Model","Stratum variance","EA variance","VPC","PCV","Plots","EAs","Interval lower","Interval upper","Draws","VPC, additive model","EA share of variance"
+"1 unadjusted",0.02944,7.792,0.00265,,52567,2068,,,,,
+"2 additive",7.998e-14,7.763,7.236e-15,1,52567,2068,,,,,
+"Bootstrap 95% interval: VPC1",,,,,,,0.001962,0.006066,200,,
+"Bootstrap 95% interval: VPC2",,,,,,,0,0.001772,200,,
+"Bootstrap 95% interval: PCV",,,,,,,0.5789,1,200,,
+"Bootstrap 95% interval: EA_VPC1",,,,,,,0.6639,0.7247,200,,
+"Bootstrap 95% interval: stratum_var1",,,,,,,0.02284,0.06384,200,,
+"Bootstrap 95% interval: stratum_var2",,,,,,,0,0.01995,200,,
+"Bootstrap 95% interval: ea_var1",,,,,,,6.57,8.737,200,,
+"Check: all six countries",,,0.00265,1,,,,,,7.236e-15,0.7013
+"Check: country-specific strata",,,0.007417,0.9906,,,,,,7.053e-05,0.6987
+"Check: survey-weighted",,,0.006787,0.9408,,,,,,0.0004014,0.4006
+"Check: without Mali",,,0.008345,1,,,,,,0,0.4564
+"Check: each country weighted equally",,,0.01282,0.9178,,,,,,0.001057,0.4872
+"Check: all six countries, nAGQ = 0",,,0.005501,1,,,,,,3.839e-15,0.6814

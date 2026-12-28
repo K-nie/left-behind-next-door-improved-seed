@@ -1,0 +1,5 @@
+"Country","Wave","Group","Maize plots","Cassava plots","Maize share improved","Cassava share improved","Maize gap","Cassava gap","Difference (cassava minus maize)","95% lower","95% upper"
+"Nigeria",4,"Poorest 40%",2683,2958,0.1078,0.1392,-0.01554,-0.03732,-0.02178,-0.07309,0.02689
+"Nigeria",4,"Female manager",2683,2958,0.1078,0.1392,-0.01155,0.01826,0.0298,-0.01944,0.08467
+"Nigeria",4,"Manager under 35",2683,2958,0.1078,0.1392,0.01869,-0.005995,-0.02469,-0.08994,0.04394
+"Nigeria",4,"Remote plot",2683,2958,0.1078,0.1392,-0.01183,0.04171,0.05354,0.003287,0.1214

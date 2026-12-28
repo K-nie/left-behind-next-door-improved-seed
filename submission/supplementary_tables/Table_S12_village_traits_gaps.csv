@@ -1,0 +1,28 @@
+"Analysis","Sample","Group","Component","Estimate","95% lower","95% upper"
+"Linear model","Pooled","Poorest 40%","Share of gap explained by village traits",0.002198,-0.1421,0.2583
+"Linear model","Pooled","Female manager","Share of gap explained by village traits",-0.03457,-0.1533,0.06397
+"Linear model","Ethiopia","Poorest 40%","Share of gap explained by village traits",0.2665,-5.037,1.71
+"Linear model","Ethiopia","Female manager","Share of gap explained by village traits",-0.02646,-2.439,0.9667
+"Linear model","Malawi","Poorest 40%","Share of gap explained by village traits",-0.3509,-1.176,0.7772
+"Linear model","Malawi","Female manager","Share of gap explained by village traits",-0.01485,-0.2823,0.1509
+"Linear model","Mali","Poorest 40%","Share of gap explained by village traits",0.2193,-0.9575,3.559
+"Linear model","Mali","Female manager","Share of gap explained by village traits",0.0843,-0.1532,0.5185
+"Linear model","Niger","Poorest 40%","Share of gap explained by village traits",1.082,-2.74,2.631
+"Linear model","Niger","Female manager","Share of gap explained by village traits",0.04616,-0.7289,1.816
+"Linear model","Nigeria","Poorest 40%","Share of gap explained by village traits",-0.2259,-4.931,4.528
+"Linear model","Nigeria","Female manager","Share of gap explained by village traits",-1.617,-4.246,5.513
+"Linear model","Tanzania","Poorest 40%","Share of gap explained by village traits",0.06431,-1.826,1.145
+"Linear model","Tanzania","Female manager","Share of gap explained by village traits",0.05619,-0.08994,0.2027
+"Linear model","Ethiopia 2018/19, geography only","Poorest 40%","Share of gap explained by village traits",-0.009112,-3.533,2.744
+"Linear model","Ethiopia 2018/19, geography only","Female manager","Share of gap explained by village traits",0.02903,-1.423,1.202
+"Linear model","Ethiopia 2018/19, geography + community","Poorest 40%","Share of gap explained by village traits",0.1915,-1.646,2.729
+"Linear model","Ethiopia 2018/19, geography + community","Female manager","Share of gap explained by village traits",-0.1972,-3.704,1.924
+"Fairlie decomposition","Malawi","Female manager","Gap",0.1161,0.0497,0.1769
+"Fairlie decomposition","Malawi","Female manager","Explained",0.03591,-0.008307,0.06614
+"Fairlie decomposition","Malawi","Female manager","Village block",-0.01083,-0.03359,0.01271
+"Fairlie decomposition","Malawi","Poorest 40%","Gap",0.07718,0.026,0.1316
+"Fairlie decomposition","Malawi","Poorest 40%","Explained",0.04656,0.01185,0.07808
+"Fairlie decomposition","Malawi","Poorest 40%","Village block",-0.009294,-0.0284,0.01958
+"Fairlie decomposition","Tanzania","Female manager","Gap",0.09732,0.05561,0.1405
+"Fairlie decomposition","Tanzania","Female manager","Explained",0.03392,0.009074,0.06219
+"Fairlie decomposition","Tanzania","Female manager","Village block",0.01178,-0.001902,0.02946

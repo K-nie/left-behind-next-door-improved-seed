@@ -1,0 +1,12 @@
+Region,Plots,Lower bound,Upper bound,Share matched to release register
+Ashanti Region,777,0.139,0.2162,0.0656
+Brong Ahafo Region,677,0.0694,0.0842,0.0355
+Central Region,436,0.133,0.1399,0.0849
+Eastern Region,758,0.1412,0.1623,0.0594
+Greater Accra Region,48,0.1458,0.2292,0.0417
+Northern Region,937,0.4034,0.5016,0.0491
+Upper East Region,398,0.1332,0.1482,0.0075
+Upper West Region,519,0.5434,0.7264,0.1426
+Volta Region,385,0.2286,0.2727,0.0987
+Western Region,699,0.0615,0.0801,0.0386
+Ghana,5634,0.2078,0.2639,0.0616

@@ -1,0 +1,141 @@
+"Sample","Group","Quantity","Estimate (pp)","95% lower","95% upper","Plots","Enumeration areas"
+"Pooled","Poorest 40%","Within-village gap, base model",-1.994,-3.183,-0.2137,52504,2067
+"Pooled","Poorest 40%","Within-village gap, with all factors",-2.973,-4.376,-1.096,52504,2067
+"Pooled","Poorest 40%","Explained by all factors",0.9788,0.4256,1.562,52504,2067
+"Pooled","Poorest 40%","Explained by education",-0.03279,-0.1034,0.03526,52504,2067
+"Pooled","Poorest 40%","Explained by labour",1.136,0.5754,1.682,52504,2067
+"Pooled","Poorest 40%","Explained by tenure",-0.01587,-0.07457,0.03712,52504,2067
+"Pooled","Poorest 40%","Explained by off-farm work and assets",-0.1086,-0.2597,-0.008752,52504,2067
+"Pooled","Poorest 40%","Explained by shocks",0.0001641,-0.02787,0.02361,52504,2067
+"Pooled","Poorest 40%","Group gap in plot ownership",0.4858,-1.06,2.486,52504,2067
+"Pooled","Poorest 40%","Group gap in land certificate",-0.2048,-1.527,0.9621,52504,2067
+"Pooled","Female manager","Within-village gap, base model",-4.992,-6.632,-2.703,52504,2067
+"Pooled","Female manager","Within-village gap, with all factors",-4.301,-5.791,-1.968,52504,2067
+"Pooled","Female manager","Explained by all factors",-0.691,-0.9934,-0.3885,52504,2067
+"Pooled","Female manager","Explained by education",-0.06846,-0.2065,0.07063,52504,2067
+"Pooled","Female manager","Explained by labour",-0.5013,-0.7663,-0.2455,52504,2067
+"Pooled","Female manager","Explained by tenure",0.01132,-0.07053,0.06896,52504,2067
+"Pooled","Female manager","Explained by off-farm work and assets",-0.1327,-0.3157,-0.004933,52504,2067
+"Pooled","Female manager","Explained by shocks",0.0001515,-0.02538,0.02737,52504,2067
+"Pooled","Female manager","Group gap in plot ownership",-1.326,-2.956,0.5249,52504,2067
+"Pooled","Female manager","Group gap in land certificate",-0.003096,-1.165,1.35,52504,2067
+"Ethiopia","Poorest 40%","Within-village gap, base model",0.8309,-2.105,3.462,7225,172
+"Ethiopia","Poorest 40%","Within-village gap, with all factors",0.6974,-2.016,3.287,7225,172
+"Ethiopia","Poorest 40%","Explained by all factors",0.1335,-1.367,1.635,7225,172
+"Ethiopia","Poorest 40%","Explained by education",0.0723,-0.2468,0.4064,7225,172
+"Ethiopia","Poorest 40%","Explained by labour",0.2576,-1.173,1.896,7225,172
+"Ethiopia","Poorest 40%","Explained by tenure",-0.01121,-0.1686,0.2037,7225,172
+"Ethiopia","Poorest 40%","Explained by off-farm work and assets",-0.1464,-0.558,0.2257,7225,172
+"Ethiopia","Poorest 40%","Explained by shocks",-0.03876,-0.2431,0.1715,7225,172
+"Ethiopia","Poorest 40%","Group gap in plot ownership",-0.2585,-4.938,4.057,7225,172
+"Ethiopia","Poorest 40%","Group gap in land certificate",0.2489,-5.264,5.199,7225,172
+"Ethiopia","Female manager","Within-village gap, base model",-2.562,-5.658,0.308,7225,172
+"Ethiopia","Female manager","Within-village gap, with all factors",-1.95,-4.853,0.9343,7225,172
+"Ethiopia","Female manager","Explained by all factors",-0.6119,-1.815,0.3729,7225,172
+"Ethiopia","Female manager","Explained by education",-0.08555,-0.5368,0.299,7225,172
+"Ethiopia","Female manager","Explained by labour",-0.09627,-0.8293,0.607,7225,172
+"Ethiopia","Female manager","Explained by tenure",-0.08229,-0.4508,0.07992,7225,172
+"Ethiopia","Female manager","Explained by off-farm work and assets",-0.3787,-1.057,0.2981,7225,172
+"Ethiopia","Female manager","Explained by shocks",0.03098,-0.2587,0.2277,7225,172
+"Ethiopia","Female manager","Group gap in plot ownership",4.907,0.9749,9.496,7225,172
+"Ethiopia","Female manager","Group gap in land certificate",5.557,0.6882,10.35,7225,172
+"Malawi","Poorest 40%","Within-village gap, base model",-4.24,-10.62,0.6526,3779,102
+"Malawi","Poorest 40%","Within-village gap, with all factors",-2.088,-7.663,3.582,3779,102
+"Malawi","Poorest 40%","Explained by all factors",-2.151,-4.258,-0.4791,3779,102
+"Malawi","Poorest 40%","Explained by education",-0.4206,-2.183,0.6783,3779,102
+"Malawi","Poorest 40%","Explained by labour",-0.9638,-2.117,-0.05114,3779,102
+"Malawi","Poorest 40%","Explained by tenure",-0.3146,-0.8048,0.397,3779,102
+"Malawi","Poorest 40%","Explained by off-farm work and assets",-0.4622,-1.978,0.4305,3779,102
+"Malawi","Poorest 40%","Explained by shocks",0.00973,-0.3077,0.2256,3779,102
+"Malawi","Poorest 40%","Group gap in plot ownership",5.053,1.006,9.685,3779,102
+"Malawi","Poorest 40%","Group gap in land certificate",0,0,0,3779,102
+"Malawi","Female manager","Within-village gap, base model",-11.55,-16.63,-6.822,3779,102
+"Malawi","Female manager","Within-village gap, with all factors",-10.14,-14.81,-5.479,3779,102
+"Malawi","Female manager","Explained by all factors",-1.405,-2.684,-0.3442,3779,102
+"Malawi","Female manager","Explained by education",-0.1692,-1.072,0.5276,3779,102
+"Malawi","Female manager","Explained by labour",-1.058,-1.753,-0.3002,3779,102
+"Malawi","Female manager","Explained by tenure",-0.03267,-0.2728,0.053,3779,102
+"Malawi","Female manager","Explained by off-farm work and assets",-0.09198,-0.5657,0.1969,3779,102
+"Malawi","Female manager","Explained by shocks",-0.05271,-0.7017,0.2648,3779,102
+"Malawi","Female manager","Group gap in plot ownership",0.3818,-1.815,2.526,3779,102
+"Malawi","Female manager","Group gap in land certificate",0,0,0,3779,102
+"Mali","Poorest 40%","Within-village gap, base model",-0.801,-2.808,0.8219,23728,784
+"Mali","Poorest 40%","Within-village gap, with all factors",-1.082,-3.177,0.6313,23728,784
+"Mali","Poorest 40%","Explained by all factors",0.2812,-0.2742,0.5921,23728,784
+"Mali","Poorest 40%","Explained by education",0.05848,-0.1035,0.2152,23728,784
+"Mali","Poorest 40%","Explained by labour",0.2201,-0.05797,0.6262,23728,784
+"Mali","Poorest 40%","Explained by tenure",-0.009967,-0.07445,0.07452,23728,784
+"Mali","Poorest 40%","Explained by off-farm work and assets",0.05678,-0.3472,0.3018,23728,784
+"Mali","Poorest 40%","Explained by shocks",-0.04419,-0.2481,0.1221,23728,784
+"Mali","Poorest 40%","Group gap in plot ownership",-0.4475,-1.492,0.7735,23728,784
+"Mali","Poorest 40%","Group gap in land certificate",-0.03102,-0.4652,0.5116,23728,784
+"Mali","Female manager","Within-village gap, base model",-3.297,-7.12,1.89,23728,784
+"Mali","Female manager","Within-village gap, with all factors",-3.321,-7.171,1.94,23728,784
+"Mali","Female manager","Explained by all factors",0.02425,-0.2159,0.2448,23728,784
+"Mali","Female manager","Explained by education",-0.02097,-0.1193,0.01066,23728,784
+"Mali","Female manager","Explained by labour",0.02211,-0.1293,0.1769,23728,784
+"Mali","Female manager","Explained by tenure",-0.008057,-0.1523,0.08197,23728,784
+"Mali","Female manager","Explained by off-farm work and assets",-0.03156,-0.1421,0.07542,23728,784
+"Mali","Female manager","Explained by shocks",0.06272,-0.05021,0.2178,23728,784
+"Mali","Female manager","Group gap in plot ownership",-0.3768,-3.043,2.302,23728,784
+"Mali","Female manager","Group gap in land certificate",-0.09911,-0.6872,0.3741,23728,784
+"Niger","Poorest 40%","Within-village gap, base model",-0.1596,-0.8637,0.5803,5761,190
+"Niger","Poorest 40%","Within-village gap, with all factors",-0.3091,-1.632,0.8822,5761,190
+"Niger","Poorest 40%","Explained by all factors",0.1495,-0.7142,1.035,5761,190
+"Niger","Poorest 40%","Explained by education",0.02801,-0.04596,0.1326,5761,190
+"Niger","Poorest 40%","Explained by labour",0.165,-0.731,1.111,5761,190
+"Niger","Poorest 40%","Explained by tenure",-0.03692,-0.1079,0.01559,5761,190
+"Niger","Poorest 40%","Explained by off-farm work and assets",-0.01524,-0.09021,0.05009,5761,190
+"Niger","Poorest 40%","Explained by shocks",0.008651,-0.06067,0.115,5761,190
+"Niger","Poorest 40%","Group gap in plot ownership",0.5032,-2.546,4.38,5761,190
+"Niger","Poorest 40%","Group gap in land certificate",-1.655,-3.628,0.3045,5761,190
+"Niger","Female manager","Within-village gap, base model",-0.6728,-1.957,0.4488,5761,190
+"Niger","Female manager","Within-village gap, with all factors",-0.6752,-1.944,0.4109,5761,190
+"Niger","Female manager","Explained by all factors",0.002363,-0.2119,0.1838,5761,190
+"Niger","Female manager","Explained by education",-0.008598,-0.06627,0.024,5761,190
+"Niger","Female manager","Explained by labour",-0.03848,-0.1951,0.09354,5761,190
+"Niger","Female manager","Explained by tenure",-0.006911,-0.1519,0.1416,5761,190
+"Niger","Female manager","Explained by off-farm work and assets",0.01461,-0.05946,0.1241,5761,190
+"Niger","Female manager","Explained by shocks",0.04174,-0.04928,0.121,5761,190
+"Niger","Female manager","Group gap in plot ownership",-6.939,-10.98,-2.607,5761,190
+"Niger","Female manager","Group gap in land certificate",-1.022,-3.763,1.752,5761,190
+"Nigeria","Poorest 40%","Within-village gap, base model",-1.793,-4.53,0.9817,7874,456
+"Nigeria","Poorest 40%","Within-village gap, with all factors",-3.062,-6.454,0.009949,7874,456
+"Nigeria","Poorest 40%","Explained by all factors",1.269,-0.797,3.188,7874,456
+"Nigeria","Poorest 40%","Explained by education",0.1931,-0.01075,0.4241,7874,456
+"Nigeria","Poorest 40%","Explained by labour",1.046,-1.047,3,7874,456
+"Nigeria","Poorest 40%","Explained by tenure",0.03493,-0.116,0.1399,7874,456
+"Nigeria","Poorest 40%","Explained by off-farm work and assets",-0.02132,-0.17,0.1072,7874,456
+"Nigeria","Poorest 40%","Explained by shocks",0.01658,-0.06343,0.1736,7874,456
+"Nigeria","Poorest 40%","Group gap in plot ownership",-3.396,-7.225,0.6379,7874,456
+"Nigeria","Poorest 40%","Group gap in land certificate",0.08008,-1.506,2.404,7874,456
+"Nigeria","Female manager","Within-village gap, base model",1.392,-1.42,4.339,7874,456
+"Nigeria","Female manager","Within-village gap, with all factors",1.914,-1.015,5.079,7874,456
+"Nigeria","Female manager","Explained by all factors",-0.5227,-1.098,-0.06131,7874,456
+"Nigeria","Female manager","Explained by education",-0.1766,-0.3852,0.006418,7874,456
+"Nigeria","Female manager","Explained by labour",-0.2808,-0.8216,0.1211,7874,456
+"Nigeria","Female manager","Explained by tenure",0.03143,-0.1315,0.2042,7874,456
+"Nigeria","Female manager","Explained by off-farm work and assets",-0.08138,-0.3958,0.2484,7874,456
+"Nigeria","Female manager","Explained by shocks",-0.01534,-0.1642,0.06674,7874,456
+"Nigeria","Female manager","Group gap in plot ownership",-3.213,-7.895,2.566,7874,456
+"Nigeria","Female manager","Group gap in land certificate",-3.323,-5.152,-1.619,7874,456
+"Tanzania","Poorest 40%","Within-village gap, base model",-3.25,-8.897,2.465,4137,363
+"Tanzania","Poorest 40%","Within-village gap, with all factors",-6.39,-13.91,-0.1212,4137,363
+"Tanzania","Poorest 40%","Explained by all factors",3.14,-0.4384,6.265,4137,363
+"Tanzania","Poorest 40%","Explained by education",0.04182,-0.1047,0.3591,4137,363
+"Tanzania","Poorest 40%","Explained by labour",3.387,-0.2177,6.562,4137,363
+"Tanzania","Poorest 40%","Explained by tenure",0.0144,-0.331,0.3547,4137,363
+"Tanzania","Poorest 40%","Explained by off-farm work and assets",-0.3018,-0.8203,0.06894,4137,363
+"Tanzania","Poorest 40%","Explained by shocks",-0.0007964,-0.2015,0.1807,4137,363
+"Tanzania","Poorest 40%","Group gap in plot ownership",-0.8901,-4.112,2.351,4137,363
+"Tanzania","Poorest 40%","Group gap in land certificate",0.2342,-3.783,3.817,4137,363
+"Tanzania","Female manager","Within-village gap, base model",-7.31,-12.12,-1.336,4137,363
+"Tanzania","Female manager","Within-village gap, with all factors",-5.746,-10.7,0.1057,4137,363
+"Tanzania","Female manager","Explained by all factors",-1.565,-3.046,0.2768,4137,363
+"Tanzania","Female manager","Explained by education",-0.03571,-0.288,0.2231,4137,363
+"Tanzania","Female manager","Explained by labour",-0.8256,-2.551,0.5932,4137,363
+"Tanzania","Female manager","Explained by tenure",-0.1936,-0.7037,0.309,4137,363
+"Tanzania","Female manager","Explained by off-farm work and assets",-0.5491,-1.316,0.04506,4137,363
+"Tanzania","Female manager","Explained by shocks",0.03944,-0.2222,0.3037,4137,363
+"Tanzania","Female manager","Group gap in plot ownership",-4.654,-7.638,-1.27,4137,363
+"Tanzania","Female manager","Group gap in land certificate",-2.743,-6.526,0.7186,4137,363

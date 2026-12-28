@@ -1,0 +1,5 @@
+"Sample","Model or check","Group","Measure","Estimate","95% lower","95% upper","90% lower","90% upper","SE","p","Equivalence p (2 pp)","Equivalence p (3 pp)","Equivalence p (4 pp)","Equivalence p (5 pp)","Equivalence p (6 pp)","n","Clusters"
+"Ethiopia maize","Main","Female manager","False negative (DNA improved, reported local)",-0.1549,-0.3142,0.06727,-0.2889,0.0255,0.09564,0.1054,0.9208,0.9042,0.8851,0.8636,0.8394,217,75
+"Ethiopia maize","Main","Poorest 40%","False negative (DNA improved, reported local)",0.05322,-0.133,0.2806,-0.1096,0.2354,0.108,0.622,0.6208,0.5851,0.5487,0.5119,0.475,217,75
+"Nigeria cassava","Main","Female household head","False negative (DNA improved, reported local)",0.01215,-0.04793,0.07736,-0.03901,0.0657,0.03228,0.7066,0.4039,0.2901,0.1941,0.1205,0.06911,1513,444
+"Nigeria cassava","Main","Poorest 40%","False negative (DNA improved, reported local)",0.03616,-0.01325,0.08442,-0.006054,0.07624,0.0244,0.1383,0.7461,0.5997,0.4375,0.2853,0.1643,1513,444

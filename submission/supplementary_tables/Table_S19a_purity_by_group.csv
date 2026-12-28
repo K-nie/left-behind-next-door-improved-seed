@@ -1,0 +1,5 @@
+"Group","In group","Plots","Purity 10th percentile","Purity 25th percentile","Purity median","Purity 75th percentile","Purity 90th percentile","Share at 70% or more","Share at 95% or more"
+"Female manager","no",409,90.7,92.8,95,98,99.2,1,0.5053
+"Female manager","yes",82,84.8,92.3,94.5,97.4,98.8,1,0.4981
+"Poorest 40%","no",300,91,93.1,95.6,98.3,99.4,1,0.573
+"Poorest 40%","yes",191,86.3,92.4,94.2,97,99.2,1,0.4008

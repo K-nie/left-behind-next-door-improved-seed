@@ -1,0 +1,21 @@
+"Country","Rule","Group","Within-village gap (pp)","95% lower","95% upper","Plots","EAs"
+"Malawi","2 km","Female manager",-11.47,-16.99,-5.949,3756,102
+"Malawi","2 km","Poorest 40%",-4.213,-9.49,1.064,3756,102
+"Malawi","5 km","Female manager",-11.55,-17.05,-6.038,3779,102
+"Malawi","5 km","Poorest 40%",-4.24,-9.51,1.031,3779,102
+"Malawi","10 km","Female manager",-12.15,-17.06,-7.235,3970,102
+"Malawi","10 km","Poorest 40%",-5.39,-10.47,-0.3065,3970,102
+"Malawi","moved plots as their own village","Female manager",-12.71,-18.09,-7.329,4949,200
+"Malawi","moved plots as their own village","Poorest 40%",-3.885,-9.079,1.31,4949,200
+"Malawi","no rule","Female manager",-13.06,-18.22,-7.906,4949,102
+"Malawi","no rule","Poorest 40%",-4.721,-10.13,0.6831,4949,102
+"Tanzania","2 km","Female manager",-7.325,-12.69,-1.962,4096,363
+"Tanzania","2 km","Poorest 40%",-3.091,-8.561,2.378,4096,363
+"Tanzania","5 km","Female manager",-7.312,-12.62,-2.005,4137,363
+"Tanzania","5 km","Poorest 40%",-3.249,-8.681,2.184,4137,363
+"Tanzania","10 km","Female manager",-7.137,-12.41,-1.86,4226,363
+"Tanzania","10 km","Poorest 40%",-3.281,-8.728,2.167,4226,363
+"Tanzania","moved plots as their own village","Female manager",-7.257,-12.33,-2.182,4906,570
+"Tanzania","moved plots as their own village","Poorest 40%",-3.136,-8.305,2.032,4906,570
+"Tanzania","no rule","Female manager",-6.322,-11.31,-1.333,4906,363
+"Tanzania","no rule","Poorest 40%",-3.958,-8.886,0.9698,4906,363

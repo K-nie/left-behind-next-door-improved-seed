@@ -1,0 +1,43 @@
+"Sample","Check","Group","Measure","Estimate","SE","Minimum detectable difference (80% power)","n"
+"Ethiopia maize","main","Poorest 40%","DNA",-0.138,0.07792,0.2182,491
+"Ethiopia maize","main","Poorest 40%","Farmer report",-0.1714,0.07527,0.2108,491
+"Ethiopia maize","main","Poorest 40%","Report minus DNA",-0.03338,0.06201,0.1736,491
+"Ethiopia maize","main","Female manager","DNA",-0.01178,0.07637,0.2138,491
+"Ethiopia maize","main","Female manager","Farmer report",0.1098,0.08779,0.2458,491
+"Ethiopia maize","main","Female manager","Report minus DNA",0.1216,0.08507,0.2382,491
+"Ethiopia maize","main","Female household head","DNA",-0.03213,0.06726,0.1883,491
+"Ethiopia maize","main","Female household head","Farmer report",0.09069,0.08295,0.2322,491
+"Ethiopia maize","main","Female household head","Report minus DNA",0.1228,0.08522,0.2386,491
+"Ethiopia maize","asset-index wealth","Poorest 40%","DNA",-0.03948,0.07108,0.199,491
+"Ethiopia maize","asset-index wealth","Poorest 40%","Farmer report",0.0149,0.08293,0.2322,491
+"Ethiopia maize","asset-index wealth","Poorest 40%","Report minus DNA",0.05438,0.06997,0.1959,491
+"Nigeria cassava","main","Poorest 40%","DNA",-0.04704,0.01959,0.05485,1851
+"Nigeria cassava","main","Poorest 40%","Farmer report",-0.03297,0.02235,0.06258,1851
+"Nigeria cassava","main","Poorest 40%","Report minus DNA",0.01407,0.02746,0.0769,1851
+"Nigeria cassava","main","Female household head","DNA",0.01642,0.02782,0.07791,1851
+"Nigeria cassava","main","Female household head","Farmer report",-0.006469,0.03146,0.08808,1851
+"Nigeria cassava","main","Female household head","Report minus DNA",-0.02289,0.03965,0.111,1851
+"Nigeria cassava","non-roster coded local","Poorest 40%","DNA",-0.06002,0.01992,0.05578,2438
+"Nigeria cassava","non-roster coded local","Poorest 40%","Farmer report",-0.06046,0.02182,0.06109,2438
+"Nigeria cassava","non-roster coded local","Poorest 40%","Report minus DNA",-0.0004359,0.02708,0.07582,2438
+"Nigeria cassava","non-roster coded local","Female household head","DNA",0.03016,0.02605,0.07295,2438
+"Nigeria cassava","non-roster coded local","Female household head","Farmer report",-0.03437,0.02857,0.08,2438
+"Nigeria cassava","non-roster coded local","Female household head","Report minus DNA",-0.06453,0.03673,0.1028,2438
+"Nigeria cassava","non-roster coded improved","Poorest 40%","DNA",-0.06002,0.01901,0.05324,2438
+"Nigeria cassava","non-roster coded improved","Poorest 40%","Farmer report",-0.01472,0.01705,0.04774,2438
+"Nigeria cassava","non-roster coded improved","Poorest 40%","Report minus DNA",0.0453,0.02516,0.07046,2438
+"Nigeria cassava","non-roster coded improved","Female household head","DNA",0.03016,0.02583,0.07232,2438
+"Nigeria cassava","non-roster coded improved","Female household head","Farmer report",0.00219,0.0236,0.06607,2438
+"Nigeria cassava","non-roster coded improved","Female household head","Report minus DNA",-0.02797,0.03421,0.09579,2438
+"Nigeria cassava","DNA majority of plots","Poorest 40%","DNA",-0.05901,0.02316,0.06485,1851
+"Nigeria cassava","DNA majority of plots","Poorest 40%","Farmer report",-0.03297,0.0225,0.06301,1851
+"Nigeria cassava","DNA majority of plots","Poorest 40%","Report minus DNA",0.02604,0.03075,0.08609,1851
+"Nigeria cassava","DNA majority of plots","Female household head","DNA",0.01556,0.03372,0.09441,1851
+"Nigeria cassava","DNA majority of plots","Female household head","Farmer report",-0.006469,0.03063,0.08576,1851
+"Nigeria cassava","DNA majority of plots","Female household head","Report minus DNA",-0.02203,0.04153,0.1163,1851
+"Nigeria cassava","DNA share of plots","Poorest 40%","DNA",-0.05696,0.02139,0.05988,1851
+"Nigeria cassava","DNA share of plots","Poorest 40%","Farmer report",-0.03297,0.02196,0.0615,1851
+"Nigeria cassava","DNA share of plots","Poorest 40%","Report minus DNA",0.02398,0.02874,0.08048,1851
+"Nigeria cassava","DNA share of plots","Female household head","DNA",0.01184,0.03072,0.08602,1851
+"Nigeria cassava","DNA share of plots","Female household head","Farmer report",-0.006469,0.03208,0.08981,1851
+"Nigeria cassava","DNA share of plots","Female household head","Report minus DNA",-0.01831,0.03853,0.1079,1851

@@ -1,0 +1,5 @@
+"Country","Households whose share changed","Median absolute change in share","Coefficient","SE","Food groups per median change","95% lower","95% upper","In SD of the score"
+"Ethiopia",1358,0.2205,-0.09229,0.1825,-0.02035,-0.09919,0.05849,-0.01388
+"Malawi",541,0.7173,0.705,0.175,0.5057,0.2598,0.7517,0.2316
+"Nigeria",704,1,0.332,0.1416,0.332,0.05459,0.6095,0.1729
+"Tanzania",328,1,0.4259,0.1835,0.4259,0.06631,0.7855,0.2247

@@ -1,0 +1,8 @@
+"file","variable","label","matched_on","n_rows","n_nonmissing","value_labels"
+"data/raw/kenya/cimmyt_panel/Kenya Rural Household Panel Survey - Household and maize data 2010 & 2013 blurred.sav","hybrid","Used certified maize seeds","name+label",2206,2206,"0=No; 1=Yes"
+"data/raw/kenya/cimmyt_panel/Kenya Rural Household Panel Survey - Household and maize data 2010 & 2013 blurred.sav","gender","Farmer's Gender","name+label+value_labels",2206,2206,"0=female; 1=male"
+"data/raw/kenya/cimmyt_panel/Kenya Rural Household Panel Survey - Household and maize data 2010 & 2013 blurred.sav","fert_use","Fertilizer Use (Yes/No)","label",2206,2206,""
+"data/raw/kenya/cimmyt_panel/Kenya Rural Household Panel Survey - Household and maize data 2010 & 2013 blurred.sav","fert_qua","Fertilizer Quantity (kg)","label",2206,2206,""
+"data/raw/kenya/cimmyt_panel/Kenya Rural Household Panel Survey - Household and maize data 2010 & 2013 blurred.sav","fert_qua_kh","Fertilizer Quantity (kg/ha)","label",2206,2206,""
+"data/raw/kenya/cimmyt_panel/Kenya Rural Household Panel Survey - Household and maize data 2010 & 2013 blurred.sav","heard_new_var","Heard about new varieties","label",2206,2206,"=No"
+"data/raw/kenya/cimmyt_panel/Kenya Rural Household Panel Survey - Household and maize data 2010 & 2013 blurred.sav","heard_new_var_past","Heard about new varieties in the past","label",2206,2206,"=No"

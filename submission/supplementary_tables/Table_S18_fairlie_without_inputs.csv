@@ -1,0 +1,205 @@
+"Run","Country","Group","Component","Estimate","95% lower","95% upper","Share of gap","Plots"
+"All covariates","Ethiopia","Female manager","gap",0.05811,0.008562,0.1012,1,7116
+"All covariates","Ethiopia","Female manager","explained",0.04845,0.01929,0.07859,0.8339,7116
+"All covariates","Ethiopia","Female manager","plot_size",0.00477,-0.003298,0.01356,0.08209,7116
+"All covariates","Ethiopia","Female manager","inputs",0.03121,0.00844,0.0444,0.5372,7116
+"All covariates","Ethiopia","Female manager","tenure",-0.003286,-0.008702,0.003391,-0.05655,7116
+"All covariates","Ethiopia","Female manager","education",6.538e-05,-0.001942,0.004091,0.001125,7116
+"All covariates","Ethiopia","Female manager","hh_size",0.01565,0.003614,0.03976,0.2694,7116
+"All covariates","Ethiopia","Female manager","crop",0.008392,-0.007071,0.03922,0.1444,7116
+"All covariates","Ethiopia","Female manager","location",-0.002978,-0.008752,0.00116,-0.05125,7116
+"All covariates","Ethiopia","Female manager","wealth",-0.005376,-0.01865,0.005358,-0.09252,7116
+"All covariates","Ethiopia","Poorest 40%","gap",-0.007874,-0.05362,0.05141,,7143
+"All covariates","Ethiopia","Poorest 40%","explained",-0.01905,-0.07258,0.004702,,7143
+"All covariates","Ethiopia","Poorest 40%","plot_size",-0.0007146,-0.004855,0.002251,,7143
+"All covariates","Ethiopia","Poorest 40%","inputs",-0.003805,-0.02049,0.02124,,7143
+"All covariates","Ethiopia","Poorest 40%","tenure",2.96e-06,-0.00374,0.001035,,7143
+"All covariates","Ethiopia","Poorest 40%","education",-0.0002078,-0.002757,0.002395,,7143
+"All covariates","Ethiopia","Poorest 40%","hh_size",-0.01925,-0.06297,-0.006958,,7143
+"All covariates","Ethiopia","Poorest 40%","crop",0.004899,-0.01977,0.02865,,7143
+"All covariates","Ethiopia","Poorest 40%","location",3.332e-05,-0.006106,0.00739,,7143
+"All covariates","Malawi","Female manager","gap",0.1358,0.07847,0.1994,1,4861
+"All covariates","Malawi","Female manager","explained",0.04074,0.009226,0.06493,0.2999,4861
+"All covariates","Malawi","Female manager","plot_size",0.005457,-0.003135,0.0123,0.04017,4861
+"All covariates","Malawi","Female manager","inputs",0.004638,-0.004743,0.01265,0.03414,4861
+"All covariates","Malawi","Female manager","tenure",0.0004897,-0.001884,0.002767,0.003605,4861
+"All covariates","Malawi","Female manager","education",0.007484,-0.002413,0.01666,0.0551,4861
+"All covariates","Malawi","Female manager","hh_size",0.008247,0.001568,0.01598,0.06072,4861
+"All covariates","Malawi","Female manager","crop",0.004711,-0.001652,0.01409,0.03468,4861
+"All covariates","Malawi","Female manager","location",4.966e-05,-0.007788,0.006468,0.0003656,4861
+"All covariates","Malawi","Female manager","wealth",0.009667,0.001059,0.01949,0.07117,4861
+"All covariates","Malawi","Poorest 40%","gap",0.08937,0.04309,0.136,1,4885
+"All covariates","Malawi","Poorest 40%","explained",0.06977,0.04192,0.0933,0.7807,4885
+"All covariates","Malawi","Poorest 40%","plot_size",0.006967,0.0004975,0.0146,0.07795,4885
+"All covariates","Malawi","Poorest 40%","inputs",0.02343,0.00928,0.03524,0.2622,4885
+"All covariates","Malawi","Poorest 40%","tenure",0.003066,-0.003416,0.009738,0.03431,4885
+"All covariates","Malawi","Poorest 40%","education",0.02314,0.005064,0.043,0.2589,4885
+"All covariates","Malawi","Poorest 40%","hh_size",0.009652,0.002062,0.01943,0.108,4885
+"All covariates","Malawi","Poorest 40%","crop",0.004744,-0.002216,0.01229,0.05308,4885
+"All covariates","Malawi","Poorest 40%","location",-0.001224,-0.006838,0.01,-0.0137,4885
+"All covariates","Mali","Female manager","gap",0.05644,0.01251,0.1034,1,23351
+"All covariates","Mali","Female manager","explained",-0.009383,-0.04424,0.03342,-0.1662,23351
+"All covariates","Mali","Female manager","plot_size",0.006155,-0.01376,0.02702,0.1091,23351
+"All covariates","Mali","Female manager","inputs",0.03649,0.02561,0.05604,0.6466,23351
+"All covariates","Mali","Female manager","tenure",-0.002182,-0.006118,0.0008695,-0.03866,23351
+"All covariates","Mali","Female manager","education",0.0009699,-0.0006108,0.00438,0.01719,23351
+"All covariates","Mali","Female manager","hh_size",-0.001114,-0.005574,0.003361,-0.01973,23351
+"All covariates","Mali","Female manager","crop",-0.03723,-0.05484,-0.01799,-0.6597,23351
+"All covariates","Mali","Female manager","location",-0.009922,-0.02883,0.002139,-0.1758,23351
+"All covariates","Mali","Female manager","wealth",-0.00255,-0.007401,0.001842,-0.04519,23351
+"All covariates","Mali","Poorest 40%","gap",0.0277,-0.01119,0.06287,,23351
+"All covariates","Mali","Poorest 40%","explained",0.01071,-0.006886,0.02716,,23351
+"All covariates","Mali","Poorest 40%","plot_size",0.001825,-0.001964,0.004675,,23351
+"All covariates","Mali","Poorest 40%","inputs",0.01431,-0.0003708,0.02736,,23351
+"All covariates","Mali","Poorest 40%","tenure",0.0009019,-0.001233,0.004023,,23351
+"All covariates","Mali","Poorest 40%","education",-0.006778,-0.01499,0.0002697,,23351
+"All covariates","Mali","Poorest 40%","hh_size",0.002022,-0.009658,0.007948,,23351
+"All covariates","Mali","Poorest 40%","crop",0.0003635,-0.002993,0.005657,,23351
+"All covariates","Mali","Poorest 40%","location",-0.00194,-0.007434,0.003125,,23351
+"All covariates","Niger","Female manager","gap",0.005377,-0.002251,0.01419,,5615
+"All covariates","Niger","Female manager","explained",0.0007963,-0.002678,0.003928,,5615
+"All covariates","Niger","Female manager","plot_size",-0.000969,-0.003925,0.000556,,5615
+"All covariates","Niger","Female manager","inputs",0.0003214,-0.0004963,0.001069,,5615
+"All covariates","Niger","Female manager","tenure",0.0005354,-0.002687,0.002794,,5615
+"All covariates","Niger","Female manager","education",2.312e-05,-0.0008491,0.0006204,,5615
+"All covariates","Niger","Female manager","hh_size",0.001694,-0.001421,0.006227,,5615
+"All covariates","Niger","Female manager","crop",0.001182,-0.000837,0.002652,,5615
+"All covariates","Niger","Female manager","location",-0.0003988,-0.003456,0.003593,,5615
+"All covariates","Niger","Female manager","wealth",-0.001591,-0.006728,0.001776,,5615
+"All covariates","Niger","Poorest 40%","gap",0.0005309,-0.009299,0.008825,,5632
+"All covariates","Niger","Poorest 40%","explained",0.006109,-0.01622,0.01433,,5632
+"All covariates","Niger","Poorest 40%","plot_size",-0.0003337,-0.001094,0.001302,,5632
+"All covariates","Niger","Poorest 40%","inputs",0.0008862,-0.0005874,0.003735,,5632
+"All covariates","Niger","Poorest 40%","tenure",-0.0005206,-0.0009941,0.003935,,5632
+"All covariates","Niger","Poorest 40%","education",3.622e-05,-0.001686,0.0004846,,5632
+"All covariates","Niger","Poorest 40%","hh_size",-0.002833,-0.02824,0.008505,,5632
+"All covariates","Niger","Poorest 40%","crop",-0.00104,-0.00255,3.468e-05,,5632
+"All covariates","Niger","Poorest 40%","location",0.009914,-0.002266,0.01446,,5632
+"All covariates","Nigeria","Female manager","gap",-0.03011,-0.07043,0.009289,,7944
+"All covariates","Nigeria","Female manager","explained",-0.02647,-0.04996,-0.009471,,7944
+"All covariates","Nigeria","Female manager","plot_size",-0.01549,-0.02546,-0.006692,,7944
+"All covariates","Nigeria","Female manager","inputs",0.008716,0.001392,0.01924,,7944
+"All covariates","Nigeria","Female manager","tenure",-0.001294,-0.005378,0.002076,,7944
+"All covariates","Nigeria","Female manager","education",-0.002886,-0.006416,-0.0003091,,7944
+"All covariates","Nigeria","Female manager","hh_size",0.006318,-0.004808,0.01606,,7944
+"All covariates","Nigeria","Female manager","crop",-0.01267,-0.02479,-0.001405,,7944
+"All covariates","Nigeria","Female manager","location",0.0002421,-0.006786,0.006059,,7944
+"All covariates","Nigeria","Female manager","wealth",-0.009399,-0.02604,0.004823,,7944
+"All covariates","Nigeria","Poorest 40%","gap",0.04969,0.01945,0.08164,1,7985
+"All covariates","Nigeria","Poorest 40%","explained",0.007742,-0.01725,0.04051,0.1558,7985
+"All covariates","Nigeria","Poorest 40%","plot_size",0.01462,0.004081,0.02218,0.2943,7985
+"All covariates","Nigeria","Poorest 40%","inputs",-0.01064,-0.0159,-0.0009423,-0.2141,7985
+"All covariates","Nigeria","Poorest 40%","tenure",0.00356,-0.0002288,0.008032,0.07165,7985
+"All covariates","Nigeria","Poorest 40%","education",0.002445,-4.163e-07,0.0064,0.04919,7985
+"All covariates","Nigeria","Poorest 40%","hh_size",-0.02936,-0.05462,-0.0002907,-0.5909,7985
+"All covariates","Nigeria","Poorest 40%","crop",0.0177,0.006717,0.03253,0.3561,7985
+"All covariates","Nigeria","Poorest 40%","location",0.00942,-0.001782,0.01678,0.1896,7985
+"All covariates","Tanzania","Female manager","gap",0.09621,0.05102,0.1417,1,4803
+"All covariates","Tanzania","Female manager","explained",0.02672,0.01028,0.04336,0.2778,4803
+"All covariates","Tanzania","Female manager","plot_size",0.009123,0.00198,0.01608,0.09483,4803
+"All covariates","Tanzania","Female manager","inputs",0.005292,-6.99e-05,0.01221,0.055,4803
+"All covariates","Tanzania","Female manager","tenure",-0.0003168,-0.004233,0.002932,-0.003293,4803
+"All covariates","Tanzania","Female manager","education",-0.0001914,-0.003255,0.00172,-0.00199,4803
+"All covariates","Tanzania","Female manager","hh_size",0.02496,0.01342,0.03989,0.2594,4803
+"All covariates","Tanzania","Female manager","crop",0.01324,0.005929,0.02174,0.1377,4803
+"All covariates","Tanzania","Female manager","location",-0.002149,-0.006155,0.003428,-0.02234,4803
+"All covariates","Tanzania","Female manager","wealth",-0.02324,-0.03727,-0.009884,-0.2415,4803
+"All covariates","Tanzania","Poorest 40%","gap",0.04674,0.000834,0.09053,1,4815
+"All covariates","Tanzania","Poorest 40%","explained",-0.03755,-0.06792,-0.007755,-0.8036,4815
+"All covariates","Tanzania","Poorest 40%","plot_size",-0.008858,-0.01628,-0.003955,-0.1895,4815
+"All covariates","Tanzania","Poorest 40%","inputs",0.006819,0.003147,0.01488,0.1459,4815
+"All covariates","Tanzania","Poorest 40%","tenure",0.002265,-0.001537,0.006152,0.04847,4815
+"All covariates","Tanzania","Poorest 40%","education",0.0004061,-0.002027,0.004506,0.008689,4815
+"All covariates","Tanzania","Poorest 40%","hh_size",-0.04317,-0.07194,-0.01798,-0.9238,4815
+"All covariates","Tanzania","Poorest 40%","crop",-0.003139,-0.01264,0.002326,-0.06716,4815
+"All covariates","Tanzania","Poorest 40%","location",0.008123,-0.001039,0.01835,0.1738,4815
+"Without plot size and inputs","Ethiopia","Female manager","gap",0.05835,0.015,0.09595,1,7131
+"Without plot size and inputs","Ethiopia","Female manager","explained",0.01942,0.0002384,0.04532,0.3329,7131
+"Without plot size and inputs","Ethiopia","Female manager","tenure",0.002314,-0.003478,0.009756,0.03965,7131
+"Without plot size and inputs","Ethiopia","Female manager","education",0.0001415,-0.002068,0.005062,0.002425,7131
+"Without plot size and inputs","Ethiopia","Female manager","hh_size",0.02225,0.006174,0.04266,0.3814,7131
+"Without plot size and inputs","Ethiopia","Female manager","crop",-0.001628,-0.01279,0.01962,-0.0279,7131
+"Without plot size and inputs","Ethiopia","Female manager","location",0.002245,-0.004592,0.007434,0.03848,7131
+"Without plot size and inputs","Ethiopia","Female manager","wealth",-0.005903,-0.0188,0.004321,-0.1012,7131
+"Without plot size and inputs","Ethiopia","Poorest 40%","gap",-0.00772,-0.05366,0.03465,,7159
+"Without plot size and inputs","Ethiopia","Poorest 40%","explained",-0.0223,-0.06896,-0.006241,,7159
+"Without plot size and inputs","Ethiopia","Poorest 40%","tenure",-9.65e-06,-0.003545,0.003564,,7159
+"Without plot size and inputs","Ethiopia","Poorest 40%","education",-0.0002745,-0.003565,0.002908,,7159
+"Without plot size and inputs","Ethiopia","Poorest 40%","hh_size",-0.02776,-0.07301,-0.01573,,7159
+"Without plot size and inputs","Ethiopia","Poorest 40%","crop",0.004778,-0.02107,0.02778,,7159
+"Without plot size and inputs","Ethiopia","Poorest 40%","location",0.0009701,-0.009294,0.0134,,7159
+"Without plot size and inputs","Malawi","Female manager","gap",0.1353,0.07622,0.1911,1,4934
+"Without plot size and inputs","Malawi","Female manager","explained",0.03043,0.006313,0.0535,0.2249,4934
+"Without plot size and inputs","Malawi","Female manager","tenure",0.0006008,-0.00116,0.003453,0.004441,4934
+"Without plot size and inputs","Malawi","Female manager","education",0.009187,9.825e-05,0.01869,0.0679,4934
+"Without plot size and inputs","Malawi","Female manager","hh_size",0.007331,0.0003776,0.01444,0.05419,4934
+"Without plot size and inputs","Malawi","Female manager","crop",0.001843,-0.004705,0.009889,0.01362,4934
+"Without plot size and inputs","Malawi","Female manager","location",0.0001284,-0.008399,0.007685,0.0009492,4934
+"Without plot size and inputs","Malawi","Female manager","wealth",0.01134,0.001047,0.02511,0.0838,4934
+"Without plot size and inputs","Malawi","Poorest 40%","gap",0.08657,0.02629,0.1421,1,4958
+"Without plot size and inputs","Malawi","Poorest 40%","explained",0.04956,0.02357,0.07135,0.5724,4958
+"Without plot size and inputs","Malawi","Poorest 40%","tenure",0.004349,-0.002713,0.01189,0.05024,4958
+"Without plot size and inputs","Malawi","Poorest 40%","education",0.02819,0.006303,0.0463,0.3256,4958
+"Without plot size and inputs","Malawi","Poorest 40%","hh_size",0.01008,0.001573,0.01935,0.1164,4958
+"Without plot size and inputs","Malawi","Poorest 40%","crop",0.008924,0.0007884,0.01813,0.1031,4958
+"Without plot size and inputs","Malawi","Poorest 40%","location",-0.001983,-0.009315,0.01144,-0.0229,4958
+"Without plot size and inputs","Mali","Female manager","gap",0.0562,0.003162,0.1033,1,23769
+"Without plot size and inputs","Mali","Female manager","explained",-0.04058,-0.06825,-0.01031,-0.7219,23769
+"Without plot size and inputs","Mali","Female manager","tenure",-0.00143,-0.005267,0.004012,-0.02544,23769
+"Without plot size and inputs","Mali","Female manager","education",0.001189,-0.001199,0.003642,0.02115,23769
+"Without plot size and inputs","Mali","Female manager","hh_size",-0.0005337,-0.006378,0.004182,-0.009495,23769
+"Without plot size and inputs","Mali","Female manager","crop",-0.03037,-0.05395,-0.007561,-0.5404,23769
+"Without plot size and inputs","Mali","Female manager","location",-0.005013,-0.02346,0.006154,-0.08919,23769
+"Without plot size and inputs","Mali","Female manager","wealth",-0.004415,-0.00972,0.001487,-0.07855,23769
+"Without plot size and inputs","Mali","Poorest 40%","gap",0.02869,-0.001798,0.06605,,23776
+"Without plot size and inputs","Mali","Poorest 40%","explained",-0.003793,-0.02011,0.01139,,23776
+"Without plot size and inputs","Mali","Poorest 40%","tenure",-0.0001208,-0.003883,0.005197,,23776
+"Without plot size and inputs","Mali","Poorest 40%","education",-0.003666,-0.01229,0.005886,,23776
+"Without plot size and inputs","Mali","Poorest 40%","hh_size",0.001423,-0.01092,0.00732,,23776
+"Without plot size and inputs","Mali","Poorest 40%","crop",-0.0004398,-0.005039,0.00528,,23776
+"Without plot size and inputs","Mali","Poorest 40%","location",-0.0009907,-0.004383,0.003193,,23776
+"Without plot size and inputs","Niger","Female manager","gap",0.00537,-0.002423,0.01346,,5646
+"Without plot size and inputs","Niger","Female manager","explained",0.0008686,-0.002916,0.00436,,5646
+"Without plot size and inputs","Niger","Female manager","tenure",0.0005805,-0.002345,0.003387,,5646
+"Without plot size and inputs","Niger","Female manager","education",6.403e-06,-0.0008822,0.0008953,,5646
+"Without plot size and inputs","Niger","Female manager","hh_size",0.0018,-0.0004286,0.007062,,5646
+"Without plot size and inputs","Niger","Female manager","crop",0.0008603,-0.001349,0.002398,,5646
+"Without plot size and inputs","Niger","Female manager","location",-0.0005396,-0.003553,0.003316,,5646
+"Without plot size and inputs","Niger","Female manager","wealth",-0.001839,-0.006818,0.0007907,,5646
+"Without plot size and inputs","Niger","Poorest 40%","gap",0.0007236,-0.007985,0.008985,,5732
+"Without plot size and inputs","Niger","Poorest 40%","explained",0.005981,-0.01441,0.01498,,5732
+"Without plot size and inputs","Niger","Poorest 40%","tenure",-0.002188,-0.00222,0.003584,,5732
+"Without plot size and inputs","Niger","Poorest 40%","education",6.537e-05,-0.001787,0.0005142,,5732
+"Without plot size and inputs","Niger","Poorest 40%","hh_size",-0.002803,-0.02344,0.008931,,5732
+"Without plot size and inputs","Niger","Poorest 40%","crop",-0.0005986,-0.001223,6.418e-05,,5732
+"Without plot size and inputs","Niger","Poorest 40%","location",0.01151,-0.002107,0.01579,,5732
+"Without plot size and inputs","Nigeria","Female manager","gap",-0.03011,-0.06812,0.006941,,7944
+"Without plot size and inputs","Nigeria","Female manager","explained",-0.02119,-0.03892,-0.003947,,7944
+"Without plot size and inputs","Nigeria","Female manager","tenure",-0.001555,-0.006294,0.002336,,7944
+"Without plot size and inputs","Nigeria","Female manager","education",-0.002936,-0.006083,0.0002538,,7944
+"Without plot size and inputs","Nigeria","Female manager","hh_size",0.006877,-0.001948,0.02,,7944
+"Without plot size and inputs","Nigeria","Female manager","crop",-0.01296,-0.02815,0.0003236,,7944
+"Without plot size and inputs","Nigeria","Female manager","location",0.000802,-0.006883,0.005429,,7944
+"Without plot size and inputs","Nigeria","Female manager","wealth",-0.01142,-0.03062,0.0004841,,7944
+"Without plot size and inputs","Nigeria","Poorest 40%","gap",0.04969,0.01999,0.08133,1,7985
+"Without plot size and inputs","Nigeria","Poorest 40%","explained",0.006609,-0.02731,0.03955,0.133,7985
+"Without plot size and inputs","Nigeria","Poorest 40%","tenure",0.006214,-0.000262,0.007958,0.125,7985
+"Without plot size and inputs","Nigeria","Poorest 40%","education",0.002679,2.314e-05,0.008103,0.05391,7985
+"Without plot size and inputs","Nigeria","Poorest 40%","hh_size",-0.02772,-0.05796,-0.0003883,-0.5579,7985
+"Without plot size and inputs","Nigeria","Poorest 40%","crop",0.01719,0.006413,0.03677,0.3459,7985
+"Without plot size and inputs","Nigeria","Poorest 40%","location",0.008252,-0.001751,0.01861,0.1661,7985
+"Without plot size and inputs","Tanzania","Female manager","gap",0.09621,0.05087,0.1433,1,4803
+"Without plot size and inputs","Tanzania","Female manager","explained",0.01327,-0.003085,0.02875,0.138,4803
+"Without plot size and inputs","Tanzania","Female manager","tenure",-0.0006055,-0.004631,0.003086,-0.006293,4803
+"Without plot size and inputs","Tanzania","Female manager","education",-0.0003801,-0.003035,0.001313,-0.00395,4803
+"Without plot size and inputs","Tanzania","Female manager","hh_size",0.02721,0.01576,0.04011,0.2828,4803
+"Without plot size and inputs","Tanzania","Female manager","crop",0.01501,0.005341,0.02159,0.156,4803
+"Without plot size and inputs","Tanzania","Female manager","location",-0.002245,-0.006096,0.003788,-0.02334,4803
+"Without plot size and inputs","Tanzania","Female manager","wealth",-0.02572,-0.04001,-0.01218,-0.2673,4803
+"Without plot size and inputs","Tanzania","Poorest 40%","gap",0.0469,0.002625,0.08934,1,4817
+"Without plot size and inputs","Tanzania","Poorest 40%","explained",-0.04315,-0.07388,-0.01638,-0.92,4817
+"Without plot size and inputs","Tanzania","Poorest 40%","tenure",0.001572,-0.001061,0.007553,0.03353,4817
+"Without plot size and inputs","Tanzania","Poorest 40%","education",0.0005271,-0.002324,0.004674,0.01124,4817
+"Without plot size and inputs","Tanzania","Poorest 40%","hh_size",-0.04883,-0.07832,-0.02621,-1.041,4817
+"Without plot size and inputs","Tanzania","Poorest 40%","crop",-0.003209,-0.01239,0.003704,-0.06843,4817
+"Without plot size and inputs","Tanzania","Poorest 40%","location",0.006793,-0.00274,0.01822,0.1449,4817

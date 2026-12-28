@@ -1,0 +1,39 @@
+"Country","Region","Plots","EAs","Gender gap","Poverty gap"
+"Ethiopia","Amhara",1526,26,-0.004201,0.03546
+"Ethiopia","Beneshangul Gumu",665,10,0.02393,-0.01316
+"Ethiopia","Gambela",301,18,0,0
+"Ethiopia","Hareri",353,12,0.1048,-0.08198
+"Ethiopia","Oromia",2121,46,-0.07363,0.007165
+"Ethiopia","SNNPR",2111,41,-0.02726,-0.0005789
+"Malawi","Central Region",2446,42,-0.1057,-0.09753
+"Malawi","Northern Region",443,12,-0.05662,-0.2381
+"Malawi","Southern Region",2092,48,-0.1421,-0.07856
+"Mali","Kayes",4706,148,-0.1072,-0.03337
+"Mali","Koulikoro",4954,133,-0.007966,-0.03989
+"Mali","Mopti",3018,113,0.05488,-0.04286
+"Mali","Segou",4589,155,0.03152,-0.05735
+"Mali","Sikasso",5354,132,-0.1286,-0.01786
+"Niger","Dosso",1425,26,-0.007369,-0.004309
+"Niger","Maradi",1164,29,0.004134,-0.004384
+"Niger","Tahoua/Agadez",967,41,-0.002311,0.003869
+"Niger","Tillaberi",860,25,-0.006542,0.007903
+"Niger","Zinder/Diffa",1354,47,-0.01408,0.005217
+"Nigeria","Abia",401,23,-0.01088,-0.04174
+"Nigeria","Adamawa",541,25,0.03559,0.0267
+"Nigeria","Akwa Ibom",497,24,0.07191,-0.06162
+"Nigeria","Bauchi",707,24,0.05169,-0.008458
+"Nigeria","Benue",425,17,0.002012,-0.03284
+"Nigeria","Ebonyi",239,10,0.02299,0.02276
+"Nigeria","Edo",203,16,-0.006635,-0.1056
+"Nigeria","Enugu",323,18,-0.04496,-0.09219
+"Nigeria","Imo",363,18,-0.03791,0.04154
+"Tanzania","Dodoma",210,11,0.03899,-0.06517
+"Tanzania","Lindi",257,19,-0.1739,-0.002646
+"Tanzania","Mbeya",387,20,0.005506,-0.0004884
+"Tanzania","Morogoro",201,17,-0.1964,-0.03002
+"Tanzania","Mtwara",424,27,-0.0216,0.05243
+"Tanzania","Mwanza",232,11,0.02458,-0.086
+"Tanzania","Ruvuma",315,20,-0.1525,-0.05123
+"Tanzania","Shinyanga",238,11,-0.002589,-0.1347
+"Tanzania","Tabora",331,15,-0.02318,0.04298
+"Tanzania","Tanga",254,16,-0.1687,-0.1118

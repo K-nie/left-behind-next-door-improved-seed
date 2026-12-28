@@ -1,0 +1,26 @@
+"Sample","Measure","Model","Estimate","95% lower","95% upper","Placebo mean","Placebo 97.5th percentile"
+"Six countries","EA variance (log-odds scale)","No village traits",7.763,,,,
+"Six countries","EA variance (log-odds scale)","Geography",7.207,,,,
+"Six countries","EA variance (log-odds scale)","Rainfall",7.754,,,,
+"Six countries","EA variance (log-odds scale)","Village wealth",7.731,,,,
+"Six countries","EA variance (log-odds scale)","Village crop mix",7.505,,,,
+"Six countries","EA variance (log-odds scale)","Geography and rainfall",7.211,,,,
+"Six countries","EA variance (log-odds scale)","All village traits",7.015,,,,
+"Six countries","Drop in EA variance","Geography",0.07156,,,,
+"Six countries","Drop in EA variance","Rainfall",0.00105,,,,
+"Six countries","Drop in EA variance","Village wealth",0.004123,,,,
+"Six countries","Drop in EA variance","Village crop mix",0.03324,,,,
+"Six countries","Drop in EA variance","Geography and rainfall",0.07111,,,,
+"Six countries","Drop in EA variance","All village traits",0.09633,,,,
+"Six countries","Shapley share of EA intercept variance","Geography",0.04273,0.03617,0.06931,,
+"Six countries","Shapley share of EA intercept variance","Rainfall",0.0005927,0.0003315,0.004026,,
+"Six countries","Shapley share of EA intercept variance","Village wealth",0.005775,0.001048,0.0147,,
+"Six countries","Shapley share of EA intercept variance","Village crop mix",0.01328,0.008259,0.02424,,
+"Six countries","Shapley share of EA intercept variance","All village traits",0.06238,0.05441,0.09668,,
+"Ethiopia 2018/19","Drop in EA variance","No village traits",0,,,,
+"Ethiopia 2018/19","Drop in EA variance","Geography and rainfall",0.1487,,,,
+"Ethiopia 2018/19","Drop in EA variance","Community services",0.0585,,,,
+"Ethiopia 2018/19","Drop in EA variance","All village traits",0.2061,,,,
+"Six countries","Intraclass correlation (linear)","Observed and shuffled village labels",0.3959,,,0.001472,0.00429
+"Six countries","Between-village share of gap","Poorest 40%, observed and shuffled",0.3394,,,0.01568,0.1131
+"Six countries","Between-village share of gap","Female manager, observed and shuffled",0.09903,,,-0.00367,0.07624

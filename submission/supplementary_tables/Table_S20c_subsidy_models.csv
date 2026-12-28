@@ -1,0 +1,21 @@
+"Country","Sample","Term","Coefficient","F","p"
+"Ghana 2009/10","All farm households","Poorest 40%",-0.3464,4.137,0.043
+"Ghana 2009/10","All farm households","Female household head",-0.6469,8.526,0.003818
+"Ghana 2009/10","All farm households","North",-0.04483,0.03642,0.8488
+"Ghana 2009/10","All farm households","Urban",0.04356,0.02308,0.8794
+"Ghana 2009/10","Fertiliser users","Poorest 40%",-0.03817,0.0452,0.8318
+"Ghana 2009/10","Fertiliser users","Female household head",-0.129,0.3297,0.5664
+"Ghana 2009/10","Fertiliser users","North",-0.03708,0.02522,0.874
+"Ghana 2009/10","Fertiliser users","Urban",0.1129,0.1273,0.7216
+"Ghana 2009/10","Fertiliser users, with farm area","Poorest 40%",0.04965,0.07898,0.779
+"Ghana 2009/10","Fertiliser users, with farm area","Female household head",0.0267,0.01406,0.9057
+"Ghana 2009/10","Fertiliser users, with farm area","North",-0.05527,0.05589,0.8133
+"Ghana 2009/10","Fertiliser users, with farm area","Urban",0.1496,0.2174,0.6415
+"Nigeria 2012/13","Fertiliser users","Poorest 40%",-0.8874,6.568,0.01096
+"Nigeria 2012/13","Fertiliser users","Female household head",-1.518,1.681,0.196
+"Nigeria 2012/13","Fertiliser users","Household head under 35",-0.2657,0.31,0.5782
+"Nigeria 2012/13","Fertiliser users","North",0.07343,0.01953,0.889
+"Nigeria 2012/13","Fertiliser users, with farm area","Poorest 40%",-0.989,8.212,0.004513
+"Nigeria 2012/13","Fertiliser users, with farm area","Female household head",-1.323,1.242,0.2662
+"Nigeria 2012/13","Fertiliser users, with farm area","Household head under 35",-0.2656,0.3085,0.5791
+"Nigeria 2012/13","Fertiliser users, with farm area","North",-0.2432,0.2038,0.652

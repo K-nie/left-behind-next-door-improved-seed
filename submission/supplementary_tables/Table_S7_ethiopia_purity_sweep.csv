@@ -1,0 +1,18 @@
+"Sample","Model or check","Group","Measure","Estimate","95% lower","95% upper","90% lower","90% upper","SE","p","Equivalence p (2 pp)","Equivalence p (3 pp)","Equivalence p (4 pp)","Equivalence p (5 pp)","Equivalence p (6 pp)","n","Clusters","Share of plots meeting threshold","Estimable"
+"Ethiopia maize","Purity 70% or more","Poorest 40%","DNA",,,,,,,,,,,,,491,120,1,"no"
+"Ethiopia maize","Purity 70% or more","Female manager","DNA",,,,,,,,,,,,,491,120,1,"no"
+"Ethiopia maize","Purity 80% or more","Poorest 40%","DNA",-0.003943,,,,,,,,,,,,491,120,0.9931,"no (99% of plots meet the threshold)"
+"Ethiopia maize","Purity 80% or more","Female manager","DNA",0.00786,,,,,,,,,,,,491,120,0.9931,"no (99% of plots meet the threshold)"
+"Ethiopia maize","Purity 90% or more","Poorest 40%","DNA",-0.09212,-0.1996,0.01439,-0.186,-0.0001969,0.05734,0.1082,0.8958,0.8607,0.8183,0.7687,0.7123,491,120,0.9018,"yes"
+"Ethiopia maize","Purity 90% or more","Female manager","DNA",-0.02387,-0.1179,0.05675,-0.1017,0.0452,0.04616,0.605,0.5334,0.4472,0.3634,0.2857,0.2169,491,120,0.9018,"yes"
+"Ethiopia maize","Purity 95% or more","Poorest 40%","DNA",-0.138,-0.2771,0.02627,-0.2604,0.003074,0.07792,0.07646,0.9351,0.9172,0.8959,0.8707,0.8417,491,120,0.5042,"yes"
+"Ethiopia maize","Purity 95% or more","Female manager","DNA",-0.01178,-0.1617,0.1299,-0.1415,0.1153,0.07637,0.8775,0.4571,0.4057,0.3559,0.3084,0.2639,491,120,0.5042,"yes"
+"Ethiopia maize","Purity 98% or more","Poorest 40%","DNA",-0.07208,-0.1958,0.04795,-0.1656,0.02916,0.06069,0.2349,0.8046,0.756,0.7015,0.642,0.5789,491,120,0.2394,"yes"
+"Ethiopia maize","Purity 98% or more","Female manager","DNA",-0.06944,-0.2058,0.05517,-0.1806,0.04507,0.06674,0.2981,0.7706,0.7227,0.6704,0.6146,0.5563,491,120,0.2394,"yes"
+"Ethiopia maize","Hybrid, purity 95% or more","Poorest 40%","DNA",-0.1241,-0.2646,0.04437,-0.2442,0.01461,0.0781,0.1119,0.9088,0.886,0.8593,0.8288,0.7943,491,120,0.42,"yes"
+"Ethiopia maize","Hybrid, purity 95% or more","Female manager","DNA",0.0322,-0.1257,0.1704,-0.1043,0.1436,0.07587,0.6712,0.5639,0.5116,0.4591,0.4073,0.357,491,120,0.42,"yes"
+"Ethiopia maize","Improved open-pollinated, purity 95% or more","Poorest 40%","DNA",-0.01387,-0.07586,0.05238,-0.06567,0.0433,0.03318,0.676,0.4267,0.3134,0.2155,0.1381,0.08222,491,120,0.08418,"yes"
+"Ethiopia maize","Improved open-pollinated, purity 95% or more","Female manager","DNA",-0.0351,-0.1024,0.03813,-0.09292,0.02719,0.03723,0.3459,0.6574,0.5545,0.4476,0.3445,0.2518,491,120,0.08418,"yes"
+"Ethiopia maize","Wealth ranked by asset index, purity 95% or more","Poorest 40%","DNA",-0.03948,-0.1805,0.1055,-0.1513,0.07626,0.07108,0.5786,0.608,0.5531,0.4971,0.4412,0.3864,491,120,,
+"Ethiopia maize","Wealth ranked by asset index, purity 95% or more","Poorest 40%","Self-report",0.0149,-0.1449,0.1828,-0.1213,0.1564,0.08293,0.8574,0.4755,0.4278,0.3811,0.3361,0.2933,491,120,,
+"Ethiopia maize","Wealth ranked by asset index, purity 95% or more","Poorest 40%","Self-report minus DNA",0.05438,-0.08294,0.1926,-0.05905,0.1708,0.06997,0.4371,0.6884,0.6362,0.5814,0.525,0.468,491,120,,

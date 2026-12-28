@@ -1,0 +1,25 @@
+"Country","Contrast","Gap","95% lower","95% upper","p","Adjusted p"
+"Ethiopia","female head, married - male manager, male head",-0.02039,-0.1152,0.07441,0.6733,0.7695
+"Ethiopia","female head, not married - male manager, male head",-0.03775,-0.07746,0.001968,0.06249,0.15
+"Ethiopia","female manager, male head - male manager, male head",-0.1004,-0.19,-0.01083,0.02803,0.08409
+"Ethiopia","female head (any manager) vs male head",-0.03125,-0.06931,0.006812,0.1076,0.1844
+"Malawi","female head, married - male manager, male head",-0.1498,-0.2586,-0.04105,0.006942,0.02777
+"Malawi","female head, not married - male manager, male head",-0.1481,-0.2207,-0.07548,6.409e-05,0.000769
+"Malawi","female manager, male head - male manager, male head",-0.07543,-0.1384,-0.01241,0.01897,0.06505
+"Malawi","female head (any manager) vs male head",-0.1333,-0.1937,-0.0729,1.523e-05,0.0003655
+"Mali","female head, married - male manager, male head",0.1329,-0.02805,0.2938,0.1056,0.1844
+"Mali","female head, not married - male manager, male head",-0.04619,-0.1746,0.08222,0.4808,0.6787
+"Mali","female manager, male head - male manager, male head",-0.06224,-0.1345,0.009971,0.09115,0.1823
+"Mali","female head (any manager) vs male head",0.01397,-0.1285,0.1565,0.8477,0.8845
+"Niger","female head, married - male manager, male head",-0.01603,-0.02478,-0.007277,0.0003307,0.002645
+"Niger","female head, not married - male manager, male head",-0.008063,-0.02028,0.004157,0.1959,0.2939
+"Niger","female manager, male head - male manager, male head",-0.002288,-0.01273,0.008156,0.6677,0.7695
+"Niger","female head (any manager) vs male head",-0.009665,-0.02021,0.0008764,0.07233,0.1578
+"Nigeria","female head, married - male manager, male head",0.03609,-0.09195,0.1641,0.5806,0.7335
+"Nigeria","female head, not married - male manager, male head",-0.00466,-0.03903,0.02971,0.7905,0.8623
+"Nigeria","female manager, male head - male manager, male head",-0.0124,-0.0548,0.02999,0.5663,0.7335
+"Nigeria","female head (any manager) vs male head",-0.001563,-0.03465,0.03152,0.9262,0.9262
+"Tanzania","female head, married - male manager, male head",-0.08156,-0.1909,0.02779,0.1438,0.23
+"Tanzania","female head, not married - male manager, male head",-0.07798,-0.1332,-0.02275,0.005649,0.02777
+"Tanzania","female manager, male head - male manager, male head",-0.1082,-0.21,-0.006419,0.0372,0.0992
+"Tanzania","female head (any manager) vs male head",-0.07248,-0.125,-0.01999,0.006796,0.02777

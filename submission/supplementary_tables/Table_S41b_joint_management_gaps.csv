@@ -1,0 +1,7 @@
+"Country","Management type","Gap against sole male (pp)","95% lower","95% upper","p","Plots","EAs"
+"Malawi","joint, both sexes",2.125,-5.37,9.62,0.5748,3763,102
+"Malawi","joint, same sex",-15.16,-31.03,0.7218,0.06112,3763,102
+"Malawi","sole female",-10.28,-17.99,-2.57,0.009535,3763,102
+"Nigeria","joint, both sexes",-2.036,-5.81,1.737,0.2895,7711,455
+"Nigeria","joint, same sex",-0.8138,-6.58,4.952,0.7816,7711,455
+"Nigeria","sole female",-0.9299,-5.488,3.628,0.6886,7711,455

@@ -1,0 +1,8 @@
+"Model","Term","Estimate","SE","p","Households"
+"fertiliser share, coupon sample","Improved seed share",0.6592,0.1772,0.0003295,731
+"fertiliser share, coupon sample","Fertiliser share",0.4143,0.1869,0.02895,731
+"coupon","Improved seed share",0.7054,0.1746,0.0001059,731
+"coupon","Any input coupon",-0.1662,0.148,0.2641,731
+"coupon and fertiliser share","Improved seed share",0.6518,0.1758,0.0003454,731
+"coupon and fertiliser share","Any input coupon",-0.2681,0.1498,0.07657,731
+"coupon and fertiliser share","Fertiliser share",0.4875,0.1912,0.01233,731

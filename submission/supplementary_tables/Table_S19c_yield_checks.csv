@@ -1,0 +1,14 @@
+"Model","Term","Estimate","SE","p","Plots"
+"levels, zero-yield plots kept (kg/ha)","Intercept",1739,294,1.627e-07,491
+"levels, zero-yield plots kept (kg/ha)","Improved open-pollinated variety",334.4,470.7,0.4802,491
+"levels, zero-yield plots kept (kg/ha)","Hybrid",408.4,252.1,0.1104,491
+"levels, zero-yield plots kept (kg/ha)","Poorest 40%",-78.33,137.6,0.5713,491
+"levels, zero-yield plots kept (kg/ha)","Female manager",-207.6,141,0.146,491
+"levels, zero-yield plots kept (kg/ha)","DNA improved x poorest 40%",436.8,320.4,0.1779,491
+"levels, zero-yield plots kept (kg/ha)","DNA improved x female manager",152.2,255.1,0.553,491
+"log yield, EA fixed effects","Improved open-pollinated variety",-0.02069,0.1868,0.912,489
+"log yield, EA fixed effects","Hybrid",0.1052,0.1382,0.4479,489
+"log yield, EA fixed effects","Poorest 40%",-0.06143,0.08025,0.4455,489
+"log yield, EA fixed effects","Female manager",-0.1522,0.08804,0.08648,489
+"log yield, EA fixed effects","DNA improved x poorest 40%",0.1786,0.1245,0.1542,489
+"log yield, EA fixed effects","DNA improved x female manager",0.1214,0.1711,0.4794,489

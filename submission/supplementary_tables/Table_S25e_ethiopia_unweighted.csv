@@ -1,0 +1,7 @@
+"Group","Measure","Gap, unweighted","95% lower","95% upper"
+"Poorest 40%","DNA",-0.1064,-0.2274,0.03787
+"Poorest 40%","Farmer report",-0.1271,-0.2484,0.01393
+"Poorest 40%","Report minus DNA",-0.02063,-0.1411,0.1046
+"Female manager","DNA",-0.008333,-0.1318,0.1005
+"Female manager","Farmer report",0.06249,-0.08962,0.2077
+"Female manager","Report minus DNA",0.07082,-0.06822,0.202

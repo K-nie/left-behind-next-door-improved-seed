@@ -1,0 +1,19 @@
+"Sample","Model","Gap (pp)","95% lower","95% upper","Equivalence p (5 pp)","Plots","Households","EAs"
+"Pooled","household fixed effects, survey weights",1.339,-1.76,4.437,0.01028,10331,2055,584
+"Pooled","household fixed effects, each household weighted equally",0.6238,-1.387,2.635,1e-05,10331,2055,584
+"Pooled without Niger","household fixed effects, survey weights",2.097,-2.464,6.658,0.1061,8881,1674,503
+"Pooled without Niger","household fixed effects, each household weighted equally",0.7429,-1.801,3.287,0.0005193,8881,1674,503
+"Pooled without Mali and Niger","household fixed effects, survey weights",1.571,-3.441,6.584,0.09001,2112,449,246
+"Pooled without Mali and Niger","household fixed effects, each household weighted equally",0.5121,-3.092,4.116,0.007328,2112,449,246
+"Ethiopia","household fixed effects, survey weights",3.795,-1.708,9.299,0.334,898,102,49
+"Ethiopia","household fixed effects, each household weighted equally",-1.143,-6.038,3.751,0.06124,898,102,49
+"Malawi","household fixed effects, survey weights",4.406,-5.185,14,0.4517,590,176,70
+"Malawi","household fixed effects, each household weighted equally",0.1297,-6.788,7.047,0.08381,590,176,70
+"Mali","household fixed effects, survey weights",-1.479,-8.522,5.564,0.1636,6769,1225,257
+"Mali","household fixed effects, each household weighted equally",-0.7611,-4.191,2.669,0.007718,6769,1225,257
+"Niger","household fixed effects, survey weights",0.004255,-0.5101,0.5186,4.317e-81,1450,381,81
+"Niger","household fixed effects, each household weighted equally",0.1413,-0.1721,0.4547,4.149e-203,1450,381,81
+"Nigeria","household fixed effects, survey weights",-0.4405,-6.014,5.133,0.05444,520,136,94
+"Nigeria","household fixed effects, each household weighted equally",3.012,-2.214,8.238,0.2279,520,136,94
+"Tanzania","household fixed effects, survey weights",-6.787,-17.19,3.611,0.6319,104,35,33
+"Tanzania","household fixed effects, each household weighted equally",-1.961,-14.65,10.73,0.3194,104,35,33

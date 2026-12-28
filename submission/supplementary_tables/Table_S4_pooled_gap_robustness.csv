@@ -1,0 +1,52 @@
+"Model or check","Group","Gap","95% lower","95% upper","p","Plots"
+"Baseline (primary waves)","Female manager",-0.05246,-0.0699,-0.03503,3.676e-09,54517
+"Baseline (primary waves)","Poorest 40%",-0.03293,-0.04949,-0.01636,9.768e-05,54517
+"Baseline (primary waves)","Remote plot",-0.006422,-0.03271,0.01987,0.6321,54517
+"Baseline (primary waves)","Manager under 35",0.002715,-0.01495,0.02038,0.7633,54517
+"Asset-index wealth","Female manager",-0.04954,-0.06713,-0.03195,3.408e-08,54515
+"Asset-index wealth","Poorest 40% (asset index)",-0.04469,-0.06179,-0.02758,3.035e-07,54515
+"Asset-index wealth","Remote plot",-0.005861,-0.03215,0.02043,0.6622,54515
+"Asset-index wealth","Manager under 35",0.00623,-0.01168,0.02414,0.4955,54515
+"Previous-wave wealth (linked households)","Female manager",-0.06115,-0.09469,-0.02762,0.0003511,19156
+"Previous-wave wealth (linked households)","Poorest 40% (previous wave)",-0.01685,-0.05313,0.01943,0.3628,19156
+"Previous-wave wealth (linked households)","Remote plot",-0.03684,-0.08491,0.01123,0.1331,19156
+"Previous-wave wealth (linked households)","Manager under 35",0.01711,-0.01943,0.05366,0.3586,19156
+"All waves, no remoteness","Female manager",-0.03128,-0.04276,-0.0198,9.271e-08,148305
+"All waves, no remoteness","Poorest 40%",-0.03177,-0.04198,-0.02155,1.092e-09,148305
+"All waves, no remoteness","Manager under 35",0.0006867,-0.01009,0.01147,0.9006,148305
+"Maize plots only","Female manager",-0.1025,-0.1415,-0.06355,2.552e-07,11566
+"Maize plots only","Poorest 40%",-0.031,-0.06837,0.006366,0.1039,11566
+"Maize plots only","Remote plot",-0.04698,-0.0956,0.001628,0.05818,11566
+"Maize plots only","Manager under 35",0.03073,-0.008483,0.06993,0.1246,11566
+"Without Ethiopia","Female manager",-0.05892,-0.07785,-0.03998,1.066e-09,47288
+"Without Ethiopia","Poorest 40%",-0.03963,-0.05629,-0.02296,3.165e-06,47288
+"Without Ethiopia","Remote plot",0.00688,-0.02133,0.03509,0.6327,47288
+"Without Ethiopia","Manager under 35",-0.001845,-0.01941,0.01572,0.8369,47288
+"Without Malawi","Female manager",-0.0304,-0.04795,-0.01285,0.0006867,49568
+"Without Malawi","Poorest 40%",-0.02281,-0.0393,-0.006328,0.006683,49568
+"Without Malawi","Remote plot",-0.009382,-0.03455,0.01578,0.4649,49568
+"Without Malawi","Manager under 35",-0.003464,-0.02155,0.01462,0.7073,49568
+"Without Mali","Female manager",-0.05311,-0.07173,-0.0345,2.238e-08,30789
+"Without Mali","Poorest 40%",-0.03565,-0.05407,-0.01723,0.000149,30789
+"Without Mali","Remote plot",-0.01201,-0.03968,0.01565,0.3948,30789
+"Without Mali","Manager under 35",0.005112,-0.01425,0.02447,0.6048,30789
+"Without Niger","Female manager",-0.06134,-0.08212,-0.04055,7.291e-09,48756
+"Without Niger","Poorest 40%",-0.03922,-0.05903,-0.01941,0.0001044,48756
+"Without Niger","Remote plot",-0.00789,-0.03916,0.02338,0.621,48756
+"Without Niger","Manager under 35",0.004371,-0.01681,0.02555,0.6859,48756
+"Without Nigeria","Female manager",-0.06356,-0.08327,-0.04386,2.589e-10,46573
+"Without Nigeria","Poorest 40%",-0.02889,-0.04806,-0.00971,0.003154,46573
+"Without Nigeria","Remote plot",-0.01984,-0.04955,0.009874,0.1907,46573
+"Without Nigeria","Manager under 35",0.006967,-0.01304,0.02698,0.495,46573
+"Without Tanzania","Female manager",-0.04465,-0.06354,-0.02577,3.58e-06,49611
+"Without Tanzania","Poorest 40%",-0.02768,-0.04525,-0.0101,0.002031,49611
+"Without Tanzania","Remote plot",0.000308,-0.02932,0.02994,0.9837,49611
+"Without Tanzania","Manager under 35",0.005634,-0.01341,0.02468,0.5621,49611
+"Group alone, country fixed effects","Poorest 40%",-0.03469,-0.05134,-0.01804,4.44e-05,54786
+"Group alone, region fixed effects (linear probability)","Poorest 40%",-0.0302,-0.04709,-0.01331,0.0004585,54886
+"Group alone, country fixed effects","Female manager",-0.05633,-0.07407,-0.03859,4.899e-10,54541
+"Group alone, region fixed effects (linear probability)","Female manager",-0.06798,-0.08846,-0.04749,7.883e-11,54605
+"Group alone, country fixed effects","Manager under 35",0.002866,-0.0156,0.02133,0.7609,54522
+"Group alone, region fixed effects (linear probability)","Manager under 35",0.0075,-0.01018,0.02518,0.4057,54586
+"Group alone, country fixed effects","Remote plot",-0.006217,-0.0327,0.02027,0.6455,54781
+"Group alone, region fixed effects (linear probability)","Remote plot",-0.003658,-0.03272,0.0254,0.8051,54878

@@ -1,0 +1,9 @@
+"Group","In group","DNA improved","Plots","Zero or missing yield"
+"Poorest 40%","no","no",153,2
+"Poorest 40%","no","yes",147,0
+"Poorest 40%","yes","no",121,0
+"Poorest 40%","yes","yes",70,0
+"Female manager","no","no",228,2
+"Female manager","no","yes",181,0
+"Female manager","yes","no",46,0
+"Female manager","yes","yes",36,0

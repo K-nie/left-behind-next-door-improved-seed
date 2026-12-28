@@ -1,0 +1,80 @@
+"claim","reported","computed","match"
+"primary-wave plots",54886,54886,TRUE
+"regions mapped",79,79,TRUE
+"regions total",93,93,TRUE
+"Niger max region %",17,17,TRUE
+"Nigeria max region %",70,70,TRUE
+"Ghana lower %",21,21,TRUE
+"Ghana upper %",26,26,TRUE
+"Kenya hybrid 2013 %",79,79,TRUE
+"Kenya hybrid 2010 %",67,67,TRUE
+"pooled female gap",-5.2,-5.2,TRUE
+"pooled poorest gap",-3.3,-3.3,TRUE
+"maize female gap",-10.3,-10.3,TRUE
+"Malawi female AME",-12,-12,TRUE
+"Tanzania female AME",-8.3,-8.3,TRUE
+"Ethiopia remote AME",-8.6,-8.6,TRUE
+"ETH female mgr in male-headed",-10,-10,TRUE
+"TZA female mgr in male-headed",-10.8,-10.8,TRUE
+"Kenya female pooled",-7,-7,TRUE
+"Kenya poorest pooled",-7.8,-7.8,TRUE
+"Erreygers pro-rich count",12,12,TRUE
+"Erreygers country-waves",17,17,TRUE
+"Fairlie Malawi gender share %",30,30,TRUE
+"Fairlie Tanzania gender share %",28,28,TRUE
+"Fairlie Malawi poverty share %",78,78,TRUE
+"LPM Malawi gender %",28,28,TRUE
+"LPM Tanzania gender %",23,23,TRUE
+"LPM Malawi poverty %",68,68,TRUE
+"MAIHDA stratum VPC %",0.3,0.3,TRUE
+"MAIHDA PCV lo %",60,60,TRUE
+"MAIHDA EA share %",68,68,TRUE
+"MAIHDA min stratum %",6.4,6.4,TRUE
+"MAIHDA max stratum %",11.6,11.6,TRUE
+"NGA DNA poverty",-4.7,-4.7,TRUE
+"NGA report poverty",-3.3,-3.3,TRUE
+"NGA DNA poverty, non-roster local",-6,-6,TRUE
+"ETH DNA poverty",-13.8,-13.8,TRUE
+"ETH report poverty",-17.1,-17.1,TRUE
+"ETH 90% purity",-9.2,-9.2,TRUE
+"ETH 98% purity",-7.2,-7.2,TRUE
+"ETH hybrid gap",-12.4,-12.4,TRUE
+"ETH OPV gap",-1.4,-1.4,TRUE
+"variety age, poor",15,15,TRUE
+"variety age, rest",15,15,TRUE
+"ETH DNA female mgr",-1.2,-1.2,TRUE
+"ETH DNA female head",-3.2,-3.2,TRUE
+"NGA DNA female head",1.6,1.6,TRUE
+"report local, male-headed %",19,19,TRUE
+"report local, female-headed %",25,25,TRUE
+"yield gain",0.27,0.27,TRUE
+"noninf poor A p",0.01,0.01,TRUE
+"noninf poor B p",0.017,0.017,TRUE
+"noninf female B p",0.026,0.026,TRUE
+"noninf female A p",0.055,0.055,TRUE
+"zones",53,53,TRUE
+"resid df",61,61,TRUE
+"female maize kg/ha",-39,-39,TRUE
+"ETH DNA poverty kg/ha",-53,-53,TRUE
+"HDDS Malawi",0.71,0.71,TRUE
+"HDDS Tanzania",0.43,0.43,TRUE
+"HDDS Nigeria",0.33,0.33,TRUE
+"HDDS Ethiopia",-0.09,-0.09,TRUE
+"heterogeneity p",0.017,0.017,TRUE
+"I2 %",71,71,TRUE
+"pooled HDDS",0.38,0.38,TRUE
+"pooled + controls",0.4,0.4,TRUE
+"pooled weighted",0.29,0.29,TRUE
+"common HDDS",0.26,0.26,TRUE
+"common consumption",0.05,0.05,TRUE
+"Nigeria lead",-0.11,-0.11,TRUE
+"Kenya HFIAS",-1.2,-1.2,TRUE
+"Kenya HFIAS SE",0.51,0.51,TRUE
+"Kenya switchers",274,274,TRUE
+"Ghana subsidy Q1 %",6.5,6.5,TRUE
+"Ghana subsidy Q5 %",13.7,13.7,TRUE
+"Ghana female head %",6.1,6.1,TRUE
+"Ghana male head %",11.5,11.5,TRUE
+"Nigeria female head govt %",0.3,0.3,TRUE
+"Nigeria male head govt %",2.6,2.6,TRUE
+"crop contrast remote diff",5.2,5.2,TRUE

@@ -1,0 +1,31 @@
+"Country","Contrast","Gap (pp)","95% lower","95% upper","p","Plots","Households","EAs"
+"Ethiopia","Women in male-headed households, all-female plots",-11.71,-32.77,0.8734,0.07808,43,15,13
+"Ethiopia","Women in male-headed households, mixed plots",-4.055,-8.963,0.9591,0.1081,190,102,49
+"Ethiopia","Female head, married",-0.5747,-8.912,8.795,0.9409,421,113,71
+"Ethiopia","Female head, not married",-2.197,-6.8,3.499,0.4344,772,204,105
+"Ethiopia","All-female minus mixed",-7.651,-28.32,6.005,0.3724,,,
+"Malawi","Women in male-headed households, all-female plots",-9.617,-18.07,-0.6231,0.03604,357,197,82
+"Malawi","Women in male-headed households, mixed plots",-0.4771,-11.91,7.532,0.8448,249,176,70
+"Malawi","Female head, married",-9.756,-22.32,3.766,0.1562,236,119,55
+"Malawi","Female head, not married",-12.83,-20.33,-5.234,0.002002,851,392,91
+"Malawi","All-female minus mixed",-9.14,-19.35,2.873,0.1321,,,
+"Mali","Women in male-headed households, all-female plots",-0.5729,-18.23,9.531,0.8408,94,48,40
+"Mali","Women in male-headed households, mixed plots",-9.51,-16.09,-2.803,0.004004,2980,1223,256
+"Mali","Female head, married",17.13,-8.363,33.59,0.3123,105,33,27
+"Mali","Female head, not married",-1.039,-9.904,11.98,0.9229,258,101,81
+"Mali","All-female minus mixed",8.937,-6.613,18.73,0.2282,,,
+"Niger","Women in male-headed households, all-female plots",-0.7973,-2.436,1.284,0.3423,53,32,28
+"Niger","Women in male-headed households, mixed plots",-0.3362,-1.505,0.7305,0.5185,592,381,81
+"Niger","Female head, married",-1.613,-3.021,-0.8006,0,72,36,29
+"Niger","Female head, not married",-1.025,-2.379,0.2007,0.1081,266,135,89
+"Niger","All-female minus mixed",-0.4611,-2.024,1.776,0.5546,,,
+"Nigeria","Women in male-headed households, all-female plots",2.326,-5.23,12.4,0.5626,191,98,77
+"Nigeria","Women in male-headed households, mixed plots",-3.804,-7.539,1.319,0.1321,205,136,94
+"Nigeria","Female head, married",0.2782,-10.7,16.53,0.9409,61,30,26
+"Nigeria","Female head, not married",-0.8153,-4.916,3.635,0.7267,1171,544,238
+"Nigeria","All-female minus mixed",6.129,-1.335,15.77,0.1241,,,
+"Tanzania","Women in male-headed households, all-female plots",-18.06,-25.35,-8.669,0,138,91,70
+"Tanzania","Women in male-headed households, mixed plots",9.505,-12.65,29.58,0.4845,49,35,33
+"Tanzania","Female head, married",-8.63,-18.57,2.738,0.1361,131,76,63
+"Tanzania","Female head, not married",-7.797,-12.99,-2.478,0.002002,791,482,239
+"Tanzania","All-female minus mixed",-27.56,-48.11,-3.597,0.02603,,,

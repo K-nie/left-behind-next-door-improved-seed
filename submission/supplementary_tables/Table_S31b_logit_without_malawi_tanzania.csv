@@ -1,0 +1,5 @@
+"Sample","Group","Gap (pp)","95% lower","95% upper","p","Plots"
+"Pooled logit without Malawi and Tanzania","Female manager",-0.9271,-2.794,0.9399,0.3304,44662
+"Pooled logit without Malawi and Tanzania","Poorest 40%",-1.094,-2.728,0.5391,0.1892,44662
+"Pooled logit without Malawi and Tanzania","Remote plot",-0.2159,-3.031,2.599,0.8805,44662
+"Pooled logit without Malawi and Tanzania","Manager under 35",-0.119,-2.071,1.833,0.9049,44662
