@@ -43,14 +43,15 @@ tg <- function(p, l) p + labs(tag = l)
 leg <- cowplot::get_legend(pw + theme(legend.position = "right", legend.box = "vertical", legend.spacing.y = unit(1.5, "mm"), legend.key.size = unit(3, "mm")))
 pa <- pa + guides(fill = guide_legend(ncol = 1)) + theme(legend.position = "bottom")
 top <- tg(pw + theme(legend.position = "none"), "a") + tg(pe + theme(legend.position = "none"), "b") + plot_layout(widths = c(bw[2] - bw[1], (be[2] - be[1]) * (bw[4] - bw[3]) / (be[4] - be[3])))
-bottom <- tg(pa, "c") + wrap_elements(full = leg) + plot_spacer() + plot_layout(widths = c(1.2, 0.9, 1.1))
-fig <- (top / bottom) + plot_layout(heights = c(1.6, 0.75)) & theme(plot.tag = element_text(face = "bold", size = 9))
+pa <- pa + theme(legend.position = "right")
+bottom <- tg(pa, "c") + wrap_elements(full = leg) + plot_layout(widths = c(1.6, 1))
+fig <- (top / bottom) + plot_layout(heights = c(1.6, 0.55)) & theme(plot.tag = element_text(face = "bold", size = 9))
 # Shows: Village map: a West Africa and b East Africa, one dot per village coloured by share of plots with improved seed (0-100%), open grey = none; c locator of the six countries.
-# Changed: Ghana regions and the Kenya panel moved to Fig. S1; moved households left out of village shares.
+# Changed: bottom row tightened (locator with its key, then the colour key; no empty block). Earlier: Ghana regions and the Kenya panel moved to Fig. S1; moved households left out of village shares.
 # Methods:
 # 1. LSMS-ISA primary-wave enumeration areas with five or more plots, placed at their (displaced) survey coordinates; Mali, Niger, Nigeria, Ethiopia, Tanzania and Malawi.
 # 2. Plots more than 5 km from their EA's main point (households that moved) are left out.
 # 3. Each dot is the share of the village's plots with improved seed (farmer report); villages with none are open grey circles, drawn under the rest; higher shares drawn on top.
 # 4. Thin grey lines are first-level regions (geoBoundaries); Africa Albers equal-area projection; scale bars 500 km.
-ggsave("output/figures/fig1_village_map.png", fig, width = 174, height = 122, units = "mm", dpi = 600, bg = "white")
+ggsave("output/figures/fig1_village_map.png", fig, width = 174, height = 112, units = "mm", dpi = 600, bg = "white")
 graphics.off()

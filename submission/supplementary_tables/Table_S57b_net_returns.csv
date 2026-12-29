@@ -1,0 +1,6 @@
+"Outcome","Term","Estimate (log points)","SE","p","Units","Switching units"
+"log harvest value per ha","Improved seed",0.1362,0.0398,0.000637,15842,2294
+"log harvest value net of seed value per ha","Improved seed",0.139,0.04106,0.000725,14846,2158
+"log net value per ha, interactions","Improved seed",0.1656,0.06133,0.006986,14846,2158
+"log net value per ha, interactions","Improved seed x women's unit",-0.2777,0.09238,0.002687,14846,2158
+"log net value per ha, interactions","Improved seed x poorest 40%",0.03808,0.07366,0.6053,14846,2158

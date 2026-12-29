@@ -1,0 +1,7 @@
+"Group","Measure","Pooled gap (pp)","95% lower","95% upper","Samples"
+"Women","DNA",0.1231,-4.364,4.61,2
+"Women","Farmer report",0.3916,-4.706,5.489,2
+"Women","Farmer report minus DNA",1.024,-4.92,6.968,2
+"Poorest 40%","DNA",-4.766,-8.254,-1.277,2
+"Poorest 40%","Farmer report",-4.036,-7.839,-0.2335,2
+"Poorest 40%","Farmer report minus DNA",0.4316,-3.846,4.709,2

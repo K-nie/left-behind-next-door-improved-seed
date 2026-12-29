@@ -116,6 +116,16 @@ SHEETS = [
     ("S55b Eth calibrated weights", "Table_S55b_ethiopia_dna_calibrated_weights.csv", "Table S55b Ethiopian DNA gaps with calibrated weights"),
     ("S56a Tanzania 2019 plots", "Table_S56a_tanzania_2019_decision_makers.csv", "Table S56a Tanzania 2019/20 plots by decision-makers"),
     ("S56b Tanzania 2019 gaps", "Table_S56b_tanzania_2019_decision_maker_gaps.csv", "Table S56b Tanzania 2019/20 gaps by decision-makers"),
+    ("S57a Sign and misreporting", "Table_S57a_yield_sign_and_misreporting.csv", "Table S57a Sign-reversal spread and Ethiopian misreporting bound"),
+    ("S57b Net returns", "Table_S57b_net_returns.csv", "Table S57b Gain in harvest value and value net of seed"),
+    ("S57c Seed cost share", "Table_S57c_seed_cost_share.csv", "Table S57c Seed value as a share of harvest value"),
+    ("S58a Asset misclassification", "Table_S58a_asset_misclassification.csv", "Table S58a Asset index against consumption for the poorest 40%"),
+    ("S58b Gender concentration", "Table_S58b_gender_concentration_test.csv", "Table S58b Test of the gender gap in Malawi and Tanzania against the rest"),
+    ("S58c Odds ratios", "Table_S58c_odds_ratios.csv", "Table S58c Odds ratios by country"),
+    ("S58d Tanzania waves", "Table_S58d_tanzania_waves.csv", "Table S58d Tanzanian gaps in every wave"),
+    ("S58e Absolute remoteness", "Table_S58e_absolute_remoteness.csv", "Table S58e Pooled gaps with remoteness by absolute distance"),
+    ("S59a DNA barley rule", "Table_S59a_dna_pooled_barley_rule.csv", "Table S59a Pooled DNA gaps with unnamed barley references counted"),
+    ("S59b Nigeria no plot control", "Table_S59b_nigeria_without_plot_control.csv", "Table S59b Nigerian DNA gaps without the plot-count control"),
 ]
 NOTES = [
     "Gaps and estimates are differences in the probability of using improved seed, as proportions (-0.05 = 5 percentage points lower), unless the column gives another unit.",

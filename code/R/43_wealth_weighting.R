@@ -1,5 +1,5 @@
 # Pooled survey gaps under three weighting schemes, for all six countries and for the four country-waves whose
-# wealth groups come from consumption (Ethiopia, Niger, Nigeria, Tanzania; Malawi 2019 and Mali 2018/19 use the
+# wealth groups come from consumption (Ethiopia, Niger, Nigeria, Tanzania; Malawi 2019 and Mali 2017 use the
 # asset index). Run from the SOCIAL_JUSTICE folder after 01 and 02: Rscript code/R/43_wealth_weighting.R
 # Equal country weights: pooled logit, survey weights rescaled to sum to one within each country (as 09).
 # Population weights: the same model with survey weights not rescaled.

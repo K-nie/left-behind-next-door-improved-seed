@@ -1,0 +1,7 @@
+"Group","Measure","Gap (pp)","95% lower","95% upper","Households"
+"Poorest 40%","DNA",-4.713,-8.603,-0.9498,1851
+"Poorest 40%","Farmer report",-3.274,-7.386,1.15,1851
+"Poorest 40%","Farmer report minus DNA",1.44,-4.043,6.408,1851
+"Female household head","DNA",1.452,-4.986,6.404,1851
+"Female household head","Farmer report",-1.698,-7.901,4.036,1851
+"Female household head","Farmer report minus DNA",-3.15,-10.95,4.83,1851

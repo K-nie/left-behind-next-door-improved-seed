@@ -1,0 +1,7 @@
+"Country","Wave","Primary wave","Group","Gap (pp)","95% lower","95% upper","p","Adjusted p","Plots"
+"Tanzania",3,"Yes","Female manager",-8.332,-13.25,-3.416,0.0008938,0.008866,4906
+"Tanzania",3,"Yes","Poorest 40%",-5.627,-10.24,-1.018,0.01671,0.06684,4906
+"Tanzania",4,"No","Female manager",-3.293,-9.502,2.916,0.2985,0.4975,4070
+"Tanzania",4,"No","Poorest 40%",-2.906,-8.192,2.381,0.2813,0.4893,4070
+"Tanzania",5,"No","Female manager",-1.556,-9.027,5.914,0.683,0.8279,4465
+"Tanzania",5,"No","Poorest 40%",-7.093,-12.51,-1.677,0.01027,0.05868,4465

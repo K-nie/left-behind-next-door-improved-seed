@@ -1,0 +1,13 @@
+"Country","Group","Odds ratio","95% lower","95% upper","Plots"
+"Ethiopia","Poorest 40%",1.231,0.7851,1.931,7229
+"Ethiopia","Female manager",0.6681,0.4383,1.018,7229
+"Malawi","Poorest 40%",0.765,0.624,0.9378,4949
+"Malawi","Female manager",0.6098,0.4829,0.7701,4949
+"Mali","Poorest 40%",0.8141,0.6415,1.033,23728
+"Mali","Female manager",0.6039,0.3697,0.9864,23728
+"Niger","Poorest 40%",0.9174,0.4912,1.714,5761
+"Niger","Female manager",0.6436,0.3269,1.267,5761
+"Nigeria","Poorest 40%",0.8018,0.5769,1.114,7944
+"Nigeria","Female manager",0.9585,0.6876,1.336,7944
+"Tanzania","Poorest 40%",0.7646,0.6135,0.953,4906
+"Tanzania","Female manager",0.6625,0.5155,0.8514,4906
