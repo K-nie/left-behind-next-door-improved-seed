@@ -96,7 +96,7 @@ t2 <- bind_rows(t2,
   data.frame(Section = "Malawi, coupons (pp)", Estimate = c("Seed-coupon receipt, women minus men", "Maize gap, households that used coupon seed", "Maize gap, other households"),
              Value = c(100 * cb$value[cb$stat == "seed_coupon_gap_female"], 100 * c1$est, 100 * c0$est),
              `95% lower` = c(100 * cb$value[cb$stat == "seed_coupon_gap_lo"], 100 * c1$lo, 100 * c0$lo), `95% upper` = c(100 * cb$value[cb$stat == "seed_coupon_gap_hi"], 100 * c1$hi, 100 * c0$hi), check.names = FALSE))
-write.csv(sig(t2), "submission/main_tables/Table2_headline_estimates.csv", row.names = FALSE, na = "")
+write.csv(mutate(t2, across(where(is.numeric), ~ round(.x, 4))), "submission/main_tables/Table2_headline_estimates.csv", row.names = FALSE, na = "")
 print(t2)
 wt <- tb("twfe_weights")
 out(transmute(wt, `Treated observations` = treated_obs, `Share with negative weight` = share_negative, `Sum of negative weights` = sum_negative), "Table_S46b_yield_twfe_weights.csv")
