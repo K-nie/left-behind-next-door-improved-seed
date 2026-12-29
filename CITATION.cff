@@ -13,21 +13,25 @@ authors:
     affiliation: "University of Ghana; University of Wisconsin–Madison"
   - family-names: Abu
     given-names: Pearl
+    orcid: "https://orcid.org/0000-0002-3786-9485"
     affiliation: "University of Ghana"
   - family-names: Dery
-    given-names: Alice Tatiere
+    given-names: Alice Taatiere
     affiliation: "University of Cape Coast"
   - family-names: Nelimor
     given-names: Charles
+    orcid: "https://orcid.org/0000-0001-5112-4917"
     affiliation: "CSIR–Savanna Agricultural Research Institute"
   - family-names: Nketiah
     given-names: Nancy
     affiliation: "University of Cape Coast"
   - family-names: Forchibe
     given-names: Ethelyn
+    orcid: "https://orcid.org/0000-0002-3564-6210"
     affiliation: "University of Bertoua"
   - family-names: Ankamah-Yeboah
     given-names: Theresah
+    orcid: "https://orcid.org/0000-0002-1354-3747"
     affiliation: "University of Ghana"
   - family-names: Utoblo
     given-names: Obaiya Grace
@@ -41,4 +45,5 @@ authors:
     affiliation: "Tennessee State University"
   - family-names: Danso
     given-names: Benjamin Aboagye
+    orcid: "https://orcid.org/0000-0002-0171-4676"
     affiliation: "Akenten Appiah-Menka University of Skills Training and Entrepreneurial Development"
