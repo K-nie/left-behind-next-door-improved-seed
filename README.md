@@ -1,6 +1,6 @@
 # Improved seed use by poor and female farmers in six sub-Saharan African countries: code and result tables
 
-Code and result tables for the paper "Poverty and gender gaps in improved seed use: DNA evidence from Ethiopia and Nigeria and survey evidence from six African countries" by Benjamin Narh-Madey, Pearl Abu, Alice Tatiere Dery, Charles Nelimor, Grace C. Vanderpuije, Ethelyn Forchibe, Theresah Ankamah-Yeboah, Obaiya Grace Utoblo, Comfort Frimpomaa Kwakye, Akua Adu-Gyamfi and Benjamin Aboagye Danso.
+Code and result tables for the paper "Poverty and gender gaps in improved seed use: DNA and survey evidence from six sub-Saharan African countries" by Benjamin Narh-Madey, Pearl Abu, Alice Tatiere Dery, Charles Nelimor, Grace C. Vanderpuije, Ethelyn Forchibe, Theresah Ankamah-Yeboah, Obaiya Grace Utoblo, Comfort Frimpomaa Kwakye, Akua Adu-Gyamfi and Benjamin Aboagye Danso.
 
 The scripts rebuild every table and figure in the paper and its supplement from the survey data. The survey microdata are not included, since their terms of use do not allow redistribution.
 

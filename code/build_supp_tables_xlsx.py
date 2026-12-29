@@ -12,7 +12,7 @@ from openpyxl.styles import Alignment, Font, PatternFill
 
 SRC = sys.argv[1] if len(sys.argv) > 1 else "submission/supplementary_tables"
 OUT = sys.argv[2] if len(sys.argv) > 2 else "submission/supplementary/Supplementary_Tables.xlsx"
-TITLE = "Supplementary tables. Poverty and gender gaps in improved seed use: DNA evidence from Ethiopia and Nigeria and survey evidence from six African countries"
+TITLE = "Supplementary tables. Poverty and gender gaps in improved seed use: DNA and survey evidence from six sub-Saharan African countries"
 
 SHEETS = [
     ("S1 Data sources", "Table_S1_data_sources.csv", "Table S1 Data sources and definitions of improved seed"),
