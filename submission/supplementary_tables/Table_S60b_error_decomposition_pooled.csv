@@ -1,0 +1,11 @@
+"Group","Quantity","Pooled estimate (pp, or rate)","SE","95% lower","95% upper","p"
+"Women","Report gap expected with equal error rates",0.6474,0.6018,-0.5322,1.827,0.282
+"Women","Difference in sensitivity",-0.04386,0.03329,-0.1091,0.02139,0.1877
+"Women","Difference in specificity",-0.01136,0.03185,-0.0738,0.05108,0.7214
+"Women","Part from differences in error rates",-1.881,2.58,-6.937,3.175,0.4659
+"Women","Farmer report minus DNA",-2.821,2.982,-8.667,3.025,0.3442
+"Poorest 40%","Report gap expected with equal error rates",-1.758,0.5345,-2.806,-0.7104,0.001005
+"Poorest 40%","Difference in sensitivity",-0.03123,0.02235,-0.07504,0.01257,0.1623
+"Poorest 40%","Difference in specificity",0.03468,0.01926,-0.003062,0.07242,0.07171
+"Poorest 40%","Part from differences in error rates",-3.527,1.645,-6.751,-0.304,0.03197
+"Poorest 40%","Farmer report minus DNA",2.489,2.175,-1.774,6.753,0.2525

@@ -1,3 +1,8 @@
-"Country","Observed gap (pp)","Share of asset-poor plots not consumption-poor","Share of asset-nonpoor plots consumption-poor","Attenuation factor","Gap divided by factor (pp)","Plots with both measures","Country-waves"
-"Mali",-3.099,0.5488,0.3656,0.08554,-36.23,111274,13
-"Malawi",-6.44,0.5488,0.3656,0.08554,-75.29,111274,13
+"Quantity","Value","95% lower","95% upper"
+"Share of asset-poor plots not consumption-poor","0.5488",,
+"Share of asset-nonpoor plots consumption-poor","0.3656",,
+"Plots with both measures","111300",,
+"Country-waves","13",,
+"Gap, poorest 40% by consumption (pp)","-3.052",-4.351,-2.022
+"Gap, poorest 40% by assets (pp)","-4.1",-5.054,-3.142
+"Asset gap over consumption gap","1.343",0.871,1.912

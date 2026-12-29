@@ -1,6 +1,6 @@
 cff-version: 1.2.0
 message: "If you use this code, please cite it as below."
-title: "DNA fingerprinting and farmer surveys show poor farmers plant less improved seed in six African countries: code and result tables"
+title: "Poverty and gender gaps in improved seed use: DNA evidence from Ethiopia and Nigeria and survey evidence from six African countries: code and result tables"
 version: 2.0.0
 license: MIT
 repository-code: "https://github.com/K-nie/left-behind-next-door-improved-seed"

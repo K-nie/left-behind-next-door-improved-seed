@@ -1,0 +1,33 @@
+"Sample","Group","Quantity","Estimate (pp, or rate)","SE","95% lower","95% upper","Joint test of both rate differences, p"
+"Ethiopia three crops","Poorest 40%","DNA gap",-12.44,4.189,-20.38,-4.069,0.1978
+"Ethiopia three crops","Poorest 40%","Farmer-report gap",-9.632,3.464,-16,-2.817,0.1978
+"Ethiopia three crops","Poorest 40%","Attenuation factor (Se + Sp - 1) of the reference group",0.4786,0.06433,0.3464,0.6056,0.1978
+"Ethiopia three crops","Poorest 40%","Report gap expected with equal error rates",-5.953,2.106,-9.855,-1.762,0.1978
+"Ethiopia three crops","Poorest 40%","Part from differences in error rates",-3.679,2.396,-8.191,1.016,0.1978
+"Ethiopia three crops","Poorest 40%","Farmer report minus DNA",2.807,3.442,-3.49,9.561,0.1978
+"Ethiopia three crops","Poorest 40%","Difference in sensitivity",-0.04853,0.08761,-0.229,0.1122,0.1978
+"Ethiopia three crops","Poorest 40%","Difference in specificity",0.03327,0.0203,-0.008754,0.07261,0.1978
+"Nigeria cassava","Poorest 40%","DNA gap",-7.14,2.16,-11.21,-2.924,0.3203
+"Nigeria cassava","Poorest 40%","Farmer-report gap",-4.862,2.237,-9.111,-0.3599,0.3203
+"Nigeria cassava","Poorest 40%","Attenuation factor (Se + Sp - 1) of the reference group",0.2058,0.04264,0.1222,0.2882,0.3203
+"Nigeria cassava","Poorest 40%","Report gap expected with equal error rates",-1.469,0.5526,-2.626,-0.517,0.3203
+"Nigeria cassava","Poorest 40%","Part from differences in error rates",-3.392,2.262,-7.569,1.254,0.3203
+"Nigeria cassava","Poorest 40%","Farmer report minus DNA",2.278,2.807,-3.098,7.672,0.3203
+"Nigeria cassava","Poorest 40%","Difference in sensitivity",-0.03003,0.02311,-0.07285,0.01757,0.3203
+"Nigeria cassava","Poorest 40%","Difference in specificity",0.04734,0.06091,-0.08022,0.1605,0.3203
+"Ethiopia three crops","Women","DNA gap",1.488,4.89,-7.931,10.86,0.7384
+"Ethiopia three crops","Women","Farmer-report gap",3.774,5.131,-6.009,14.17,0.7384
+"Ethiopia three crops","Women","Attenuation factor (Se + Sp - 1) of the reference group",0.4694,0.05493,0.354,0.5758,0.7384
+"Ethiopia three crops","Women","Report gap expected with equal error rates",0.6986,2.291,-3.647,5.084,0.7384
+"Ethiopia three crops","Women","Part from differences in error rates",3.076,4.134,-5.312,11.12,0.7384
+"Ethiopia three crops","Women","Farmer report minus DNA",2.286,4.371,-6.284,10.69,0.7384
+"Ethiopia three crops","Women","Difference in sensitivity",0.0711,0.09519,-0.1376,0.247,0.7384
+"Ethiopia three crops","Women","Difference in specificity",-0.01277,0.03385,-0.08348,0.04919,0.7384
+"Nigeria cassava","Women","DNA gap",2.872,2.775,-3.17,7.771,0.2414
+"Nigeria cassava","Women","Farmer-report gap",-4.398,3.319,-11.2,1.822,0.2414
+"Nigeria cassava","Women","Attenuation factor (Se + Sp - 1) of the reference group",0.2241,0.03158,0.1633,0.2862,0.2414
+"Nigeria cassava","Women","Report gap expected with equal error rates",0.6436,0.6237,-0.6713,1.799,0.2414
+"Nigeria cassava","Women","Part from differences in error rates",-5.042,3.301,-11.74,1.054,0.2414
+"Nigeria cassava","Women","Farmer report minus DNA",-7.27,4.08,-16.28,0.2625,0.2414
+"Nigeria cassava","Women","Difference in sensitivity",-0.05987,0.03553,-0.1301,0.008366,0.2414
+"Nigeria cassava","Women","Difference in specificity",-0.0004464,0.09419,-0.1743,0.185,0.2414

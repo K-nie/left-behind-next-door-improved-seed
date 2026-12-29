@@ -12,7 +12,7 @@ from openpyxl.styles import Alignment, Font, PatternFill
 
 SRC = sys.argv[1] if len(sys.argv) > 1 else "submission/supplementary_tables"
 OUT = sys.argv[2] if len(sys.argv) > 2 else "submission/supplementary/Supplementary_Tables.xlsx"
-TITLE = "Supplementary tables. DNA fingerprinting and farmer surveys show poor farmers plant less improved seed in six African countries"
+TITLE = "Supplementary tables. Poverty and gender gaps in improved seed use: DNA evidence from Ethiopia and Nigeria and survey evidence from six African countries"
 
 SHEETS = [
     ("S1 Data sources", "Table_S1_data_sources.csv", "Table S1 Data sources and definitions of improved seed"),
@@ -119,13 +119,33 @@ SHEETS = [
     ("S57a Sign and misreporting", "Table_S57a_yield_sign_and_misreporting.csv", "Table S57a Sign-reversal spread and Ethiopian misreporting bound"),
     ("S57b Net returns", "Table_S57b_net_returns.csv", "Table S57b Gain in harvest value and value net of seed"),
     ("S57c Seed cost share", "Table_S57c_seed_cost_share.csv", "Table S57c Seed value as a share of harvest value"),
-    ("S58a Asset misclassification", "Table_S58a_asset_misclassification.csv", "Table S58a Asset index against consumption for the poorest 40%"),
+    ("S58a Asset misclassification", "Table_S58a_asset_misclassification.csv", "Table S58a Asset index against consumption for the poorest 40%, pooled over country-waves with both"),
     ("S58b Gender concentration", "Table_S58b_gender_concentration_test.csv", "Table S58b Test of the gender gap in Malawi and Tanzania against the rest"),
     ("S58c Odds ratios", "Table_S58c_odds_ratios.csv", "Table S58c Odds ratios by country"),
     ("S58d Tanzania waves", "Table_S58d_tanzania_waves.csv", "Table S58d Tanzanian gaps in every wave"),
     ("S58e Absolute remoteness", "Table_S58e_absolute_remoteness.csv", "Table S58e Pooled gaps with remoteness by absolute distance"),
     ("S59a DNA barley rule", "Table_S59a_dna_pooled_barley_rule.csv", "Table S59a Pooled DNA gaps with unnamed barley references counted"),
     ("S59b Nigeria no plot control", "Table_S59b_nigeria_without_plot_control.csv", "Table S59b Nigerian DNA gaps without the plot-count control"),
+    ("S60a Error decomposition", "Table_S60a_error_decomposition.csv", "Table S60a Farmer report against DNA split into attenuation and differential error"),
+    ("S60b Error decomposition pool", "Table_S60b_error_decomposition_pooled.csv", "Table S60b Pooled attenuation and differential-error parts"),
+    ("S61a Coupon interactions", "Table_S61a_coupon_interactions.csv", "Table S61a Malawi female-manager gap with coupon interactions"),
+    ("S61b Coupon subsamples", "Table_S61b_coupon_subsamples.csv", "Table S61b Malawi gaps within coupon and non-coupon households"),
+    ("S61c Coupon receipt", "Table_S61c_coupon_receipt.csv", "Table S61c Malawi seed-coupon receipt by plot manager"),
+    ("S62 Malawi village-household", "Table_S62_malawi_village_household.csv", "Table S62 Malawi gender gap within villages against within households"),
+    ("S63a Gender log odds", "Table_S63a_gender_log_odds.csv", "Table S63a Heterogeneity of the gender gap on the log-odds scale"),
+    ("S63b Conditional logit", "Table_S63b_conditional_logit.csv", "Table S63b Within-village conditional logits by country"),
+    ("S63c Pool weights", "Table_S63c_pool_weights.csv", "Table S63c Weights in the pooled gender gap of the other four countries"),
+    ("S64 Two poverty rankings", "Table_S64_two_poverty_rankings.csv", "Table S64 Survey poverty gap under consumption and asset rankings"),
+    ("S65a Panel structure", "Table_S65a_panel_structure.csv", "Table S65a Units, waves and switches in the yield panel"),
+    ("S65b Persistent errors", "Table_S65b_persistent_errors.csv", "Table S65b Reliability and corrected gain when misreporting persists within units"),
+    ("S65c Yield women", "Table_S65c_yield_women.csv", "Table S65c Yield gain on women's units under further specifications"),
+    ("S65d Net value", "Table_S65d_net_value.csv", "Table S65d Yield gain in net value per hectare, Ethiopia, Mali and Tanzania"),
+    ("S66a Ethiopia barley rule", "Table_S66a_ethiopia_barley_rule.csv", "Table S66a Ethiopian three-crop gaps with unnamed barley references counted"),
+    ("S66b Saved seed by type", "Table_S66b_saved_seed_by_type.csv", "Table S66b Ethiopian maize saved seed and purity by DNA match and poverty"),
+    ("S66c ESS4 full sample", "Table_S66c_ess4_full_sample.csv", "Table S66c Ethiopian farmer-report gaps on the full ESS4 sample"),
+    ("S67a Prior sensitivity", "Table_S67a_prior_sensitivity.csv", "Table S67a Bayesian pool of the DNA poverty gap under four prior scales"),
+    ("S67b Nigeria roster", "Table_S67b_nigeria_roster.csv", "Table S67b Nigerian DNA households in and outside the variety roster"),
+    ("S67c Seller tests adjusted", "Table_S67c_seller_bh.csv", "Table S67c Seed-supply interactions with Benjamini-Hochberg adjustment"),
 ]
 NOTES = [
     "Gaps and estimates are differences in the probability of using improved seed, as proportions (-0.05 = 5 percentage points lower), unless the column gives another unit.",

@@ -5,16 +5,15 @@
 "DNA gap, poorest 40% (pp)","Pooled, asset index in both",-4.467,-7.843,-1.09
 "Report minus DNA, poorest 40% (pp)","Pooled (90% interval)",1.14,-2.395,4.674
 "DNA gap, women (pp)","Pooled",0.6763,-3.844,5.196
-"Survey gap, poorest 40% (pp)","Equal country weights",-3.293,-4.949,-1.636
-"Survey gap, poorest 40% (pp)","Population weights",-1.763,-4.164,0.6387
-"Survey gap, poorest 40% (pp)","Inverse variance",-0.6987,-1.505,0.1073
-"Survey gap, female manager (pp)","Equal country weights",-5.246,-6.99,-3.503
-"Survey gap, female manager (pp)","Population weights",-2.783,-4.757,-0.8084
-"Survey gap, female manager (pp)","Inverse variance",-1.277,-2.067,-0.4871
-"Yield gain (log points)","Across households",0.3759,0.335,0.4169
-"Yield gain (log points)","Within units",0.1357,0.06597,0.2054
-"Yield gain (log points)","Switchers only",0.04922,-0.07683,0.1753
-"Difference in yield gain (log points)","Poorest 40%, within units",-0.0265,-0.1588,0.1058
-"Difference in yield gain (log points)","Women's units, within units",-0.2323,-0.3851,-0.07945
-"Difference in yield gain (log points)","Poorest 40%, switchers only",-0.1159,-0.3714,0.1396
-"Difference in yield gain (log points)","Women's units, switchers only",-0.09019,-0.5163,0.336
+"Survey gap, poorest 40% (pp)","four countries ranked by consumption, equal country weights",-2.436,-4.266,-0.6052
+"Survey gap, poorest 40% (pp)","four countries ranked by consumption, population weights",-1.301,-3.811,1.208
+"Survey gap, poorest 40% (pp)","six countries, equal country weights",-3.293,-4.949,-1.636
+"Survey gap, female manager (pp)","six countries, equal country weights",-5.246,-6.99,-3.503
+"Survey gap, female manager (pp)","six countries, population weights",-2.783,-4.757,-0.8084
+"Survey odds ratio, female manager","Six countries, inverse variance (Q p = 0.39)",0.6798,0.5943,0.7777
+"Malawi, female-manager gap (pp)","Within villages",-11.55,-16.8,-6.162
+"Malawi, female-manager gap (pp)","Within male-headed households",3.555,-5.545,11.52
+"Malawi, female-manager gap (pp)","Difference",-15.1,-24.77,-4.039
+"Malawi, coupons (pp)","Seed-coupon receipt, women minus men",-1.069,-4.852,2.713
+"Malawi, coupons (pp)","Maize gap, households that used coupon seed",-2.878,-22.98,17.23
+"Malawi, coupons (pp)","Maize gap, other households",-13.84,-19.55,-8.139

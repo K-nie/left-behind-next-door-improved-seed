@@ -1,0 +1,4 @@
+"Comparison","Female-manager gap (pp)","95% lower","95% upper","Households","Plots"
+"Within village (EA fixed effects, all plots)",-11.55,-16.8,-6.162,1678,3779
+"Within household (male-headed households with plots of both kinds)",3.555,-5.545,11.52,176,590
+"Difference (bootstrap, 500 draws)",-15.1,-24.77,-4.039,,

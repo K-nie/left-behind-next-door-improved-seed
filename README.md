@@ -1,6 +1,6 @@
 # Improved seed use by poor and female farmers in six sub-Saharan African countries: code and result tables
 
-Code and result tables for the paper "DNA fingerprinting and farmer surveys show poor farmers plant less improved seed in six African countries" by Benjamin Narh-Madey, Pearl Abu, Alice Tatiere Dery, Charles Nelimor, Grace C. Vanderpuije, Ethelyn Forchibe, Theresah Ankamah-Yeboah, Obaiya Grace Utoblo, Comfort Frimpomaa Kwakye, Akua Adu-Gyamfi and Benjamin Aboagye Danso.
+Code and result tables for the paper "Poverty and gender gaps in improved seed use: DNA evidence from Ethiopia and Nigeria and survey evidence from six African countries" by Benjamin Narh-Madey, Pearl Abu, Alice Tatiere Dery, Charles Nelimor, Grace C. Vanderpuije, Ethelyn Forchibe, Theresah Ankamah-Yeboah, Obaiya Grace Utoblo, Comfort Frimpomaa Kwakye, Akua Adu-Gyamfi and Benjamin Aboagye Danso.
 
 The scripts rebuild every table and figure in the paper and its supplement from the survey data. The survey microdata are not included, since their terms of use do not allow redistribution.
 
@@ -39,18 +39,18 @@ Software: R 4.5.3 and Python 3. Package versions are in `code/package_versions.c
 
 ## Outputs
 
-`output/tables/` holds every result table as CSV. `submission/supplementary_tables/` holds Supplementary Tables S1–S59 as CSV, built from `output/tables/` by `29_supp_tables.R` (S1–S41), `39_supp_tables_fp.R` (S42–S46) `47_supp_tables_rev.R` (S47–S52) `50_supp_tables_more.R` (S53–S56) and `52_supp_tables_last.R` (S57–S59). `submission/main_tables/` holds main-text Tables 1 and 2, built by `47_supp_tables_rev.R`. `output/figures/` is filled by the figure scripts.
+`output/tables/` holds every result table as CSV. `submission/supplementary_tables/` holds Supplementary Tables S1–S67 as CSV, built from `output/tables/` by `29_supp_tables.R` (S1–S41), `39_supp_tables_fp.R` (S42–S46) `47_supp_tables_rev.R` (S47–S52) `50_supp_tables_more.R` (S53–S56), `52_supp_tables_last.R` (S57–S59) and `54_supp_tables_round2.R` (S60–S67, from `53_round2.R`). `submission/main_tables/` holds main-text Tables 1 and 2, built by `47_supp_tables_rev.R`, with Table 2 revised by `54_supp_tables_round2.R`. `output/figures/` is filled by the figure scripts.
 
 | Paper item | Script |
 |---|---|
 | Fig. 1 | `fig3_dna_pooled.R` |
 | Fig. 2 | `fig1_village_map.R` |
 | Fig. 3 | `fig2_village_gaps.R` |
-| Fig. 4 | `fig4_yield_panel.R` |
+| Fig. S15 | `fig4_yield_panel.R` |
 | Figs. S1–S10 | `fig1_map.R`, `figS2` to `figS9`, `fig2_gaps.R`, `fig4_yields.R`, `fig7_subsidy.R` |
 | Figs. S11–S14 | `fig3_where_who.R`, `fig5_yields.R`, `fig6_food.R`, `fig3_dna.R` |
 | Tables 1 and 2 | `46_table1_use_rates.R`, `47_supp_tables_rev.R` |
-| Tables S1–S59 | `29_supp_tables.R`, `39_supp_tables_fp.R`, `47_supp_tables_rev.R`, `50_supp_tables_more.R` and `52_supp_tables_last.R`, from the tables written by the analysis scripts |
+| Tables S1–S67 | `29_supp_tables.R`, `39_supp_tables_fp.R`, `47_supp_tables_rev.R`, `50_supp_tables_more.R`, `52_supp_tables_last.R` and `54_supp_tables_round2.R`, from the tables written by the analysis scripts |
 
 The analysis scripts and the results they produce:
 

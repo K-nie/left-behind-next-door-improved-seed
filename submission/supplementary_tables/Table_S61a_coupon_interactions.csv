@@ -1,0 +1,7 @@
+"Model","Term","Estimate (pp)","95% lower","95% upper","p","Plots","EAs"
+"maize, x household used coupon seed","Female manager",-13.7,-19.44,-7.954,2.952e-06,2418,102
+"maize, x household used coupon seed","Female manager x household used coupon seed",12.43,-6.315,31.17,0.1937,2418,102
+"all plots, x seed coupon","Female manager",-12.49,-17.62,-7.373,1.738e-06,3779,102
+"all plots, x seed coupon","Female manager x household received a seed coupon",11.95,-2.752,26.65,0.1112,3779,102
+"maize, x seed coupon","Female manager",-14.78,-20.42,-9.142,2.779e-07,2418,102
+"maize, x seed coupon","Female manager x household received a seed coupon",12.71,-4.294,29.72,0.1429,2418,102

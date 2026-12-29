@@ -1,0 +1,9 @@
+"Model","Term","Estimate","SE","p","Units","Switching units","Share with negative net value, improved","Share with negative net value, other"
+"net value, asinh per ha","Improved seed",-0.9506,0.3341,0.004504,12233,1438,0.1808,0.1206
+"net value, asinh per ha","Log area",-0.3405,0.07782,1.314e-05,12233,1438,0.1808,0.1206
+"net value per ha over country-wave median gross value per ha","Improved seed",-1.498,2.352,0.5245,12233,1438,0.1808,0.1206
+"net value per ha over country-wave median gross value per ha","Log area",-0.7158,0.7896,0.3648,12233,1438,0.1808,0.1206
+"gross value per ha over the same median","Improved seed",0.4209,0.7458,0.5726,12233,1438,0.1808,0.1206
+"gross value per ha over the same median","Log area",-2.846,0.3157,7.172e-19,12233,1438,0.1808,0.1206
+"log yield, same three countries","Improved seed",0.1517,0.04748,0.001431,12246,1439,0.1808,0.1206
+"log yield, same three countries","Log area",-0.5146,0.01436,9.998e-194,12246,1439,0.1808,0.1206

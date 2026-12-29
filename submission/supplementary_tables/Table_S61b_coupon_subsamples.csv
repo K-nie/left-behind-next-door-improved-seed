@@ -1,0 +1,9 @@
+"Sample","Group","Gap (pp)","95% lower","95% upper","p","Plots","EAs"
+"maize plots, households that used coupon seed","Poorest 40%",4.709,-24.2,33.62,0.7495,107,40
+"maize plots, households that used coupon seed","Female manager",-2.878,-22.98,17.23,0.779,107,40
+"maize plots, households that did not","Poorest 40%",-7.842,-15.3,-0.3859,0.03926,2311,102
+"maize plots, households that did not","Female manager",-13.84,-19.55,-8.139,1.968e-06,2311,102
+"all plots, households with a seed coupon","Poorest 40%",-11.26,-35.83,13.31,0.3691,372,58
+"all plots, households with a seed coupon","Female manager",3.222,-12.58,19.02,0.6894,372,58
+"all plots, households without a seed coupon","Poorest 40%",-4.302,-9.658,1.054,0.1154,3407,102
+"all plots, households without a seed coupon","Female manager",-12.52,-17.72,-7.316,2.403e-06,3407,102
