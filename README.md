@@ -1,6 +1,8 @@
-# Improved seed use by poor and female farmers in six sub-Saharan African countries: code and result tables
+# Poverty and gender gaps in improved seed use: code and result tables
 
 Code and result tables for the paper "Poverty and gender gaps in improved seed use: DNA and survey evidence from six sub-Saharan African countries" by Benjamin Narh-Madey, Pearl Abu, Alice Tatiere Dery, Charles Nelimor, Grace C. Vanderpuije, Ethelyn Forchibe, Theresah Ankamah-Yeboah, Obaiya Grace Utoblo, Comfort Frimpomaa Kwakye, Akua Adu-Gyamfi and Benjamin Aboagye Danso.
+
+Archived on Zenodo: https://doi.org/10.5281/zenodo.25742631
 
 The scripts rebuild every table and figure in the paper and its supplement from the survey data. The survey microdata are not included, since their terms of use do not allow redistribution.
 
@@ -17,7 +19,7 @@ Download each source and save it under `data/raw/` as listed.
 | Ethiopia Socioeconomic Survey 2018/19, community and household modules | `data/raw/ethiopia/ess4_2018/` | World Bank Microdata Library |
 | Ethiopian barley, maize and sorghum DNA data (Kosmowski et al. 2021), file `ess4_dna_new.dta` in the replication files | `data/raw/ethiopia/dna_ess4_kosmowski/` | https://doi.org/10.3886/E124681V9 |
 | Ethiopian maize DNA replication data (Jovanovic and Ricker-Gilbert 2025) | `data/raw/ethiopia/ifpri_replication/` | https://doi.org/10.7910/DVN/CNLIJO |
-| Nigerian cassava DNA fingerprinting survey, 2015 (Wossen et al. 2019) | `data/raw/nigeria/iita_cassava_dna/` | International Institute of Tropical Agriculture |
+| Nigerian cassava DNA fingerprinting survey, 2015 (Wossen et al. 2019) | `data/raw/nigeria/iita_cassava_dna/` | IITA data portal, CC BY: https://data.iita.org/dataset/4226eb42-16ff-4b9c-8985-c79d65cfbcdd |
 | Ghana Socioeconomic Panel Survey, Waves 1 and 3 | `data/raw/ghana/gsps/` | https://doi.org/10.7910/DVN/E5QP0F |
 | CIMMYT–KALRO Kenya rural household panel, 2010 and 2013 | `data/raw/kenya/cimmyt_panel/` | https://hdl.handle.net/11529/10548820 |
 | CHIRPS v2.0 monthly rainfall | `data/raw/spatial/chirps/` | https://data.chc.ucsb.edu/products/CHIRPS-2.0 |
