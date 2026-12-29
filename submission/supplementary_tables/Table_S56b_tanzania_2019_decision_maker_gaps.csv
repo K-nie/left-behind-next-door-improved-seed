@@ -1,0 +1,9 @@
+"Model","Plot decision-makers (against one man)","Gap (pp)","95% lower","95% upper","p","Plots","EAs"
+"EA fixed effects","one woman",-1.154,-9.76,7.451,0.7926,757,115
+"EA fixed effects","women and men",0.0876,-7.984,8.159,0.983,757,115
+"EA fixed effects","women only, more than one",-18.51,-40.62,3.59,0.1007,757,115
+"EA fixed effects","men only, more than one",15.99,-14.61,46.6,0.3057,757,115
+"district fixed effects","one woman",-3.059,-11.1,4.983,0.4559,757,115
+"district fixed effects","women and men",1.304,-4.59,7.198,0.6645,757,115
+"district fixed effects","women only, more than one",-19.07,-47.07,8.937,0.1821,757,115
+"district fixed effects","men only, more than one",17.33,-15.91,50.58,0.3068,757,115

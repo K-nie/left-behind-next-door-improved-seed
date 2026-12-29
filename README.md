@@ -39,7 +39,7 @@ Software: R 4.5.3 and Python 3. Package versions are in `code/package_versions.c
 
 ## Outputs
 
-`output/tables/` holds every result table as CSV. `submission/supplementary_tables/` holds Supplementary Tables S1–S52 as CSV, built from `output/tables/` by `29_supp_tables.R` (S1–S41), `39_supp_tables_fp.R` (S42–S46) and `47_supp_tables_rev.R` (S47–S52). `submission/main_tables/` holds main-text Tables 1 and 2, built by `47_supp_tables_rev.R`. `output/figures/` is filled by the figure scripts.
+`output/tables/` holds every result table as CSV. `submission/supplementary_tables/` holds Supplementary Tables S1–S56 as CSV, built from `output/tables/` by `29_supp_tables.R` (S1–S41), `39_supp_tables_fp.R` (S42–S46) `47_supp_tables_rev.R` (S47–S52) and `50_supp_tables_more.R` (S53–S56). `submission/main_tables/` holds main-text Tables 1 and 2, built by `47_supp_tables_rev.R`. `output/figures/` is filled by the figure scripts.
 
 | Paper item | Script |
 |---|---|
@@ -50,7 +50,7 @@ Software: R 4.5.3 and Python 3. Package versions are in `code/package_versions.c
 | Figs. S1–S10 | `fig1_map.R`, `figS2` to `figS9`, `fig2_gaps.R`, `fig4_yields.R`, `fig7_subsidy.R` |
 | Figs. S11–S14 | `fig3_where_who.R`, `fig5_yields.R`, `fig6_food.R`, `fig3_dna.R` |
 | Tables 1 and 2 | `46_table1_use_rates.R`, `47_supp_tables_rev.R` |
-| Tables S1–S52 | `29_supp_tables.R`, `39_supp_tables_fp.R` and `47_supp_tables_rev.R`, from the tables written by the analysis scripts |
+| Tables S1–S56 | `29_supp_tables.R`, `39_supp_tables_fp.R`, `47_supp_tables_rev.R` and `50_supp_tables_more.R`, from the tables written by the analysis scripts |
 
 The analysis scripts and the results they produce:
 
@@ -64,6 +64,7 @@ The analysis scripts and the results they produce:
 | `40_vouchers.R`, `41_seed_supply.R` | Malawi seed coupons, and seed sellers in Malawi and Ethiopia |
 | `42_dna_misclassification.R`, `45_purity_continuous.R` | Farmer report against DNA by group, and Ethiopian maize purity |
 | `43_wealth_weighting.R` | Pooled survey gaps under three weighting schemes |
+| `48_robustness_more.R`, `49_tanzania_joint.R` | Area, weight and crop checks on yields, village share on the probability scale, Bayesian and calibrated DNA checks, Tanzania 2019/20 plot decision-makers |
 | `07_yield_gains.R`, `23_yield_aipw.R`, `14_natural_units.R` | Yield gains and their expression in kg/ha |
 | `10_food_security.R`, `10b_food_checks.R`, `22_event_study.R`, `22b_event_study_share50.R`, `32_diet_revision.R` | Diet score and consumption models |
 | `11_fairlie.R`, `27_socioeconomic.R` | Decompositions |

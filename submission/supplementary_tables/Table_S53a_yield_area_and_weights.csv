@@ -1,0 +1,9 @@
+"Check","Term","Estimate (log points)","SE","p","Units","Switching units"
+"all units","Improved seed",0.1357,0.03558,0.0001415,15925,2316
+"units of at least 0.1 ha","Improved seed",0.1316,0.03952,0.0008873,10786,1716
+"yields trimmed at 1st and 99th percentiles","Improved seed",0.1101,0.03145,0.0004744,15411,2226
+"units of at least 0.1 ha, interactions","Improved seed",0.1893,0.06353,0.00293,10786,1716
+"units of at least 0.1 ha, interactions","Improved seed x women's unit",-0.2738,0.09148,0.002806,10786,1716
+"units of at least 0.1 ha, interactions","Improved seed x poorest 40%",-0.03156,0.07544,0.6758,10786,1716
+"DuMouchel-Duncan test of survey weights","Improved seed",0.1202,0.04493,0.007516,15925,2316
+"DuMouchel-Duncan test of survey weights","Improved seed x survey weight",0.01357,0.02311,0.5571,15925,2316

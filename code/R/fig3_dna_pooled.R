@@ -7,7 +7,7 @@ b <- read.csv("output/tables/eth_dna_three_crops_gaps.csv") |> filter(check == "
   select(sample, group, measure, estimate, lo, hi)
 p <- read.csv("output/tables/dna_pooled.csv") |> transmute(sample = "Pooled", group, measure, estimate = fe, lo = fe_lo, hi = fe_hi)
 d <- bind_rows(m, b) |> mutate(group = recode(group, poorest40 = "poor", female_mgr = "female", female_head = "female")) |> bind_rows(p) |>
-  mutate(grp = factor(recode(group, poor = "Poorest 40%", female = "Female"), levels = c("Poorest 40%", "Female")),
+  mutate(grp = factor(recode(group, poor = "Poorest 40%", female = "Women"), levels = c("Poorest 40%", "Women")),
          sample = recode(sample, "Ethiopia three crops" = "Ethiopia, three crops", "Pooled" = "Pooled, Ethiopia and Nigeria",
                          "Ethiopia maize" = "Ethiopia maize", "Ethiopia barley" = "Ethiopia barley", "Ethiopia sorghum" = "Ethiopia sorghum"),
          measure = recode(measure, "Self-report" = "Farmer report", "Self-report minus DNA" = "Report minus DNA"))
@@ -25,7 +25,8 @@ pa <- ggplot(g, aes(estimate * 100, y, colour = measure)) +
   geom_point(aes(shape = interaction(measure, pooled)), size = 2.1, fill = "white", stroke = 0.7) +
   facet_wrap(~grp, nrow = 1) +
   scale_y_continuous(breaks = seq_along(levels(d$row)), labels = levels(d$row), expand = expansion(add = 0.1)) +
-  scale_colour_manual(values = pal_measure, name = NULL, breaks = c("DNA", "Farmer report")) +
+  scale_colour_manual(values = pal_measure, name = NULL, breaks = c("DNA", "Farmer report"),
+                      guide = guide_legend(override.aes = list(shape = c(16, 21), fill = "white", linetype = 0))) +
   scale_shape_manual(values = c("Farmer report.FALSE" = 21, "DNA.FALSE" = 16, "Farmer report.TRUE" = 23, "DNA.TRUE" = 18), guide = "none") +
   labs(x = "Adjusted gap (percentage points)", y = NULL, tag = "a") + theme_paper() + theme(legend.position = "bottom")
 pb <- ggplot(df, aes(estimate * 100, as.numeric(row))) +

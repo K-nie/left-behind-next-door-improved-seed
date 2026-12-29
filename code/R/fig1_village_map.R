@@ -14,7 +14,7 @@ lsms <- c("Ethiopia", "Malawi", "Mali", "Niger", "Nigeria", "Tanzania")
 afr$role <- factor(ifelse(afr$name %in% lsms, "LSMS-ISA panel", "Not in study"), levels = c("LSMS-ISA panel", "Not in study"))
 afr <- st_transform(afr, aea)
 adm <- readRDS("data/processed/adm1_six.rds") |> st_transform(aea)
-seqpal <- c("#D9EAF5", "#9ECAE1", "#4292C6", "#08519C", "#08306B")
+seqpal <- c("#9ECAE1", "#6BAED6", "#3182BD", "#08519C", "#08306B")   # lightest class kept darker than the open grey circles for zero
 box <- function(cn, pad = 0.04) { b <- st_bbox(afr[afr$name %in% cn, ]); w <- b["xmax"] - b["xmin"]; h <- b["ymax"] - b["ymin"]
   c(b["xmin"] - pad * w, b["xmax"] + pad * w, b["ymin"] - pad * h, b["ymax"] + pad * h) }
 sbar <- function(bb, km = 500, right = FALSE) { x0 <- if (right) bb[2] - 0.06 * (bb[2] - bb[1]) - km * 1000 else bb[1] + 0.04 * (bb[2] - bb[1]); y0 <- bb[3] + 0.04 * (bb[4] - bb[3])
@@ -25,7 +25,7 @@ reg <- function(cn, right = FALSE) { bb <- box(cn)
     geom_sf(data = afr[afr$name %in% lsms, ], fill = "white", colour = NA) +
     geom_sf(data = adm, fill = NA, colour = "grey82", linewidth = 0.15)
   p + geom_sf(data = afr[afr$name %in% lsms, ], fill = NA, colour = "grey35", linewidth = 0.3) +
-    geom_sf(data = zero, aes(shape = "No improved seed"), size = 0.55, colour = "grey55", stroke = 0.25) +
+    geom_sf(data = zero, aes(shape = "No improved seed"), size = 0.55, colour = "grey45", stroke = 0.3) +
     geom_sf(data = pos, aes(colour = improved * 100), size = 0.75, shape = 16) +
     scale_shape_manual(values = c("No improved seed" = 1), name = NULL, guide = guide_legend(order = 2, override.aes = list(size = 1.6))) +
     scale_colour_gradientn(colours = seqpal, limits = c(0, 100), name = "Village plots with\nimproved seed (%)", guide = guide_colourbar(order = 1, barheight = unit(18, "mm"), barwidth = unit(2.5, "mm"))) +

@@ -108,6 +108,14 @@ SHEETS = [
     ("S51d Misreport bound", "Table_S51d_yield_misreport_bound.csv", "Table S51d Within-unit variation from independent misreporting"),
     ("S51e Selection share", "Table_S51e_yield_selection_share.csv", "Table S51e Yield gain within units and across households by country"),
     ("S52 Ethiopian maize purity", "Table_S52_ethiopia_maize_purity.csv", "Table S52 Ethiopian maize purity and seed source by group"),
+    ("S53a Yield area and weights", "Table_S53a_yield_area_and_weights.csv", "Table S53a Yield gain with area checks and the survey-weight test"),
+    ("S53b Yield by crop", "Table_S53b_yield_by_crop.csv", "Table S53b Yield gain by main crop"),
+    ("S53c Joiners next wave", "Table_S53c_yield_lag1_coverage.csv", "Table S53c Joiners seen in the following wave"),
+    ("S54 Village share linear", "Table_S54_village_share_linear.csv", "Table S54 Village share of variance on the probability scale"),
+    ("S55a DNA Bayesian pool", "Table_S55a_dna_pooled_bayes.csv", "Table S55a Bayesian random-effects pool of the DNA gaps"),
+    ("S55b Eth calibrated weights", "Table_S55b_ethiopia_dna_calibrated_weights.csv", "Table S55b Ethiopian DNA gaps with calibrated weights"),
+    ("S56a Tanzania 2019 plots", "Table_S56a_tanzania_2019_decision_makers.csv", "Table S56a Tanzania 2019/20 plots by decision-makers"),
+    ("S56b Tanzania 2019 gaps", "Table_S56b_tanzania_2019_decision_maker_gaps.csv", "Table S56b Tanzania 2019/20 gaps by decision-makers"),
 ]
 NOTES = [
     "Gaps and estimates are differences in the probability of using improved seed, as proportions (-0.05 = 5 percentage points lower), unless the column gives another unit.",
