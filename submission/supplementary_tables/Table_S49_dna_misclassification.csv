@@ -1,0 +1,49 @@
+"Sample","Group","Statistic","Estimate","95% lower","95% upper","DNA local, report local","DNA local, report improved","DNA improved, report local","DNA improved, report improved"
+"Ethiopia three crops","Poorest 40%","Share improved by DNA",0.2305,0.1668,0.3014,396,28,49,54
+"Ethiopia three crops","Poorest 40%","Share improved by report",0.1623,0.1042,0.2249,396,28,49,54
+"Ethiopia three crops","Poorest 40%","Sensitivity",0.5189,0.3601,0.6572,396,28,49,54
+"Ethiopia three crops","Poorest 40%","Specificity",0.9445,0.9083,0.9721,396,28,49,54
+"Ethiopia three crops","Other 60%","Share improved by DNA",0.3549,0.2876,0.4233,373,40,84,81
+"Ethiopia three crops","Other 60%","Share improved by report",0.2587,0.2017,0.3156,373,40,84,81
+"Ethiopia three crops","Other 60%","Sensitivity",0.5674,0.4407,0.6839,373,40,84,81
+"Ethiopia three crops","Other 60%","Specificity",0.9112,0.8775,0.9416,373,40,84,81
+"Ethiopia three crops","Poorest 40% minus other","Share improved by DNA",-0.1244,-0.2038,-0.04069,,,,
+"Ethiopia three crops","Poorest 40% minus other","Share improved by report",-0.09632,-0.16,-0.02817,,,,
+"Ethiopia three crops","Poorest 40% minus other","Sensitivity",-0.04853,-0.229,0.1122,,,,
+"Ethiopia three crops","Poorest 40% minus other","Specificity",0.03327,-0.008754,0.07261,,,,
+"Ethiopia three crops","Women","Share improved by DNA",0.3083,0.2084,0.4243,123,9,17,25
+"Ethiopia three crops","Women","Share improved by report",0.2452,0.1269,0.3594,123,9,17,25
+"Ethiopia three crops","Women","Sensitivity",0.6102,0.3811,0.7827,123,9,17,25
+"Ethiopia three crops","Women","Specificity",0.9175,0.8505,0.9722,123,9,17,25
+"Ethiopia three crops","Men","Share improved by DNA",0.2935,0.2337,0.3507,646,59,116,110
+"Ethiopia three crops","Men","Share improved by report",0.2074,0.1537,0.2555,646,59,116,110
+"Ethiopia three crops","Men","Sensitivity",0.5391,0.4316,0.631,646,59,116,110
+"Ethiopia three crops","Men","Specificity",0.9303,0.901,0.9554,646,59,116,110
+"Ethiopia three crops","Women minus men","Share improved by DNA",0.01488,-0.08569,0.1177,,,,
+"Ethiopia three crops","Women minus men","Share improved by report",0.03774,-0.06681,0.1427,,,,
+"Ethiopia three crops","Women minus men","Sensitivity",0.0711,-0.1382,0.2517,,,,
+"Ethiopia three crops","Women minus men","Specificity",-0.01277,-0.08433,0.04892,,,,
+"Nigeria cassava","Poorest 40%","Share improved by DNA",0.7749,0.7354,0.8108,76,96,128,464
+"Nigeria cassava","Poorest 40%","Share improved by report",0.733,0.6941,0.7665,76,96,128,464
+"Nigeria cassava","Poorest 40%","Sensitivity",0.7838,0.746,0.8183,76,96,128,464
+"Nigeria cassava","Poorest 40%","Specificity",0.4419,0.3622,0.5285,76,96,128,464
+"Nigeria cassava","Other 60%","Share improved by DNA",0.8461,0.8187,0.8722,67,104,176,764
+"Nigeria cassava","Other 60%","Share improved by report",0.7813,0.7537,0.8097,67,104,176,764
+"Nigeria cassava","Other 60%","Sensitivity",0.8128,0.7863,0.8409,67,104,176,764
+"Nigeria cassava","Other 60%","Specificity",0.3918,0.3121,0.4716,67,104,176,764
+"Nigeria cassava","Poorest 40% minus other","Share improved by DNA",-0.07122,-0.115,-0.03053,,,,
+"Nigeria cassava","Poorest 40% minus other","Share improved by report",-0.04829,-0.09276,-0.008146,,,,
+"Nigeria cassava","Poorest 40% minus other","Sensitivity",-0.02898,-0.07736,0.01508,,,,
+"Nigeria cassava","Poorest 40% minus other","Specificity",0.05005,-0.06481,0.1646,,,,
+"Nigeria cassava","Women","Share improved by DNA",0.8432,0.7864,0.893,12,17,39,117
+"Nigeria cassava","Women","Share improved by report",0.7243,0.6552,0.7869,12,17,39,117
+"Nigeria cassava","Women","Sensitivity",0.75,0.6795,0.8177,12,17,39,117
+"Nigeria cassava","Women","Specificity",0.4138,0.25,0.591,12,17,39,117
+"Nigeria cassava","Men","Share improved by DNA",0.8145,0.7867,0.8406,128,181,258,1099
+"Nigeria cassava","Men","Share improved by report",0.7683,0.7443,0.7904,128,181,258,1099
+"Nigeria cassava","Men","Sensitivity",0.8099,0.7862,0.8304,128,181,258,1099
+"Nigeria cassava","Men","Specificity",0.4142,0.3551,0.4763,128,181,258,1099
+"Nigeria cassava","Women minus men","Share improved by DNA",0.02872,-0.0292,0.07599,,,,
+"Nigeria cassava","Women minus men","Share improved by report",-0.04398,-0.1101,0.02089,,,,
+"Nigeria cassava","Women minus men","Sensitivity",-0.05987,-0.1306,0.008814,,,,
+"Nigeria cassava","Women minus men","Specificity",-0.0004464,-0.175,0.1807,,,,

@@ -1,0 +1,26 @@
+"Outcome","Plots","Model","Term","Estimate (pp)","95% lower","95% upper","p","N","EAs"
+"improved seed","all plots","country level","Poorest 40%",-5.318,-10.15,-0.4826,0.03111,3779,102
+"improved seed","all plots","country level","Female manager",-10.15,-16.15,-4.155,0.000908,3779,102
+"improved seed","all plots","within village","Poorest 40%",-4.24,-9.51,1.031,0.1149,3779,102
+"improved seed","all plots","within village","Female manager",-11.55,-17.05,-6.038,3.975e-05,3779,102
+"improved seed","all plots","within village, any coupon","Poorest 40%",-4.158,-9.45,1.134,0.1236,3779,102
+"improved seed","all plots","within village, any coupon","Female manager",-11.67,-17.16,-6.187,3.051e-05,3779,102
+"improved seed","all plots","within village, any coupon","Household received any coupon",4.53,-0.7393,9.798,0.09199,3779,102
+"improved seed","all plots","within village, seed coupon","Poorest 40%",-4.468,-9.646,0.7093,0.09074,3779,102
+"improved seed","all plots","within village, seed coupon","Female manager",-11.39,-16.84,-5.942,4.183e-05,3779,102
+"improved seed","all plots","within village, seed coupon","Household received a seed coupon",14.5,6.789,22.21,0.0002279,3779,102
+"household received any coupon","all plots","within village","Poorest 40%",-1.806,-8.041,4.43,0.5703,3779,102
+"household received any coupon","all plots","within village","Female manager",2.848,-2.021,7.716,0.2516,3779,102
+"household received a seed coupon","all plots","within village","Poorest 40%",1.578,-2.678,5.833,0.4675,3779,102
+"household received a seed coupon","all plots","within village","Female manager",-1.069,-4.852,2.713,0.5795,3779,102
+"a woman in the household received a coupon","all plots","within village","Poorest 40%",2.367,-1.736,6.469,0.2582,3779,102
+"a woman in the household received a coupon","all plots","within village","Female manager",9.884,4.682,15.09,0.000196,3779,102
+"improved seed","maize plots","within village","Poorest 40%",-8.051,-15.25,-0.8567,0.02828,2418,102
+"improved seed","maize plots","within village","Female manager",-13.66,-19.43,-7.887,3.525e-06,2418,102
+"improved seed","maize plots","within village, improved maize from coupons","Poorest 40%",-7.837,-14.95,-0.7214,0.03087,2418,102
+"improved seed","maize plots","within village, improved maize from coupons","Female manager",-13.23,-18.91,-7.543,5.1e-06,2418,102
+"improved seed","maize plots","within village, improved maize from coupons","Household used coupon seed for improved maize",26.18,13.46,38.9,5.491e-05,2418,102
+"improved maize, household used coupon seed","maize plots","within village","Poorest 40%",-0.6893,-3.054,1.676,0.5679,2418,102
+"improved maize, household used coupon seed","maize plots","within village","Female manager",-0.9762,-2.609,0.6565,0.2412,2418,102
+"improved maize, household used no coupon seed","maize plots","within village","Poorest 40%",-7.362,-14.67,-0.05418,0.04832,2418,102
+"improved maize, household used no coupon seed","maize plots","within village","Female manager",-12.68,-18.26,-7.111,8.159e-06,2418,102

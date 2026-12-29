@@ -1,0 +1,10 @@
+"Statistic","Estimate","95% lower","95% upper","Plots","EAs"
+"Poorest 40% (purity points)",-1.528,-2.996,-0.0726,491,120
+"Female manager (purity points)",-0.5499,-2.267,0.9743,491,120
+"Mean purity (%)",94.65,93.92,95.39,491,120
+"Seed saved from last season, poorest 40%",0.55,0.4202,0.6681,491,120
+"Seed saved from last season, other 60%",0.3367,0.2519,0.4404,491,120
+"Seed bought, poorest 40%",0.4375,0.3133,0.5664,491,120
+"Seed bought, other 60%",0.5584,0.4497,0.6569,491,120
+"Seed received, poorest 40%",0.00989,0.0001242,0.02806,491,120
+"Seed received, other 60%",0.02318,0.0009347,0.05889,491,120

@@ -1,0 +1,49 @@
+"sample","group","level","stat","estimate","lo","hi","dna0_report0","dna0_report1","dna1_report0","dna1_report1"
+"Ethiopia three crops","poor","poor yes","dna_share",0.230548881923234,0.166763952364958,0.301416492538481,396,28,49,54
+"Ethiopia three crops","poor","poor yes","report_share",0.162339753811027,0.104224987210447,0.224852225125477,396,28,49,54
+"Ethiopia three crops","poor","poor yes","sensitivity",0.518866890755697,0.36013745186753,0.657165397118008,396,28,49,54
+"Ethiopia three crops","poor","poor yes","specificity",0.944485658313053,0.908321362824979,0.972086220920216,396,28,49,54
+"Ethiopia three crops","poor","poor no","dna_share",0.354938183297165,0.287644776262441,0.423284414452895,373,40,84,81
+"Ethiopia three crops","poor","poor no","report_share",0.258662018042673,0.201654542144657,0.315638941225312,373,40,84,81
+"Ethiopia three crops","poor","poor no","sensitivity",0.567392107474033,0.44071038311364,0.683901424182853,373,40,84,81
+"Ethiopia three crops","poor","poor no","specificity",0.911213324497435,0.87749638265702,0.941619915851759,373,40,84,81
+"Ethiopia three crops","poor","poor yes minus no","dna_share",-0.124389301373931,-0.203772729531126,-0.040686926637473,NA,NA,NA,NA
+"Ethiopia three crops","poor","poor yes minus no","report_share",-0.0963222642316454,-0.159963660351505,-0.0281680294472734,NA,NA,NA,NA
+"Ethiopia three crops","poor","poor yes minus no","sensitivity",-0.0485252167183364,-0.229049136317548,0.112181383504834,NA,NA,NA,NA
+"Ethiopia three crops","poor","poor yes minus no","specificity",0.0332723338156183,-0.00875400504773065,0.0726118406289122,NA,NA,NA,NA
+"Ethiopia three crops","female","female yes","dna_share",0.308346225869212,0.208432185289485,0.424305548377979,123,9,17,25
+"Ethiopia three crops","female","female yes","report_share",0.245189931803288,0.126934953260991,0.359436570329624,123,9,17,25
+"Ethiopia three crops","female","female yes","sensitivity",0.610190436876371,0.381103372900316,0.782680847081066,123,9,17,25
+"Ethiopia three crops","female","female yes","specificity",0.917530973350567,0.850536594284882,0.972240567956668,123,9,17,25
+"Ethiopia three crops","female","female no","dna_share",0.293462218770603,0.233672422188311,0.35065377980217,646,59,116,110
+"Ethiopia three crops","female","female no","report_share",0.207448449360147,0.15367305481877,0.255505995635516,646,59,116,110
+"Ethiopia three crops","female","female no","sensitivity",0.539092882105114,0.431592390046854,0.630995901882456,646,59,116,110
+"Ethiopia three crops","female","female no","specificity",0.930300887847139,0.901044126649309,0.955434832308811,646,59,116,110
+"Ethiopia three crops","female","female yes minus no","dna_share",0.0148840070986094,-0.0856890277234484,0.117745037852271,NA,NA,NA,NA
+"Ethiopia three crops","female","female yes minus no","report_share",0.0377414824431405,-0.0668104898163639,0.142741500914996,NA,NA,NA,NA
+"Ethiopia three crops","female","female yes minus no","sensitivity",0.0710975547712563,-0.138210509721057,0.251720729843823,NA,NA,NA,NA
+"Ethiopia three crops","female","female yes minus no","specificity",-0.0127699144965722,-0.084329908808138,0.0489159571459545,NA,NA,NA,NA
+"Nigeria cassava","poor","poor yes","dna_share",0.774869109947644,0.7353630044013,0.810801843240455,76,96,128,464
+"Nigeria cassava","poor","poor yes","report_share",0.732984293193717,0.694086672364876,0.76645858602194,76,96,128,464
+"Nigeria cassava","poor","poor yes","sensitivity",0.783783783783784,0.746025020177563,0.818330744500235,76,96,128,464
+"Nigeria cassava","poor","poor yes","specificity",0.441860465116279,0.362244897959184,0.528480113636364,76,96,128,464
+"Nigeria cassava","poor","poor no","dna_share",0.846084608460846,0.818652043539777,0.872173913043478,67,104,176,764
+"Nigeria cassava","poor","poor no","report_share",0.781278127812781,0.753673211305799,0.809698078682525,67,104,176,764
+"Nigeria cassava","poor","poor no","sensitivity",0.812765957446808,0.786289764405387,0.840891798346818,67,104,176,764
+"Nigeria cassava","poor","poor no","specificity",0.391812865497076,0.312086248303226,0.471619318181818,67,104,176,764
+"Nigeria cassava","poor","poor yes minus no","dna_share",-0.0712154985132021,-0.115020561777916,-0.0305335135544871,NA,NA,NA,NA
+"Nigeria cassava","poor","poor yes minus no","report_share",-0.048293834619064,-0.0927638369426127,-0.00814585467798112,NA,NA,NA,NA
+"Nigeria cassava","poor","poor yes minus no","sensitivity",-0.0289821736630247,-0.0773558673947693,0.0150759941134926,NA,NA,NA,NA
+"Nigeria cassava","poor","poor yes minus no","specificity",0.0500475996192031,-0.0648101185356653,0.164624149487887,NA,NA,NA,NA
+"Nigeria cassava","female","female yes","dna_share",0.843243243243243,0.786449281417112,0.893048969158847,12,17,39,117
+"Nigeria cassava","female","female yes","report_share",0.724324324324324,0.655168103448276,0.786902233925083,12,17,39,117
+"Nigeria cassava","female","female yes","sensitivity",0.75,0.679481132075472,0.817660427807487,12,17,39,117
+"Nigeria cassava","female","female yes","specificity",0.413793103448276,0.25,0.590951178451178,12,17,39,117
+"Nigeria cassava","female","female no","dna_share",0.81452581032413,0.786710620841823,0.840640221542816,128,181,258,1099
+"Nigeria cassava","female","female no","report_share",0.768307322929172,0.744269133776276,0.790353644063343,128,181,258,1099
+"Nigeria cassava","female","female no","sensitivity",0.809874723655122,0.786224633109194,0.830431379582466,128,181,258,1099
+"Nigeria cassava","female","female no","specificity",0.414239482200647,0.355066619915849,0.476349739380166,128,181,258,1099
+"Nigeria cassava","female","female yes minus no","dna_share",0.0287174329191137,-0.0292037147803003,0.0759921822663209,NA,NA,NA,NA
+"Nigeria cassava","female","female yes minus no","report_share",-0.0439829986048473,-0.110053237832545,0.0208896367254451,NA,NA,NA,NA
+"Nigeria cassava","female","female yes minus no","sensitivity",-0.0598747236551216,-0.130640021952055,0.00881399975623911,NA,NA,NA,NA
+"Nigeria cassava","female","female yes minus no","specificity",-0.000446378752371412,-0.174973514249736,0.180725515866343,NA,NA,NA,NA

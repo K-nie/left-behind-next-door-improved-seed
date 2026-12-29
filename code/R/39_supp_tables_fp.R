@@ -1,4 +1,4 @@
-# Supplementary tables S42-S46 as CSV files: Ethiopian three-crop DNA gaps, pooled DNA gaps, and the within-household
+# Supplementary tables S42-S46 (S47-S53 are written by 47_supp_tables_rev.R) as CSV files: Ethiopian three-crop DNA gaps, pooled DNA gaps, and the within-household
 # yield estimates. Run from the SOCIAL_JUSTICE folder after 04c, 36, 37 and 38: Rscript code/R/39_supp_tables_fp.R
 suppressPackageStartupMessages(library(dplyr))
 tb <- function(f) read.csv(file.path("output/tables", paste0(sub("[.]csv$", "", f), ".csv")))
@@ -21,10 +21,14 @@ pin <- tb("dna_pooled_inputs"); po <- tb("dna_pooled")
 out(transmute(pin, Sample = sample, Group = unname(gl[group]), Measure = unname(ml[measure]), `Gap (pp)` = pp(estimate), SE = pp(se),
               `Equivalence p (5 pp)` = p_equiv_5pt, `Plots or households` = n, EAs = clusters), "Table_S43a_dna_pooled_inputs.csv")
 out(transmute(po, Specification = recode(spec, main = "Main", "female household head in both" = "Female household head in both samples",
-                                         "asset-index wealth in both" = "Asset-index wealth in both samples"),
-              Group = unname(gl[group]), Measure = unname(ml[measure]), `Pooled gap (pp)` = pp(fe), `95% lower` = pp(fe_lo), `95% upper` = pp(fe_hi), p = fe_p,
+                                         "asset-index wealth in both" = "Asset-index wealth in both samples",
+                                         "Nigeria non-roster coded local" = "Nigerian non-roster households coded local",
+                                         "Nigeria non-roster coded improved" = "Nigerian non-roster households coded improved"),
+              Group = unname(gl[group]), Measure = unname(ml[measure]), `Pooled gap (pp)` = pp(fe), `95% lower` = pp(fe_lo), `95% upper` = pp(fe_hi), `90% lower` = pp(fe_lo90), `90% upper` = pp(fe_hi90), p = fe_p,
+              `Smallest equivalence margin passed (pp)` = pp(min_margin_passed),
               `Minimum detectable difference (pp)` = pp(mdd80), `Equivalence p (3 pp)` = p_equiv_3pt, `Equivalence p (5 pp)` = p_equiv_5pt,
               `Random-effects gap (pp)` = pp(re), `Random-effects 95% lower` = pp(re_lo), `Random-effects 95% upper` = pp(re_hi),
+              `Hartung-Knapp 95% lower` = pp(hk_lo), `Hartung-Knapp 95% upper` = pp(hk_hi),
               `Cochran's Q p` = Q_p, I2 = I2, `Weight of Nigeria` = weight_nigeria), "Table_S43b_dna_pooled.csv")
 tw <- tb("yield_panel_twfe")
 out(transmute(tw, Model = recode(model, main = "Improved seed and log area", interact = "With group interactions", inputs = "With interactions, fertiliser and irrigation"),
@@ -34,7 +38,7 @@ out(transmute(tw, Model = recode(model, main = "Improved seed and log area", int
     "Table_S44_yield_within_household.csv")
 dm <- tb("yield_panel_didm"); cs <- tb("yield_panel_crosssection") |> filter(term == "D"); gd <- tb("yield_panel_didm_groupdiff")
 out(bind_rows(
-  transmute(dm, Estimator = "Switchers only", Country = sample, Group = group, `Gain (log points)` = est, SE = se, `95% lower` = lo, `95% upper` = hi, p = p,
+  transmute(filter(dm, !is.na(est)), Estimator = "Switchers only", Country = sample, Group = group, `Gain (log points)` = est, SE = se, `95% lower` = lo, `95% upper` = hi, p = p,
             Switchers = switchers, `Placebo (log points)` = placebo, `Placebo p` = placebo_p),
   transmute(gd, Estimator = "Switchers only, group difference", Country = "Pooled", Group = recode(contrast, "Female minus Male" = "Women minus men", "Poor minus Non-poor" = "Poorest 40% minus rest"),
             `Gain (log points)` = est, SE = se, `95% lower` = lo, `95% upper` = hi, p = p),

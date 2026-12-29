@@ -1,0 +1,25 @@
+"Countries","Weighting","Group","Gap (pp)","95% lower","95% upper","p","Plots"
+"six countries","equal country weights","Female manager",-5.246,-6.99,-3.503,3.676e-09,54517
+"six countries","equal country weights","Poorest 40%",-3.293,-4.949,-1.636,9.768e-05,54517
+"six countries","equal country weights","Remote plot",-0.6422,-3.271,1.987,0.6321,54517
+"six countries","equal country weights","Manager under 35",0.2715,-1.495,2.038,0.7633,54517
+"six countries","population weights","Female manager",-2.783,-4.757,-0.8084,0.005737,54517
+"six countries","population weights","Poorest 40%",-1.763,-4.164,0.6387,0.1503,54517
+"six countries","population weights","Remote plot",-2.501,-5.888,0.8874,0.148,54517
+"six countries","population weights","Manager under 35",0.3169,-2.441,3.075,0.8218,54517
+"six countries","inverse variance","Female manager",-1.277,-2.067,-0.4871,0.001531,
+"six countries","inverse variance","Poorest 40%",-0.6987,-1.505,0.1073,0.08931,
+"six countries","inverse variance","Remote plot",-0.4299,-2.035,1.175,0.5995,
+"six countries","inverse variance","Manager under 35",-0.2678,-1.069,0.533,0.5121,
+"four countries ranked by consumption","equal country weights","Female manager",-2.915,-4.721,-1.11,0.001553,25840
+"four countries ranked by consumption","equal country weights","Poorest 40%",-2.436,-4.266,-0.6052,0.009107,25840
+"four countries ranked by consumption","equal country weights","Remote plot",-1.777,-4.269,0.715,0.1622,25840
+"four countries ranked by consumption","equal country weights","Manager under 35",-0.2317,-2.21,1.747,0.8185,25840
+"four countries ranked by consumption","population weights","Female manager",-1.899,-4.095,0.2966,0.09004,25840
+"four countries ranked by consumption","population weights","Poorest 40%",-1.301,-3.811,1.208,0.3094,25840
+"four countries ranked by consumption","population weights","Remote plot",-3.032,-6.586,0.5227,0.09457,25840
+"four countries ranked by consumption","population weights","Manager under 35",0.2029,-2.753,3.158,0.893,25840
+"four countries ranked by consumption","inverse variance","Female manager",-0.9258,-1.733,-0.1189,0.02453,
+"four countries ranked by consumption","inverse variance","Poorest 40%",-0.3793,-1.221,0.4625,0.3772,
+"four countries ranked by consumption","inverse variance","Remote plot",-0.5029,-2.174,1.169,0.5554,
+"four countries ranked by consumption","inverse variance","Manager under 35",-0.2544,-1.089,0.5802,0.5502,

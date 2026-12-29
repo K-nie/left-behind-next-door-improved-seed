@@ -1,0 +1,5 @@
+"Check","Gain (log points)","SE","95% lower","95% upper","p","Switching units"
+"TWFE without Nigeria",0.1905,0.04153,0.1091,0.272,4.479e-06,1800
+"DID_M without Nigeria",0.1761,0.06769,0.04342,0.3088,0.009286,1800
+"TWFE, equal country weights",0.1834,0.03628,0.1123,0.2545,4.323e-07,
+"DID_M, equal country weights",0.06687,0.07321,-0.07662,0.2104,0.361,

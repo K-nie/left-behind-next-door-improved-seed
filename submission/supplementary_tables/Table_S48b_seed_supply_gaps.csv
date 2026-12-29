@@ -1,0 +1,22 @@
+"Country","Model","Term","Estimate (pp)","95% lower","95% upper","p","Plots","EAs"
+"Malawi","country level, seed seller in village","Poorest 40%",-5.037,-10.01,-0.06066,0.04727,3715,96
+"Malawi","country level, seed seller in village","Female manager",-10.09,-16.08,-4.102,0.000959,3715,96
+"Malawi","country level, seed seller in village","Hybrid seed seller in village",7.37,-2.934,17.67,0.1609,3715,96
+"Malawi","within village, gap x seed seller","Poorest 40%",-5.862,-12.48,0.7573,0.0826,3715,96
+"Malawi","within village, gap x seed seller","Female manager",-8.83,-15.38,-2.277,0.008263,3715,96
+"Malawi","within village, gap x seed seller","Poorest 40% x seed seller",6.729,-3.812,17.27,0.2109,3715,96
+"Malawi","within village, gap x seed seller","Female manager x seed seller",-11.06,-21.67,-0.455,0.04095,3715,96
+"Ethiopia","country level, cooperative","Poorest 40%",-2.011,-5.034,1.011,0.1922,8778,215
+"Ethiopia","country level, cooperative","Female manager",-1.751,-4.603,1.1,0.2287,8778,215
+"Ethiopia","country level, cooperative","Cooperative in kebele",-1.89,-6.424,2.644,0.414,8778,215
+"Ethiopia","country level, weekly_market","Poorest 40%",-1.917,-4.884,1.049,0.2052,8778,215
+"Ethiopia","country level, weekly_market","Female manager",-1.699,-4.538,1.14,0.2409,8778,215
+"Ethiopia","country level, weekly_market","Weekly market in community",2.604,-2.159,7.367,0.284,8778,215
+"Ethiopia","within village, gap x cooperative","Poorest 40%",-1.092,-2.975,0.7912,0.2558,8778,215
+"Ethiopia","within village, gap x cooperative","Female manager",-3.453,-6.15,-0.7566,0.01208,8778,215
+"Ethiopia","within village, gap x cooperative","Poorest 40% x cooperative",0.763,-4.444,5.97,0.7739,8778,215
+"Ethiopia","within village, gap x cooperative","Female manager x cooperative",5.204,-1.439,11.85,0.1247,8778,215
+"Ethiopia","within village, gap x weekly_market","Poorest 40%",0.2348,-1.818,2.288,0.8226,8778,215
+"Ethiopia","within village, gap x weekly_market","Female manager",-2.216,-6.18,1.748,0.2732,8778,215
+"Ethiopia","within village, gap x weekly_market","Poorest 40% x weekly market",-1.879,-5.074,1.316,0.249,8778,215
+"Ethiopia","within village, gap x weekly_market","Female manager x weekly market",-0.6524,-5.766,4.461,0.8025,8778,215

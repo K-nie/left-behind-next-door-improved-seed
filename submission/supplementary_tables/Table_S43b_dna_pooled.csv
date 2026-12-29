@@ -1,13 +1,25 @@
-"Specification","Group","Measure","Pooled gap (pp)","95% lower","95% upper","p","Minimum detectable difference (pp)","Equivalence p (3 pp)","Equivalence p (5 pp)","Random-effects gap (pp)","Random-effects 95% lower","Random-effects 95% upper","Cochran's Q p","I2","Weight of Nigeria"
-"Asset-index wealth in both samples","Poorest 40%","DNA",-4.467,-7.843,-1.09,0.009516,4.823,0.8027,0.3784,-4.467,-7.843,-1.09,0.7988,0,0.7732
-"Asset-index wealth in both samples","Poorest 40%","Farmer report",-3.006,-6.893,0.8816,0.1296,5.553,0.5011,0.1573,-3.006,-6.893,0.8816,0.7773,0,0.7874
-"Asset-index wealth in both samples","Poorest 40%","Farmer report minus DNA",1.504,-2.999,6.007,0.5127,6.433,0.2575,0.06404,1.504,-2.999,6.007,0.9487,0,0.6998
-"Female household head in both samples","Women","DNA",1.469,-3.101,6.039,0.5287,6.528,0.2557,0.06496,1.469,-3.101,6.039,0.9094,0,0.7022
-"Female household head in both samples","Women","Farmer report",0.6773,-4.35,5.704,0.7917,7.181,0.1826,0.04596,0.6773,-4.35,5.704,0.4672,0,0.6647
-"Female household head in both samples","Women","Farmer report minus DNA",-0.5124,-6.571,5.547,0.8684,8.656,0.2105,0.07329,-0.5124,-6.571,5.547,0.4744,0,0.6079
-"Main","Women","DNA",0.6763,-3.844,5.196,0.7693,6.457,0.1568,0.03041,0.6763,-3.844,5.196,0.5351,0,0.687
-"Main","Women","Farmer report",0.4998,-4.473,5.473,0.8438,7.104,0.1622,0.03806,0.4998,-4.473,5.473,0.5375,0,0.6505
-"Main","Women","Farmer report minus DNA",0.3932,-5.519,6.305,0.8963,8.446,0.1937,0.06334,0.4328,-5.74,6.605,0.2974,0.07912,0.5787
-"Main","Poorest 40%","DNA",-5.107,-8.596,-1.617,0.004123,4.985,0.8817,0.5239,-5.107,-8.596,-1.617,0.6227,0,0.8258
-"Main","Poorest 40%","Farmer report",-4.047,-7.841,-0.253,0.03655,5.42,0.7057,0.3112,-4.047,-7.841,-0.253,0.5023,0,0.75
-"Main","Poorest 40%","Farmer report minus DNA",1.14,-3.072,5.351,0.5958,6.016,0.1933,0.0362,1.14,-3.072,5.351,0.8757,0,0.6121
+"Specification","Group","Measure","Pooled gap (pp)","95% lower","95% upper","90% lower","90% upper","p","Smallest equivalence margin passed (pp)","Minimum detectable difference (pp)","Equivalence p (3 pp)","Equivalence p (5 pp)","Random-effects gap (pp)","Random-effects 95% lower","Random-effects 95% upper","Hartung-Knapp 95% lower","Hartung-Knapp 95% upper","Cochran's Q p","I2","Weight of Nigeria"
+"Nigerian non-roster households coded improved","Women","DNA",1.759,-2.531,6.049,-1.841,5.36,0.4215,5.36,6.128,0.2854,0.06935,1.759,-2.531,6.049,-26.05,29.57,0.3593,0,0.7181
+"Nigerian non-roster households coded improved","Women","Farmer report",0.7797,-3.273,4.833,-2.622,4.181,0.7061,4.181,5.79,0.1415,0.02063,0.7797,-3.273,4.833,-25.49,27.05,0.6219,0,0.7679
+"Nigerian non-roster households coded improved","Women","Farmer report minus DNA",-0.3811,-5.781,5.019,-4.913,4.151,0.89,4.913,7.714,0.1709,0.04682,-0.07952,-6.667,6.508,-42.08,41.32,0.2335,0.2954,0.6485
+"Nigerian non-roster households coded improved","Poorest 40%","DNA",-6.17,-9.573,-2.766,-9.026,-3.313,0.0003811,9.026,4.862,0.966,0.7497,-6.17,-9.573,-2.766,-28.24,15.9,0.8285,0,0.8342
+"Nigerian non-roster households coded improved","Poorest 40%","Farmer report",-2.256,-5.314,0.8024,-4.823,0.3109,0.1482,4.823,4.369,0.3167,0.03932,-2.632,-6.672,1.408,-24.86,20.35,0.2542,0.231,0.8375
+"Nigerian non-roster households coded improved","Poorest 40%","Farmer report minus DNA",3.206,-0.7787,7.191,-0.1383,6.55,0.1148,6.55,5.692,0.5404,0.1888,3.206,-0.7787,7.191,-22.63,29.04,0.372,0,0.6527
+"Nigerian non-roster households coded local","Women","DNA",1.744,-2.573,6.06,-1.879,5.366,0.4285,5.366,6.166,0.2842,0.06962,1.744,-2.573,6.06,-26.24,29.73,0.3605,0,0.7146
+"Nigerian non-roster households coded local","Women","Farmer report",-1.572,-6.234,3.089,-5.485,2.34,0.5085,5.485,6.659,0.2742,0.07477,-1.246,-6.961,4.469,-37.16,34.01,0.239,0.2788,0.6929
+"Nigerian non-roster households coded local","Women","Farmer report minus DNA",-2.405,-8.052,3.243,-7.144,2.335,0.404,7.144,8.068,0.4181,0.1839,-1.573,-11.86,8.719,-67.49,62.68,0.07544,0.6836,0.6155
+"Nigerian non-roster households coded local","Poorest 40%","DNA",-6.183,-9.721,-2.645,-9.153,-3.214,0.0006136,9.153,5.054,0.9611,0.7439,-6.183,-9.721,-2.645,-29.12,16.75,0.8299,0,0.8209
+"Nigerian non-roster households coded local","Poorest 40%","Farmer report",-6.106,-9.832,-2.38,-9.233,-2.979,0.001316,9.233,5.322,0.9489,0.7197,-6.106,-9.832,-2.38,-30.26,18.05,0.9551,0,0.7589
+"Nigerian non-roster households coded local","Poorest 40%","Farmer report minus DNA",0.2466,-3.929,4.422,-3.258,3.751,0.9078,3.751,5.964,0.09808,0.01282,0.2466,-3.929,4.422,-26.82,27.31,0.8622,0,0.6188
+"Asset-index wealth in both samples","Poorest 40%","DNA",-4.467,-7.843,-1.09,-7.3,-1.633,0.009516,7.3,4.823,0.8027,0.3784,-4.467,-7.843,-1.09,-26.35,17.42,0.7988,0,0.7732
+"Asset-index wealth in both samples","Poorest 40%","Farmer report",-3.006,-6.893,0.8816,-6.268,0.2568,0.1296,6.268,5.553,0.5011,0.1573,-3.006,-6.893,0.8816,-28.21,22.19,0.7773,0,0.7874
+"Asset-index wealth in both samples","Poorest 40%","Farmer report minus DNA",1.504,-2.999,6.007,-2.275,5.283,0.5127,5.283,6.433,0.2575,0.06404,1.504,-2.999,6.007,-27.69,30.7,0.9487,0,0.6998
+"Female household head in both samples","Women","DNA",1.469,-3.101,6.039,-2.366,5.304,0.5287,5.304,6.528,0.2557,0.06496,1.469,-3.101,6.039,-28.16,31.09,0.9094,0,0.7022
+"Female household head in both samples","Women","Farmer report",0.6773,-4.35,5.704,-3.542,4.896,0.7917,4.896,7.181,0.1826,0.04596,0.6773,-4.35,5.704,-31.91,33.27,0.4672,0,0.6647
+"Female household head in both samples","Women","Farmer report minus DNA",-0.5124,-6.571,5.547,-5.598,4.573,0.8684,5.598,8.656,0.2105,0.07329,-0.5124,-6.571,5.547,-39.79,38.77,0.4744,0,0.6079
+"Main","Women","DNA",0.6763,-3.844,5.196,-3.117,4.47,0.7693,4.47,6.457,0.1568,0.03041,0.6763,-3.844,5.196,-28.63,29.98,0.5351,0,0.687
+"Main","Women","Farmer report",0.4998,-4.473,5.473,-3.674,4.674,0.8438,4.674,7.104,0.1622,0.03806,0.4998,-4.473,5.473,-31.74,32.74,0.5375,0,0.6505
+"Main","Women","Farmer report minus DNA",0.3932,-5.519,6.305,-4.569,5.355,0.8963,5.355,8.446,0.1937,0.06334,0.4328,-5.74,6.605,-39.54,40.33,0.2974,0.07912,0.5787
+"Main","Poorest 40%","DNA",-5.107,-8.596,-1.617,-8.035,-2.178,0.004123,8.035,4.985,0.8817,0.5239,-5.107,-8.596,-1.617,-27.73,17.51,0.6227,0,0.8258
+"Main","Poorest 40%","Farmer report",-4.047,-7.841,-0.253,-7.231,-0.8628,0.03655,7.231,5.42,0.7057,0.3112,-4.047,-7.841,-0.253,-28.64,20.55,0.5023,0,0.75
+"Main","Poorest 40%","Farmer report minus DNA",1.14,-3.072,5.351,-2.395,4.674,0.5958,4.674,6.016,0.1933,0.0362,1.14,-3.072,5.351,-26.16,28.44,0.8757,0,0.6121

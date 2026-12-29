@@ -12,7 +12,7 @@ from openpyxl.styles import Alignment, Font, PatternFill
 
 SRC = sys.argv[1] if len(sys.argv) > 1 else "submission/supplementary_tables"
 OUT = sys.argv[2] if len(sys.argv) > 2 else "submission/supplementary/Supplementary_Tables.xlsx"
-TITLE = "Supplementary tables. DNA fingerprinting shows poor farmers plant less improved seed in sub-Saharan Africa"
+TITLE = "Supplementary tables. DNA fingerprinting and farmer surveys show poor farmers plant less improved seed in six African countries"
 
 SHEETS = [
     ("S1 Data sources", "Table_S1_data_sources.csv", "Table S1 Data sources and definitions of improved seed"),
@@ -95,6 +95,19 @@ SHEETS = [
     ("S46a Yield equivalence", "Table_S46a_yield_equivalence.csv", "Table S46a Equivalence tests of group differences in the yield gain"),
     ("S46b TWFE weights", "Table_S46b_yield_twfe_weights.csv", "Table S46b Negative weights in the two-way fixed-effects yield estimate"),
     ("S46c Report against DNA", "Table_S46c_yield_report_against_dna.csv", "Table S46c Ethiopian maize yield gain within villages by DNA and by farmer report"),
+    ("S47a Malawi coupons gaps", "Table_S47a_malawi_vouchers_gaps.csv", "Table S47a Malawi input coupons and gaps in improved seed use"),
+    ("S47b Malawi coupon shares", "Table_S47b_malawi_vouchers_shares.csv", "Table S47b Malawi plots in coupon households by group"),
+    ("S47c Coupon recipients", "Table_S47c_malawi_vouchers_recipients.csv", "Table S47c Malawi coupon recipients by sex"),
+    ("S48a Seed supply villages", "Table_S48a_seed_supply_villages.csv", "Table S48a Improved seed use by village and seed supply"),
+    ("S48b Seed supply gaps", "Table_S48b_seed_supply_gaps.csv", "Table S48b Seed supply and gaps in improved seed use"),
+    ("S49 Misreporting by group", "Table_S49_dna_misclassification.csv", "Table S49 Farmer report against DNA by group"),
+    ("S50 Weighting schemes", "Table_S50_survey_gaps_weighting.csv", "Table S50 Pooled survey gaps under three weighting schemes"),
+    ("S51a Placebo coverage", "Table_S51a_yield_placebo_coverage.csv", "Table S51a Joiners and placebo coverage by country"),
+    ("S51b Yield weighting", "Table_S51b_yield_weighting.csv", "Table S51b Yield gain without Nigeria and with equal country weights"),
+    ("S51c Switch once, women-men", "Table_S51c_yield_switch_and_women_men.csv", "Table S51c Yield gain on single-switch units and women's against men's units"),
+    ("S51d Misreport bound", "Table_S51d_yield_misreport_bound.csv", "Table S51d Within-unit variation from independent misreporting"),
+    ("S51e Selection share", "Table_S51e_yield_selection_share.csv", "Table S51e Yield gain within units and across households by country"),
+    ("S52 Ethiopian maize purity", "Table_S52_ethiopia_maize_purity.csv", "Table S52 Ethiopian maize purity and seed source by group"),
 ]
 NOTES = [
     "Gaps and estimates are differences in the probability of using improved seed, as proportions (-0.05 = 5 percentage points lower), unless the column gives another unit.",

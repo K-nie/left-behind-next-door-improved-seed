@@ -45,6 +45,7 @@ x <- d |> left_join(s4, by = c("holder_id", "parcel_id", "field_id", "crop_code"
 aw <- cons |> select(household_id, w) |> inner_join(ast, by = "household_id") |> filter(!is.na(asset_index))
 o2 <- order(aw$asset_index); aw$poorest40_asset <- NA_integer_; aw$poorest40_asset[o2] <- as.integer(cumsum(aw$w[o2]) / sum(aw$w) <= 0.4)
 x <- x |> left_join(aw |> select(household_id, poorest40_asset), by = "household_id")
+saveRDS(x, "data/processed/eth_dna_three_crops.rds")   # sample-level file for 42_dna_misclassification.R
 cov <- x |> group_by(crop) |> summarise(samples = n(), with_selfreport = sum(!is.na(sr)), with_manager_sex = sum(!is.na(female_mgr)),
   with_poverty = sum(!is.na(poorest40)), dna95 = weighted.mean(dna95, pw), dna95_any = weighted.mean(dna95_any, pw),
   selfreport = weighted.mean(sr, pw, na.rm = TRUE), female_mgr = weighted.mean(female_mgr, pw, na.rm = TRUE),

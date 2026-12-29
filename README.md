@@ -1,6 +1,6 @@
 # Improved seed use by poor and female farmers in six sub-Saharan African countries: code and result tables
 
-Code and result tables for the paper "DNA fingerprinting shows poor farmers plant less improved seed in sub-Saharan Africa" by Benjamin Narh-Madey, Pearl Abu, Alice Tatiere Dery, Charles Nelimor, Grace C. Vanderpuije, Ethelyn Forchibe, Theresah Ankamah-Yeboah, Obaiya Grace Utoblo, Comfort Frimpomaa Kwakye, Akua Adu-Gyamfi and Benjamin Aboagye Danso.
+Code and result tables for the paper "DNA fingerprinting and farmer surveys show poor farmers plant less improved seed in six African countries" by Benjamin Narh-Madey, Pearl Abu, Alice Tatiere Dery, Charles Nelimor, Grace C. Vanderpuije, Ethelyn Forchibe, Theresah Ankamah-Yeboah, Obaiya Grace Utoblo, Comfort Frimpomaa Kwakye, Akua Adu-Gyamfi and Benjamin Aboagye Danso.
 
 The scripts rebuild every table and figure in the paper and its supplement from the survey data. The survey microdata are not included, since their terms of use do not allow redistribution.
 
@@ -39,7 +39,7 @@ Software: R 4.5.3 and Python 3. Package versions are in `code/package_versions.c
 
 ## Outputs
 
-`output/tables/` holds every result table as CSV. `submission/supplementary_tables/` holds Supplementary Tables S1–S46 as CSV, built from `output/tables/` by `29_supp_tables.R` (S1–S41) and `39_supp_tables_fp.R` (S42–S46). `output/figures/` is filled by the figure scripts.
+`output/tables/` holds every result table as CSV. `submission/supplementary_tables/` holds Supplementary Tables S1–S52 as CSV, built from `output/tables/` by `29_supp_tables.R` (S1–S41), `39_supp_tables_fp.R` (S42–S46) and `47_supp_tables_rev.R` (S47–S52). `submission/main_tables/` holds main-text Tables 1 and 2, built by `47_supp_tables_rev.R`. `output/figures/` is filled by the figure scripts.
 
 | Paper item | Script |
 |---|---|
@@ -49,7 +49,8 @@ Software: R 4.5.3 and Python 3. Package versions are in `code/package_versions.c
 | Fig. 4 | `fig4_yield_panel.R` |
 | Figs. S1–S10 | `fig1_map.R`, `figS2` to `figS9`, `fig2_gaps.R`, `fig4_yields.R`, `fig7_subsidy.R` |
 | Figs. S11–S14 | `fig3_where_who.R`, `fig5_yields.R`, `fig6_food.R`, `fig3_dna.R` |
-| Tables S1–S46 | `29_supp_tables.R` and `39_supp_tables_fp.R`, from the tables written by the analysis scripts |
+| Tables 1 and 2 | `46_table1_use_rates.R`, `47_supp_tables_rev.R` |
+| Tables S1–S52 | `29_supp_tables.R`, `39_supp_tables_fp.R` and `47_supp_tables_rev.R`, from the tables written by the analysis scripts |
 
 The analysis scripts and the results they produce:
 
@@ -59,7 +60,10 @@ The analysis scripts and the results they produce:
 | `02_access_gaps.R`, `02b_group_tests.R`, `09_robustness.R` | Country and pooled gaps and their checks |
 | `03_maihda.R` | Intersectional multilevel model |
 | `04_dna.R`, `31_dna_purity.R`, `04c_dna_three_crops.R`, `37_dna_pooled.R` | DNA against farmer report, Ethiopian purity, Ethiopian barley and sorghum, pooled DNA gaps |
-| `36_yield_panel.R`, `38_yield_panel_checks.R` | Yield gains within household-crop units across waves, and their checks |
+| `36_yield_panel.R`, `38_yield_panel_checks.R`, `44_yield_panel_more.R` | Yield gains within household-crop units across waves, and their checks |
+| `40_vouchers.R`, `41_seed_supply.R` | Malawi seed coupons, and seed sellers in Malawi and Ethiopia |
+| `42_dna_misclassification.R`, `45_purity_continuous.R` | Farmer report against DNA by group, and Ethiopian maize purity |
+| `43_wealth_weighting.R` | Pooled survey gaps under three weighting schemes |
 | `07_yield_gains.R`, `23_yield_aipw.R`, `14_natural_units.R` | Yield gains and their expression in kg/ha |
 | `10_food_security.R`, `10b_food_checks.R`, `22_event_study.R`, `22b_event_study_share50.R`, `32_diet_revision.R` | Diet score and consumption models |
 | `11_fairlie.R`, `27_socioeconomic.R` | Decompositions |

@@ -1,0 +1,8 @@
+"Check","Term","Estimate (log points)","SE","p","Switching units"
+"units switching at most once","Improved seed",0.1389,0.036,0.0001181,2281
+"units switching at most once, interactions","Improved seed",0.1999,0.05774,0.0005507,2281
+"units switching at most once, interactions","Improved seed x women's unit",-0.2259,0.07874,0.004164,2281
+"units switching at most once, interactions","Improved seed x poorest 40%",-0.03756,0.06778,0.5795,2281
+"TWFE, women's and men's units only","Improved seed",0.1812,0.0394,4.25e-06,2202
+"TWFE, women's and men's units only","Improved seed x women's unit",-0.2132,0.08059,0.008148,2202
+"DID_M women minus men, women's and men's units only","Improved seed x women's unit",-0.123,0.2348,0.6004,1805
