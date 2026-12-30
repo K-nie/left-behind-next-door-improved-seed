@@ -2,7 +2,7 @@
 
 Code and result tables for the paper "Poverty and gender gaps in improved seed use: DNA and survey evidence from six sub-Saharan African countries" by Benjamin Narh-Madey, Pearl Abu, Alice Taatiere Dery, Charles Nelimor, Ethelyn Forchibe, Theresah Ankamah-Yeboah, Obaiya Grace Utoblo, Comfort Frimpomaa Kwakye, Akua Adu-Gyamfi and Benjamin Aboagye Danso.
 
-Archived on Zenodo: https://doi.org/10.5281/zenodo.25742631
+Archived on Zenodo: https://doi.org/10.5281/zenodo.25742630
 
 The scripts rebuild every table and figure in the paper and its supplement from the survey data. The survey microdata are not included, since their terms of use do not allow redistribution.
 
