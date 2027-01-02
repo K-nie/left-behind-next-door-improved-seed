@@ -1,6 +1,6 @@
 cff-version: 1.2.0
 message: "If you use this code, please cite it as below."
-title: "Poverty and gender gaps in improved seed use: DNA and survey evidence from six sub-Saharan African countries: code and result tables"
+title: "Poverty and gender gaps in improved seed use: DNA fingerprinting and survey evidence from six sub-Saharan African countries: code and result tables"
 version: 1.0.1
 doi: "10.5281/zenodo.25742630"
 date-released: "2026-12-30"
@@ -22,6 +22,9 @@ authors:
     given-names: Charles
     orcid: "https://orcid.org/0000-0001-5112-4917"
     affiliation: "CSIR–Savanna Agricultural Research Institute"
+  - family-names: Nketiah
+    given-names: Nancy
+    affiliation: "University of Cape Coast"
   - family-names: Forchibe
     given-names: Ethelyn
     orcid: "https://orcid.org/0000-0002-3564-6210"
